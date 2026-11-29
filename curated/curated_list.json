@@ -538638,12 +538638,12 @@
     "mod_id": 3068,
     "name": "More Options For Starship Textures",
     "summary": "free drip yo",
-    "version": "6.20",
+    "version": "7.15",
     "picture_url": "https://staticdelivery.nexusmods.com/mods/1634/images/3068/3068-1724935920-1169864463.png",
     "author": "FriendlyFirePL",
-    "updated_timestamp": 1770917357,
+    "updated_timestamp": 1795963379,
     "created_timestamp": 1717851069,
-    "description": "[b][size=5]Description[/size][/b]\n<br />\n<br />This mod adds a bunch of new textures (paint styles) that can be applied to Fighter, Hauler and Solar starships in fabricator machines. These include:\n<br />\n<br />[quote][b]Options using default colour palette (bright):[/b]\n<br />\n<br />Weathered - a more \"dirty\" version of vanilla matte texture\n<br />\n<br />Chromatic - a shiny metallic coating with dark spots\n<br />\n<br />Tectonic - a rock-like pattern\n<br />\n<br />Scales - a nature inspired camo\n<br />\n<br />\n<br />[b]Options using metallic colour palette (dark):[/b]\n<br />\n<br />Rusted - a heavily used plating\n<br />\n<br />Fractal - a hexagon pattern with occasional tinted tiles\n<br />\n<br />Circuit Board - a power grid with occasional shaded cells\n<br />\n<br />-kzzt- - a [[ BOUNDARY FAILURE DETECTED ]]\n<br />\n<br />\n<br />[b]Options with no colour selection (fixed textures):[/b]\n<br />\n<br />Black - a gritty dark texture\n<br />\n<br />Steel - a clean metal cover\n<br />\n<br />Gold - a shiny brushed gold aesthetic\n<br />\n<br />Iridescent - a swirl of blue, green and purple tones[/quote]\n<br />\n<br />As always, standard disclaimer applies - these new additions to fabricator are visible only to the mod user, not another players!\n<br />\n<br />[line]\n<br />\n<br />[b][size=5]Technical information[/size][/b]\n<br />\n<br />[quote][b]Files modified by this mod:[/b]\n<br />\n<br />UI&#92;SHIP_BUILDER_PAGE.MBIN\n<br />METADATA&#92;GAMESTATE&#92;PLAYERDATA&#92;MODULARCUSTOMISATIONDATATABLE.MBIN\n<br />METADATA&#92;GAMESTATE&#92;PLAYERDATA&#92;CHARACTERCUSTOMISATIONTEXTUREOPTIONDATA.MBIN\n<br />\n<br />TEXTURES&#92;COMMON&#92;SPACECRAFT&#92;FIGHTERS&#92;SHARED&#92;PRIMARY.TEXTURE.MBIN\n<br />TEXTURES&#92;COMMON&#92;SPACECRAFT&#92;FIGHTERS&#92;SHARED&#92;SECONDARY.TEXTURE.MBIN\n<br />TEXTURES&#92;COMMON&#92;SPACECRAFT&#92;FIGHTERS&#92;SHARED&#92;TERTIARY.TEXTURE.MBIN\n<br />TEXTURES&#92;COMMON&#92;SPACECRAFT&#92;FIGHTERS&#92;SHARED&#92;HQTRIM_PRIMARY.TEXTURE.MBIN\n<br />TEXTURES&#92;COMMON&#92;SPACECRAFT&#92;FIGHTERS&#92;SHARED&#92;HQTRIM_SECONDARY.TEXTURE.MBIN\n<br />\n<br />+ a healthy amount of new textures added[/quote]\n<br />\n<br />[quote][b]Mod specification:[/b] \n<br />\n<br />⚠️✅ mixed mod (MBIN + EXML files)\n<br />\n<br />This mod will conflict with any other mod affecting the same MBIN game files. This mod introduces new files which are required by the game to utilize the MBIN format. LUA script is provided in order to help users update the mod with AMUMSS.[/quote]\n<br />\n<br />[line]\n<br />\n<br />[size=5][b]Installation[/b][/size]\n<br />\n<br />[quote][b]Installation with ZIP archive (manual / mod manager)[/b]\n<br />\n<br />Download the provided ZIP archive and extract its contents into game's mods directory: [b]GAMEDATA&#92;MODS[/b]\n<br />\n<br />(if the MODS folder doesn't exist, create it yourself)\n<br />\n<br />After extracting check that the GAMEDATA&#92;MODS directory contains the dedicated folder for this mod (FF_ModName_ModVersion), not just individual files / folders (ex. TEXTURES, MODELS, METADATA, etc.).\n<br />\n<br />If you experience problems with installing mods, please refer to the [url=http://tinyurl.com/nmsmodding550]NMS Modding After 5.50 article[/url] by Gumsk.[/quote]\n<br />\n<br />[quote][b]Installation with LUA script (AMUMSS)[/b]\n<br />\n<br />Download the provided ZIP archive and extract the LUA script.\n<br />\n<br />Copy the LUA script into [b]AMUMMS&#92;ModScript[/b] directory. Run the [b]AMUMMS&#92;BUILDMOD.bat[/b] script and follow the instructions in command window to compile the mod.\n<br />\n<br />If you experience problems with using AMUMSS, please refer to the [url=https://www.nexusmods.com/nomanssky/mods/2626]How To Use AMUMSS[/url] guide.[/quote]\n<br />\n<br />[line]\n<br />\n<br />[size=5][b]Credits[/b][/size]\n<br />\n<br />WinderTP - for providing textures",
+    "description": "[b][size=5]Description[/size][/b]\n<br />\n<br />This mod adds a bunch of new textures (paint styles) that can be applied to Fighter, Hauler and Solar starships in fabricator machines. These include:\n<br />\n<br />[quote][b]Options using default colour palette (bright):[/b]\n<br />\n<br />Weathered - a more \"dirty\" version of vanilla matte texture\n<br />\n<br />Chromatic - a shiny metallic coating with dark spots\n<br />\n<br />Tectonic - a rock-like pattern\n<br />\n<br />Scales - a nature inspired camo\n<br />\n<br />\n<br />[b]Options using metallic colour palette (dark):[/b]\n<br />\n<br />Rusted - a heavily used plating\n<br />\n<br />Fractal - a hexagon pattern with occasional tinted tiles\n<br />\n<br />Circuit Board - a power grid with occasional shaded cells\n<br />\n<br />-kzzt- - a [[ BOUNDARY FAILURE DETECTED ]]\n<br />\n<br />\n<br />[b]Options with no colour selection (fixed textures):[/b]\n<br />\n<br />Black - a gritty dark texture\n<br />\n<br />Steel - a clean metal cover\n<br />\n<br />Gold - a shiny brushed gold aesthetic[/quote]\n<br />\n<br />Due to how HG set up the Titan Stripes paint style, the lines from this specific style will show up on these custom textures (especially the clean metallic ones). These lines can be removed by using the addon file [b]No Titan Stripes Imprint[/b] provided alongside this mod. Keep in mind the addon will remove these lines from all texture options, effectively breaking the vanilla Titan Stripes paint! Use it only if you plan on using my custom textures and don't plan on using the Titan Stripes style!\n<br />\n<br />As always, standard disclaimer applies - these new additions to fabricator are visible only to the mod user, not another players.\n<br />\n<br />\n<br />[line]\n<br />\n<br />[b][size=5]Technical information[/size][/b]\n<br />\n<br />[quote][b]Files modified by this mod:[/b]\n<br />\n<br />UI&#92;SHIP_BUILDER_PAGE.MBIN\n<br />METADATA&#92;GAMESTATE&#92;PLAYERDATA&#92;MODULARCUSTOMISATIONDATATABLE.MBIN\n<br />METADATA&#92;GAMESTATE&#92;PLAYERDATA&#92;CHARACTERCUSTOMISATIONTEXTUREOPTIONDATA.MBIN\n<br />\n<br />TEXTURES&#92;COMMON&#92;SPACECRAFT&#92;FIGHTERS&#92;SHARED&#92;PRIMARY.TEXTURE.MBIN\n<br />TEXTURES&#92;COMMON&#92;SPACECRAFT&#92;FIGHTERS&#92;SHARED&#92;SECONDARY.TEXTURE.MBIN\n<br />TEXTURES&#92;COMMON&#92;SPACECRAFT&#92;FIGHTERS&#92;SHARED&#92;TERTIARY.TEXTURE.MBIN\n<br />TEXTURES&#92;COMMON&#92;SPACECRAFT&#92;FIGHTERS&#92;SHARED&#92;HQTRIM_PRIMARY.TEXTURE.MBIN\n<br />TEXTURES&#92;COMMON&#92;SPACECRAFT&#92;FIGHTERS&#92;SHARED&#92;HQTRIM_SECONDARY.TEXTURE.MBIN\n<br />\n<br />+ a healthy amount of new textures added[/quote]\n<br />\n<br />[quote][b]Mod specification:[/b]\n<br />\n<br />⚠️✅ mixed mod (MBIN + EXML files)\n<br />\n<br />This mod will conflict with any other mod affecting the same MBIN game files. This mod introduces new files which are required by the game to utilize the MBIN format. LUA script is provided in order to help users update the mod with AMUMSS.[/quote]\n<br />\n<br />[line]\n<br />\n<br />[size=5][b]Installation[/b][/size]\n<br />\n<br />[quote][b]Installation with ZIP archive (manual / mod manager)[/b]\n<br />\n<br />Download the provided ZIP archive and extract its contents into game's mods directory: [b]GAMEDATA&#92;MODS[/b]\n<br />\n<br />(if the MODS folder doesn't exist, create it yourself)\n<br />\n<br />After extracting check that the GAMEDATA&#92;MODS directory contains the dedicated folder for this mod (FF_ModName_ModVersion), not just individual files / folders (ex. TEXTURES, MODELS, METADATA, etc.).\n<br />\n<br />If you experience problems with installing mods, please refer to the [url=http://tinyurl.com/nmsmodding550]NMS Modding After 5.50 article[/url] by Gumsk.[/quote]\n<br />\n<br />[quote][b]Installation with LUA script (AMUMSS)[/b]\n<br />\n<br />Download the provided ZIP archive and extract the LUA script.\n<br />\n<br />Copy the LUA script into [b]AMUMMS&#92;ModScript[/b] directory. Run the [b]AMUMMS&#92;BUILDMOD.bat[/b] script and follow the instructions in command window to compile the mod.\n<br />\n<br />If you experience problems with using AMUMSS, please refer to the [url=https://www.nexusmods.com/nomanssky/mods/2626]How To Use AMUMSS[/url] guide.[/quote]\n<br />\n<br />[line]\n<br />\n<br />[size=5][b]Credits[/b][/size]\n<br />\n<br />WinderTP - for providing textures",
     "state": "normal",
     "warningMessage": "",
     "files": [
@@ -538661,6 +538661,7 @@
         "is_primary": false,
         "size": 570,
         "file_name": "More Options For Starship Textures - PAK-3068-4-72-1717850830.zip",
+        "detected_file_extension": null,
         "uploaded_timestamp": 1717850830,
         "uploaded_time": "2024-06-08T12:47:10.000+00:00",
         "mod_version": "4.72",
@@ -538669,7 +538670,7 @@
         "size_kb": 570,
         "size_in_bytes": 583601,
         "changelog_html": null,
-        "content_preview_link": "https://file-metadata.nexusmods.com/file/nexus-files-s3-meta/1634/3068/More Options For Starship Textures - PAK-3068-4-72-1717850830.zip.json"
+        "content_preview_link": "https://file-metadata.nexusmods.com/file/production-nexus-files-s3-meta/1634/3068/More Options For Starship Textures - PAK-3068-4-72-1717850830.zip.json"
       },
       {
         "id": [
@@ -538685,6 +538686,7 @@
         "is_primary": false,
         "size": 532,
         "file_name": "More Options For Starship Textures - LUA-3068-4-72-1717850853.zip",
+        "detected_file_extension": null,
         "uploaded_timestamp": 1717850853,
         "uploaded_time": "2024-06-08T12:47:33.000+00:00",
         "mod_version": "4.72",
@@ -538693,7 +538695,7 @@
         "size_kb": 532,
         "size_in_bytes": 544460,
         "changelog_html": null,
-        "content_preview_link": "https://file-metadata.nexusmods.com/file/nexus-files-s3-meta/1634/3068/More Options For Starship Textures - LUA-3068-4-72-1717850853.zip.json"
+        "content_preview_link": "https://file-metadata.nexusmods.com/file/production-nexus-files-s3-meta/1634/3068/More Options For Starship Textures - LUA-3068-4-72-1717850853.zip.json"
       },
       {
         "id": [
@@ -538709,6 +538711,7 @@
         "is_primary": false,
         "size": 886,
         "file_name": "More Options For Starship Textures - PAK-3068-4-72-1-1718541214.zip",
+        "detected_file_extension": null,
         "uploaded_timestamp": 1718541214,
         "uploaded_time": "2024-06-16T12:33:34.000+00:00",
         "mod_version": "4.72.1",
@@ -538717,7 +538720,7 @@
         "size_kb": 886,
         "size_in_bytes": 907372,
         "changelog_html": null,
-        "content_preview_link": "https://file-metadata.nexusmods.com/file/nexus-files-s3-meta/1634/3068/More Options For Starship Textures - PAK-3068-4-72-1-1718541214.zip.json"
+        "content_preview_link": "https://file-metadata.nexusmods.com/file/production-nexus-files-s3-meta/1634/3068/More Options For Starship Textures - PAK-3068-4-72-1-1718541214.zip.json"
       },
       {
         "id": [
@@ -538733,6 +538736,7 @@
         "is_primary": false,
         "size": 835,
         "file_name": "More Options For Starship Textures - LUA-3068-4-72-1-1718541240.zip",
+        "detected_file_extension": null,
         "uploaded_timestamp": 1718541240,
         "uploaded_time": "2024-06-16T12:34:00.000+00:00",
         "mod_version": "4.72.1",
@@ -538741,7 +538745,7 @@
         "size_kb": 835,
         "size_in_bytes": 854786,
         "changelog_html": null,
-        "content_preview_link": "https://file-metadata.nexusmods.com/file/nexus-files-s3-meta/1634/3068/More Options For Starship Textures - LUA-3068-4-72-1-1718541240.zip.json"
+        "content_preview_link": "https://file-metadata.nexusmods.com/file/production-nexus-files-s3-meta/1634/3068/More Options For Starship Textures - LUA-3068-4-72-1-1718541240.zip.json"
       },
       {
         "id": [
@@ -538757,6 +538761,7 @@
         "is_primary": false,
         "size": 1388,
         "file_name": "More Options For Starship Textures - PAK-3068-5-05-1724936328.zip",
+        "detected_file_extension": null,
         "uploaded_timestamp": 1724936328,
         "uploaded_time": "2024-08-29T12:58:48.000+00:00",
         "mod_version": "5.05",
@@ -538764,8 +538769,8 @@
         "description": "PAK - manual installation",
         "size_kb": 1388,
         "size_in_bytes": 1421232,
-        "changelog_html": "updated for game version 5.05 (Worlds Part 1)\nadded support for customizing Solar starships\nadded 2 new textures: Stripes and Circuit Board\nreduced the brightness on Fractal texture",
-        "content_preview_link": "https://file-metadata.nexusmods.com/file/nexus-files-s3-meta/1634/3068/More Options For Starship Textures - PAK-3068-5-05-1724936328.zip.json"
+        "changelog_html": null,
+        "content_preview_link": "https://file-metadata.nexusmods.com/file/production-nexus-files-s3-meta/1634/3068/More Options For Starship Textures - PAK-3068-5-05-1724936328.zip.json"
       },
       {
         "id": [
@@ -538781,6 +538786,7 @@
         "is_primary": false,
         "size": 1325,
         "file_name": "More Options For Starship Textures - LUA-3068-5-05-1724936353.zip",
+        "detected_file_extension": null,
         "uploaded_timestamp": 1724936353,
         "uploaded_time": "2024-08-29T12:59:13.000+00:00",
         "mod_version": "5.05",
@@ -538788,8 +538794,8 @@
         "description": "LUA - compile mod with AMUMSS",
         "size_kb": 1325,
         "size_in_bytes": 1356678,
-        "changelog_html": "updated for game version 5.05 (Worlds Part 1)\nadded support for customizing Solar starships\nadded 2 new textures: Stripes and Circuit Board\nreduced the brightness on Fractal texture",
-        "content_preview_link": "https://file-metadata.nexusmods.com/file/nexus-files-s3-meta/1634/3068/More Options For Starship Textures - LUA-3068-5-05-1724936353.zip.json"
+        "changelog_html": null,
+        "content_preview_link": "https://file-metadata.nexusmods.com/file/production-nexus-files-s3-meta/1634/3068/More Options For Starship Textures - LUA-3068-5-05-1724936353.zip.json"
       },
       {
         "id": [
@@ -538805,6 +538811,7 @@
         "is_primary": false,
         "size": 1388,
         "file_name": "More Options For Starship Textures - PAK-3068-5-10-1725481497.zip",
+        "detected_file_extension": null,
         "uploaded_timestamp": 1725481497,
         "uploaded_time": "2024-09-04T20:24:57.000+00:00",
         "mod_version": "5.10",
@@ -538813,7 +538820,7 @@
         "size_kb": 1388,
         "size_in_bytes": 1421332,
         "changelog_html": "updated for game version 5.10 (Aquarius)\nremoved stripes pattern from selected ship parts due to rather shitty looks",
-        "content_preview_link": "https://file-metadata.nexusmods.com/file/nexus-files-s3-meta/1634/3068/More Options For Starship Textures - PAK-3068-5-10-1725481497.zip.json"
+        "content_preview_link": "https://file-metadata.nexusmods.com/file/production-nexus-files-s3-meta/1634/3068/More Options For Starship Textures - PAK-3068-5-10-1725481497.zip.json"
       },
       {
         "id": [
@@ -538829,6 +538836,7 @@
         "is_primary": false,
         "size": 1325,
         "file_name": "More Options For Starship Textures - LUA-3068-5-10-1725481536.zip",
+        "detected_file_extension": null,
         "uploaded_timestamp": 1725481536,
         "uploaded_time": "2024-09-04T20:25:36.000+00:00",
         "mod_version": "5.10",
@@ -538837,7 +538845,7 @@
         "size_kb": 1325,
         "size_in_bytes": 1356679,
         "changelog_html": "updated for game version 5.10 (Aquarius)\nremoved stripes pattern from selected ship parts due to rather shitty looks",
-        "content_preview_link": "https://file-metadata.nexusmods.com/file/nexus-files-s3-meta/1634/3068/More Options For Starship Textures - LUA-3068-5-10-1725481536.zip.json"
+        "content_preview_link": "https://file-metadata.nexusmods.com/file/production-nexus-files-s3-meta/1634/3068/More Options For Starship Textures - LUA-3068-5-10-1725481536.zip.json"
       },
       {
         "id": [
@@ -538853,6 +538861,7 @@
         "is_primary": false,
         "size": 1388,
         "file_name": "More Options For Starship Textures - PAK-3068-5-20-1729786443.zip",
+        "detected_file_extension": null,
         "uploaded_timestamp": 1729786443,
         "uploaded_time": "2024-10-24T16:14:03.000+00:00",
         "mod_version": "5.20",
@@ -538861,7 +538870,7 @@
         "size_kb": 1388,
         "size_in_bytes": 1421354,
         "changelog_html": "updated for game version 5.20 (Cursed)",
-        "content_preview_link": "https://file-metadata.nexusmods.com/file/nexus-files-s3-meta/1634/3068/More Options For Starship Textures - PAK-3068-5-20-1729786443.zip.json"
+        "content_preview_link": "https://file-metadata.nexusmods.com/file/production-nexus-files-s3-meta/1634/3068/More Options For Starship Textures - PAK-3068-5-20-1729786443.zip.json"
       },
       {
         "id": [
@@ -538877,6 +538886,7 @@
         "is_primary": false,
         "size": 36040,
         "file_name": "More Options For Starship Textures - ZIP-3068-6-00-1756562079.zip",
+        "detected_file_extension": null,
         "uploaded_timestamp": 1756562079,
         "uploaded_time": "2025-08-30T13:54:39.000+00:00",
         "mod_version": "6.00",
@@ -538885,7 +538895,7 @@
         "size_kb": 36040,
         "size_in_bytes": 36905108,
         "changelog_html": "updated for game version 6.00 (Voyagers)\nremoved Stripes texture because reasons",
-        "content_preview_link": "https://file-metadata.nexusmods.com/file/nexus-files-s3-meta/1634/3068/More Options For Starship Textures - ZIP-3068-6-00-1756562079.zip.json"
+        "content_preview_link": "https://file-metadata.nexusmods.com/file/production-nexus-files-s3-meta/1634/3068/More Options For Starship Textures - ZIP-3068-6-00-1756562079.zip.json"
       },
       {
         "id": [
@@ -538896,11 +538906,12 @@
         "file_id": 45681,
         "name": "More Options For Starship Textures - ZIP",
         "version": "6.20",
-        "category_id": 1,
-        "category_name": "MAIN",
+        "category_id": 7,
+        "category_name": "ARCHIVED",
         "is_primary": true,
         "size": 48474,
         "file_name": "More Options For Starship Textures - ZIP-3068-6-20-1770917357.zip",
+        "detected_file_extension": null,
         "uploaded_timestamp": 1770917357,
         "uploaded_time": "2026-02-12T17:29:17.000+00:00",
         "mod_version": "6.20",
@@ -538909,7 +538920,57 @@
         "size_kb": 48474,
         "size_in_bytes": 49637037,
         "changelog_html": "updated for game version 6.20 (Remnant)\nadded Scales texture option",
-        "content_preview_link": "https://file-metadata.nexusmods.com/file/nexus-files-s3-meta/1634/3068/More Options For Starship Textures - ZIP-3068-6-20-1770917357.zip.json"
+        "content_preview_link": "https://file-metadata.nexusmods.com/file/production-nexus-files-s3-meta/1634/3068/More Options For Starship Textures - ZIP-3068-6-20-1770917357.zip.json"
+      },
+      {
+        "id": [
+          50945,
+          1634
+        ],
+        "uid": 7017976612609,
+        "file_id": 50945,
+        "name": "More Options For Starship Textures",
+        "version": "7.15",
+        "category_id": 1,
+        "category_name": "MAIN",
+        "is_primary": false,
+        "size": 39251,
+        "file_name": "More Options For Starship Textures 3068 7.15 2026-11-29T14-41Z AeW3TdC1R.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1795963302,
+        "uploaded_time": "2026-11-29T14:41:42.000+00:00",
+        "mod_version": "7.15",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/a3e000fe541e61f76b8dc41a51d1226510ff50a4c956c63b7b2960884493fe9f",
+        "description": "",
+        "size_kb": 39251,
+        "size_in_bytes": 40193241,
+        "changelog_html": "updated for game version 7.15 (Holiday Expeditions 2026)\nremoved the broken Iridescent texture option\noptional addon to remove Titan Stripes imprint lines from specific texture options",
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/0d/9e/62/0d9e6259-ee93-4d0d-b845-0db0b2075c0a"
+      },
+      {
+        "id": [
+          50946,
+          1634
+        ],
+        "uid": 7017976612610,
+        "file_id": 50946,
+        "name": "ADDON - No Titan Stripes Imprint",
+        "version": "7.15",
+        "category_id": 3,
+        "category_name": "OPTIONAL",
+        "is_primary": false,
+        "size": 2,
+        "file_name": "ADDON - No Titan Stripes Imprint 3068 7.15 2026-11-29T14-42Z pQZbnWJqQ.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1795963379,
+        "uploaded_time": "2026-11-29T14:42:59.000+00:00",
+        "mod_version": "7.15",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/ab5516258ce97f4ea7ff72d43af37872262914908f9c74c070818e97abf4be93",
+        "description": "",
+        "size_kb": 2,
+        "size_in_bytes": 2442,
+        "changelog_html": "updated for game version 7.15 (Holiday Expeditions 2026)\nremoved the broken Iridescent texture option\noptional addon to remove Titan Stripes imprint lines from specific texture options",
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/73/80/36/73803667-5607-4094-9fa6-db75608dd7b9"
       }
     ],
     "changelogs": {
@@ -538927,6 +538988,11 @@
       "6.20": [
         "updated for game version 6.20 (Remnant)",
         "added Scales texture option"
+      ],
+      "7.15": [
+        "updated for game version 7.15 (Holiday Expeditions 2026)",
+        "removed the broken Iridescent texture option",
+        "optional addon to remove Titan Stripes imprint lines from specific texture options"
       ]
     }
   },
@@ -717326,13 +717392,13 @@
   {
     "mod_id": 4801,
     "name": "ggf-show-others-capes",
-    "summary": "See other players' capes in multiplayer. The game hides every cape except your own; this mod shows them on your screen. Only you need it: nothing is sent, and other players don't need the mod. Copy ShowCapes into GAMEDATA&#92;MODS, or use the AMUMSS script. Built for NMS 7.15.1; remove it after a game update until a new version is out.",
-    "version": "0.1.1",
+    "summary": "See other players' capes in multiplayer. The game hides every cape except your own; this mod shows them on your screen. Only you need it: nothing is sent, and other players don't need the mod. Copy ShowCapes into GAMEDATA&#92;MODS. Built for NMS 7.15.1.",
+    "version": "0.2.0",
     "picture_url": "https://staticdelivery.nexusmods.com/mods/1634/images/4801/4801-1794520195-1539800868.jpg",
     "author": "GoodGuysFree",
-    "updated_timestamp": 1795611205,
+    "updated_timestamp": 1795952576,
     "created_timestamp": 1794521353,
-    "description": "[size=4]Description[/size]\n<br />No Man's Sky hides other players' capes in multiplayer: your game only ever shows your own. This mod makes your game show the capes other players wear.\n<br />When the game builds another player's character, it looks up the cape set by its name, CHAR_CAPE, and swaps their cape for \"no cape\". This mod renames that set in one game file, so the swap never happens. Nothing else changes.\n<br />\n<br />[size=4]Installation instructions[/size]\n<br />Main file (no tools needed):\n<br />1. Close the game.\n<br />2. Open the game's GAMEDATA folder (Steam: C:&#92;Program Files (x86)&#92;Steam&#92;steamapps&#92;common&#92;No Man's Sky&#92;GAMEDATA).\n<br />3. Create a folder named MODS there if there is none.\n<br />4. Copy the ShowCapes folder from the zip into MODS.\n<br />To uninstall, delete GAMEDATA&#92;MODS&#92;ShowCapes.\n<br />AMUMSS file (optional, instead of the main file): put ggf-show-others-capes.lua in AMUMSS's ModScript folder and run AMUMSS as usual. Use one or the other, not both.\n<br />After a game update, remove the main file until an updated version is out.\n<br />\n<br />[size=4]Main features[/size]\n<br />- See other players' capes in multiplayer.\n<br />- Only you need it to see theirs. It changes what your game shows, not what it sends. Players without the mod still see no capes.\n<br />- Your own cape, the Appearance Modifier and your saves are unaffected.\n<br />- One name changed in one file: CHARACTERCUSTOMISATIONDESCRIPTORGROUPSDATA.MBIN.\n<br />- Good to know: few players wear a cape. Cape-wearers get a small round jetpack, so a full-size jetpack means no cape. Other players' capes may hang still instead of fluttering.\n<br />\n<br />[size=4]Requirements[/size]\n<br />- No Man's Sky 7.15.1 on PC. Tested on Steam.\n<br />- Main file: nothing else.\n<br />- AMUMSS file: AMUMSS.\n<br />- Conflicts with other mods that replace the same file. Use the AMUMSS file in that case.\n<br />\n<br />[size=4]Shout outs[/size]\n<br />- Hello Games, for No Man's Sky.\n<br />- The MBINCompiler and AMUMSS makers.\n<br />- Claude (Anthropic's AI) helped find the one-word fix in the game's code.",
+    "description": "## Description\n<br />\n<br />**Description**\n<br />\n<br />Ever noticed that you never see another player's cape in multiplayer? Your own cape shows, but everyone else looks like they have none. From what I found, the game swaps other players' capes for \"no cape\" when it draws them, and it finds the capes by the name of their group, CHAR_CAPE.\n<br />\n<br />This mod renames that group, so the game has nothing to swap, and you see their capes. They swing when the player moves, just like yours.\n<br />\n<br />It only changes what your game shows, nothing that's sent to other players, so it has no effect on multiplayer. Every player who wants to see the others' capes needs the mod. Players without it still see nobody's cape, including yours.\n<br />\n<br />**New in 0.2.0**\n<br />\n<br />The mod is now an EXML patch, the game's own format for small changes. It's one line, and the rest of the file stays the game's own. So it works alongside other mods that change the same file (outfit and customisation mods often do), and it should keep working after most game updates. The AMUMSS version is gone, since it isn't needed any more.\n<br />\n<br />**Installation instructions**\n<br />\n<br />1. Close the game.\n<br />2. Open the game folder, for Steam normally `C:&#92;Program Files (x86)&#92;Steam&#92;steamapps&#92;common&#92;No Man's Sky&#92;GAMEDATA`.\n<br />3. Create a folder named `MODS` there if there isn't one.\n<br />4. If you have version 0.1.0 installed, delete `MODS&#92;ShowCapes` first.\n<br />5. Copy the `ShowCapes` folder from the zip into `MODS`.\n<br />\n<br />The game shows a \"mods installed\" notice when it starts. That's normal.\n<br />\n<br />To uninstall, delete `GAMEDATA&#92;MODS&#92;ShowCapes`.\n<br />\n<br />**Good to know**\n<br />\n<br />- Few players wear a cape. A cape swaps your chosen jetpack for a small round one that every cape-wearer gets. If you see a full-size jetpack, that player has no cape to show.\n<br />- If a game update ever renames the cape group, the patch simply stops doing anything. Nothing breaks. Check here for a new version then.\n<br />- The optional MBIN file is the old whole-file version. Use it only if the EXML version doesn't load for you, and never both.\n<br />\n<br />**Requirements**\n<br />\n<br />None.\n<br />\n<br />Built for No Man's Sky 7.15 and tested on 7.15.1 (Steam). GOG uses the same files. The Xbox app (PC Game Pass) has the same cape file, but it hasn't been tested there yet. Back up your save before trying any mod.\n<br />\n<br />**Shout outs**\n<br />\n<br />Thanks to the commenter who pointed out the EXML route!\n<br />\n<br />The game and its data are Hello Games' copyright. MBINCompiler by monkeyman192 made reading the game files possible.\n<br />\n<br />## Changelog entry\n<br />\n<br />**0.2.0** (29 Nov 2026)\n<br />- The mod is now an EXML patch: one line instead of a whole game file. It works alongside other mods of the same file and should survive most game updates.\n<br />- Removed the AMUMSS version; it isn't needed any more.\n<br />- Built for 7.15, tested on 7.15.1.\n<br />\n<br />## Files\n<br />\n<br />| File | Category | File description (max 255) |\n<br />|---|---|---|\n<br />| `show-capes-data-0.2.0-exml-nms-7.15.zip` | Main | EXML patch for GAMEDATA&#92;MODS: one line, works alongside other mods of the same file. Built for No Man's Sky 7.15, tested in game on 7.15.1. |\n<br />",
     "state": "normal",
     "warningMessage": "",
     "files": [
@@ -717393,13 +717459,13 @@
         ],
         "uid": 7017976612517,
         "file_id": 50853,
-        "name": "Show Capes Data 0.1.0 Amumss Nms 7.15",
+        "name": "Show Capes Data 0.1.0 Amumss Nms 7.15.1",
         "version": "0.1.1",
-        "category_id": 3,
-        "category_name": "OPTIONAL",
+        "category_id": 7,
+        "category_name": "ARCHIVED",
         "is_primary": false,
         "size": 0,
-        "file_name": "Show Capes Data 0.1.0 Amumss Nms 7.15 4801 0.1.1 2026-11-25T12-53Z oPfwFL89g.zip",
+        "file_name": "Show Capes Data 0.1.0 Amumss Nms 7.15.1 4801 0.1.1 2026-11-25T12-53Z oPfwFL89g.zip",
         "detected_file_extension": "zip",
         "uploaded_timestamp": 1795611184,
         "uploaded_time": "2026-11-25T12:53:04.000+00:00",
@@ -717418,13 +717484,13 @@
         ],
         "uid": 7017976612518,
         "file_id": 50854,
-        "name": "Show Capes Data 0.1.0 Nms 7.15",
+        "name": "Show Capes Data 0.1.0 Nms 7.15.1",
         "version": "0.1.1",
-        "category_id": 1,
-        "category_name": "MAIN",
-        "is_primary": true,
+        "category_id": 7,
+        "category_name": "ARCHIVED",
+        "is_primary": false,
         "size": 23,
-        "file_name": "Show Capes Data 0.1.0 Nms 7.15 4801 0.1.1 2026-11-25T12-53Z 4tDiNufPL.zip",
+        "file_name": "Show Capes Data 0.1.0 Nms 7.15.1 4801 0.1.1 2026-11-25T12-53Z 4tDiNufPL.zip",
         "detected_file_extension": "zip",
         "uploaded_timestamp": 1795611205,
         "uploaded_time": "2026-11-25T12:53:25.000+00:00",
@@ -717435,9 +717501,38 @@
         "size_in_bytes": 23844,
         "changelog_html": null,
         "content_preview_link": "https://mod-file-manifests.nexusmods.com/de/27/07/de2707c2-8f03-4ac5-9c53-c4088d927db6"
+      },
+      {
+        "id": [
+          50944,
+          1634
+        ],
+        "uid": 7017976612608,
+        "file_id": 50944,
+        "name": "Show Capes Data 0.1.0 Nms 7.15.1",
+        "version": "0.2.0",
+        "category_id": 1,
+        "category_name": "MAIN",
+        "is_primary": true,
+        "size": 2,
+        "file_name": "Show Capes Data 0.1.0 Nms 7.15.1 4801 0.2.0 2026-11-29T11-42Z OyPDz29ca.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1795952576,
+        "uploaded_time": "2026-11-29T11:42:56.000+00:00",
+        "mod_version": "0.2.0",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/4e7d43cc9963ac51ebd41327aded8f69216f459cd7e50bd5b1c87645ef77654a",
+        "description": "",
+        "size_kb": 2,
+        "size_in_bytes": 2316,
+        "changelog_html": "Switched to EXML format",
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/3a/6c/5d/3a6c5da1-c2a2-43c8-800e-d4ee1452e9ef"
       }
     ],
-    "changelogs": {}
+    "changelogs": {
+      "0.2.0": [
+        "Switched to EXML format"
+      ]
+    }
   },
   {
     "mod_id": 4802,
