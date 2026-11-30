@@ -10378,5 +10378,125 @@
         "id": "4828",
         "state": "normal",
         "warningMessage": ""
+    },
+    {
+        "name": "Warm light on space stations.",
+        "id": "4831",
+        "state": "normal",
+        "warningMessage": ""
+    },
+    {
+        "name": "Station Build Limits and Snap Unlocker",
+        "id": "4832",
+        "state": "normal",
+        "warningMessage": ""
+    },
+    {
+        "name": "Restore broken Planetary Settlement Sentinel raids",
+        "id": "4833",
+        "state": "normal",
+        "warningMessage": ""
+    },
+    {
+        "name": "Cooking REMASTER",
+        "id": "4834",
+        "state": "normal",
+        "warningMessage": ""
+    },
+    {
+        "name": "Better Body and Character Customization",
+        "id": "4829",
+        "state": "normal",
+        "warningMessage": ""
+    },
+    {
+        "name": "No Man's Sky - Thai Translation",
+        "id": "4836",
+        "state": "normal",
+        "warningMessage": ""
+    },
+    {
+        "name": "NMS - TURBULENCEX",
+        "id": "4837",
+        "state": "normal",
+        "warningMessage": ""
+    },
+    {
+        "name": "Royal Nebula Multitools",
+        "id": "4838",
+        "state": "normal",
+        "warningMessage": ""
+    },
+    {
+        "name": "Settlement Expansion",
+        "id": "4839",
+        "state": "normal",
+        "warningMessage": ""
+    },
+    {
+        "name": "No Man's Sky - Thai Mod",
+        "id": "4840",
+        "state": "normal",
+        "warningMessage": ""
+    },
+    {
+        "name": "Russian Input Fix",
+        "id": "4853",
+        "state": "normal",
+        "warningMessage": ""
+    },
+    {
+        "name": "Deep Range Scanner",
+        "id": "4854",
+        "state": "normal",
+        "warningMessage": ""
+    },
+    {
+        "name": "Plasma Turbine Pulse Drive",
+        "id": "4855",
+        "state": "normal",
+        "warningMessage": ""
+    },
+    {
+        "name": "Galaxy Map Overhaul Untethered Navigation and Clarity",
+        "id": "4856",
+        "state": "normal",
+        "warningMessage": ""
+    },
+    {
+        "name": "Explorer Scanner and Omni-Survey Planetary Chart",
+        "id": "4857",
+        "state": "normal",
+        "warningMessage": ""
+    },
+    {
+        "name": "No Man's Sky - SERBIAN SRPSKI JEZIK",
+        "id": "4858",
+        "state": "normal",
+        "warningMessage": ""
+    },
+    {
+        "name": "Longer day and night cycles",
+        "id": "4859",
+        "state": "normal",
+        "warningMessage": ""
+    },
+    {
+        "name": "Realistic Star Systems",
+        "id": "4860",
+        "state": "normal",
+        "warningMessage": ""
+    },
+    {
+        "name": "Napalmic Persistent HUD",
+        "id": "4861",
+        "state": "normal",
+        "warningMessage": ""
+    },
+    {
+        "name": "Metroid Menu and Visor",
+        "id": "4862",
+        "state": "normal",
+        "warningMessage": ""
     }
 ]
