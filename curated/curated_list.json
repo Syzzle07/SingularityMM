@@ -687573,7 +687573,7 @@
     "version": "1",
     "picture_url": "https://staticdelivery.nexusmods.com/mods/1634/images/4550/4550-1790145884-836248687.png",
     "author": "OWODevs",
-    "updated_timestamp": 1790145928,
+    "updated_timestamp": 1796402882,
     "created_timestamp": 1790145928,
     "description": "[size=4][b]What is OWO?[/b][/size]\n<br />The OWO Skin is a haptic technology that allows you to feel everything that happens in a videogame. The OWO is capable of delivering highly realistic and precise sensations, such as the feeling of impacts, the recoils from your weapons, or even the subtle sensation of insects moving across your skin.\n<br />Want to get an OWO Suit? Look here (https://owogame.com/shop/).\n<br />\n<br />[size=4][b]Requirements[/b][/size]\n<br />No Man's Sky on Steam (Windows x64); 64-bit Python 3.11 with the “Add Python to PATH” option checked (NMS.py does not work with Python 3.12 or later, or with the Microsoft Store build); and MyOWO with the OWO Skin paired and calibrated, connected to the same local network.\n<br />\n<br />[size=4][b]Installation instructions[/b][/size]\n<br />1. Extract the NoMansSky_OWO folder wherever you prefer, for example: C:&#92;NMS_OWO&#92;\n<br />\n<br />Do not place it inside the game folder. Add this folder to your antivirus exclusions. NMS.py injects Python into the game process, and Windows Defender may delete nms_owo_bridge.dll without warning.\n<br />\n<br />2. Run 01 Setup.bat once. This creates the Python environment and installs NMS.py, and usually takes around one minute.\n<br />\n<br />If you play in VR, also add -HmdEnable 1 to the game's Steam launch options. You only need to do this once.\n<br />\n<br />3. To play, open MyOWO with the OWO Skin connected and calibrated, run 02 Launch.bat, and select the game card in MyOWO. MyOWO will not connect to a game until the user selects it.\n<br />\n<br />Once connected, you will feel a single soft heartbeat.\n<br />\n<br />4. Whenever the game is updated, run 03 Update.bat. This updates only NMS.py and does not modify any of the mod files.\n<br />\n<br />Notes: If the game does not connect to MyOWO—for example, because a VPN or network is blocking the broadcast—set ServerIp= to the IP address shown in MyOWO, then restart the game.\n<br />\n<br />Uninstalling: Delete the NoMansSky_OWO folder. Nothing is written to the game folder, the Windows Registry, or Steam.\n<br />\n<br />[size=4][b]Featured Effects [/b][/size]\n<br />Collect Item\n<br />Default Damage \n<br />Fall Damage \n<br />Get Off Spaceship \n<br />Get On Spaceship \n<br />Interaction Event \n<br />Interaction Mission \n<br />Interaction Ship \n<br />Interaction Terminal \n<br />Left Hand Pistol Laser Shoot \n<br />Left Hand Pistol Shoot \n<br />Player Death \n<br />Player Using Jetpack \n<br />Right Hand Pistol Laser Shoot \n<br />Right Hand Pistol Shoot \n<br />Scan Wave\n<br />\n<br />[size=4][b]Manual Connection[/b][/size]\n<br />If you are having trouble with the automatic connection, create a .txt file called OWO_Manual_IP.txt and write the IP of where you placed the OWO mod.\n<br />\n<br />[size=4][b]Want to play more?![/b][/size]\n<br />Check our website to find more games to play with OWO.",
     "state": "normal",
@@ -687588,9 +687588,9 @@
         "file_id": 48951,
         "name": "NoMansSky OWO",
         "version": "1",
-        "category_id": 1,
-        "category_name": "MAIN",
-        "is_primary": true,
+        "category_id": 7,
+        "category_name": "ARCHIVED",
+        "is_primary": false,
         "size": 32045,
         "file_name": "NoMansSky OWO 4550 1 2026-09-23T06-45Z zYpLKAHts.zip",
         "detected_file_extension": "zip",
@@ -687602,7 +687602,32 @@
         "size_kb": 32045,
         "size_in_bytes": 32814655,
         "changelog_html": null,
-        "content_preview_link": "https://file-metadata.nexusmods.com/file/nexus-files-s3-meta/1634/4550/8b/b3/71/8bb37161-fa17-475f-9750-0f3347d058cd.json"
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/8b/b3/71/8bb37161-fa17-475f-9750-0f3347d058cd"
+      },
+      {
+        "id": [
+          50993,
+          1634
+        ],
+        "uid": 7017976612657,
+        "file_id": 50993,
+        "name": "NoMansSky OWO",
+        "version": "1",
+        "category_id": 1,
+        "category_name": "MAIN",
+        "is_primary": true,
+        "size": 33015,
+        "file_name": "NoMansSky OWO 4550 1 2026-12-04T16-48Z 6Xd7OtxJL.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1796402882,
+        "uploaded_time": "2026-12-04T16:48:02.000+00:00",
+        "mod_version": "1",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/384a591a87c02dd1bc96c44a04df06198190070e99272384fa568349bfb88ec2",
+        "description": "",
+        "size_kb": 33015,
+        "size_in_bytes": 33808077,
+        "changelog_html": null,
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/d0/10/f1/d010f1e6-da31-432b-b0b5-111e6ed96cf7"
       }
     ],
     "changelogs": {}
