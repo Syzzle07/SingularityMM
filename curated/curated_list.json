@@ -438351,10 +438351,10 @@
     "mod_id": 2533,
     "name": "No Man Sky Turkish Translate",
     "summary": "No Man Sky için Çeviri Her Zaman Güncel",
-    "version": "7.13",
+    "version": "7.16",
     "picture_url": "https://staticdelivery.nexusmods.com/mods/1634/images/2533/2533-1665423203-2101989679.jpeg",
     "author": "erdeminoff",
-    "updated_timestamp": 1793725080,
+    "updated_timestamp": 1796461667,
     "created_timestamp": 1665423484,
     "description": "[center][b][u]﻿Çevirmen:[/u][/b][/center]\n<br />\n<br />[center]Erdem Sarp\n<br />\n<br />[b][u]Çeviri Durumu:[/u][/b]\n<br />\n<br />[b]Genel : %100 ± 0.01[/b]\n<br />[b]Test ve Düzeltmeler: Tamamlandı[/b]\n<br />[b]Uyumlu Olduğu Oyun Sürümünü Çeviri Notları Linkinden Görebilirsiniz[/b]\n<br />\n<br />[b][u]Çeviri Notları:\n<br />\n<br />[/u][/b][url=https://docs.google.com/document/d/1VVtuGom_Ml3rJ2Kcvd9jS4ZL0qpUmQ5pTz7l0jgDbh8/edit?tab=t.0]Çeviri Notları\n<br />[/url]﻿\n<br />[b][u]Açıklama:[/u][/b]\n<br />﻿\n<br />2018 yılında askere gitmeden önce bulduğum 1 aylık boşlukta başladığım, geldikten sonra da çeşitli meşguliyetlerden dolayı devam edemeyerek bıraktığım ve gördüğüm talep üzerinde 2019 yılının son baharında tekrar başlamaya karar verdiğim No Man's Sky Türkçe Çeviri projesi en sonunda meyvesini verdi. Toplamda 16 ay boyunca devam eden bu çeviri ve test sürecinde beni destekleyen herkese çok teşekkür ederim.\n<br />13 Şubat 2021 itibarıyla test ve düzeltmelerin de bitmesiyle birlikte yamayı tamamlamış bulunuyorum. Bundan sonra haftalık güncelleme yapmayacağım. Sadece gerekli durumlarda ve yeni oyun güncellemeleri geldiği zaman yamayı güncelleyeceğim.\n<br />İyi Oyunlar\n<br />\n<br />[b][u]Yama Notları:\n<br />[/u][/b]\n<br />-\"Emeği Geçenler\" kısmı hariç dil dosyalarının tamamı çevrilmesine rağmen oyunda ufak çaplı kısa İngilizce metinler görebilirsiniz. Bunlar oyun kaynaklıdır ve geliştiricinin yayınladığı güncellemelerle birlikte ileride düzelebilirler.\n<br />-Türkçe yamayı uyguladığınızda uzaylı dilindeki metinler (çevrilmemiş halleri), bu kısmı Türkçe dil yapısına uyarlarken zorunlu olarak izlediğim bir yöntemden dolayı oyunun orijinalinden farklı olacaktır.\n<br />-Oyundaki birçok isimlendirme, bir kelime havuzundaki kelimelerin belirli dil kurallarına göre yan yana getirilmesiyle oluşturulur. Bu kelimeler ve yan yana geldiklerinde oluşturdukları isimlendirmeler İngilizce dil kurallarına göre ayarlandığı için tuhaf isimlendirmelerle karşılaşabilirsiniz.\n<br />-Uzaylı dilindeki özel isimler oyun tarafından otomatik olarak oluşturulduğu için, bunlara sadece tek tip bir ek getirme imkânı mevcuttur. Kesmeyle ayrılan -nı -ni -nın -nin gibi ekler \"'n\" şeklinde karşınıza çıkacaktır. \"Drigart'n Zaferi\" gibi.\n<br />-Türkçe yama kullanmayan diğer oyuncuların otomatik chat mesajlarını, o oyuncuların oyunları hangi dildeyse o şekilde göreceksiniz. Bu durum oyun kaynaklıdır.\n<br />-Türkçe karakter sorunu geliştirici tarafından düzeltilmiş olmasına rağmen \"i\" harfini yazamama sorunu devam etmektedir. Ancak bir çözümü vardır. \"Alt Gr + ı\" ile veya Windows ayarlarından klavye dilini İngilizce olarak değiştirerek \"i\" harfini yazabilirsiniz.\n<br />\n<br />[b][u]Yükleme Talimatı:[/u][/b]\n<br />\n<br />Not: 5.50 sürümüyle birlikte oyunun mod sistemi ve mod dizini değiştiği için yükleme talimatı da değişmiştir. Yeni yükleme talimatı aşağıdadır. Oyun sürümleri 5.50 öncesi olanlar eski yükleme talimatlarına \"5.50 Sürümü Öncesi için Eski Yükleme Talimatı\" kısmından ulaşabilirler.\n<br />-\"No Man's Sky&#92;GAMEDATA\" dizinine gidin. Eğer Steam sürümüyse \"Program Files (x86)&#92;Steam&#92;steamapps&#92;common&#92;No Man's Sky&#92;GAMEDATA\" dizininden bulabilirsiniz. Bulamazsanız masaüstündeki \"Bu bilgisayar\" 'ı açıp, sağ üst köşeden \"No Man's Sky\" 'ı aratarak gerekli dizinlere erişebilirsiniz.\n<br />-Bu dizinde eğer yoksa \"MODS\" adında bir klasör oluşturun.\n<br />-İndirdiğiniz .zip uzantılı dosyanın içinde bulunan \"Turkish Localisation\" isimli klasörü oluşturduğunuz \"MODS\" adlı klasöre taşıyın.\n<br />-Artık oyuna girebilirsiniz. Eğer oyunu açtığınızda hala Türkçe değilse Options-General'e giderek Language kısmında Default veya English (UK) ayarlarından birini seçip uygulayın.\n<br />-Eğer yamayı kaldırmak isterseniz MODS klasörü içindeki \"Turkish Localisation\" klasörünü silmeniz yeterli olacaktır.\n<br />\n<br />[b][u]Uyarılar:\n<br />[/u][/b]\n<br />-Türkçe yama, eğer değişmediyse oyunun Windows işletim sistemi için olan Steam ve Gamepass sürümlerinde çalışmaktadır. Bunların dışında kalan platformlarda ve işletim sistemlerinde çalışıp çalışmayacağı kesin değildir. Oyunu oynamak istediğiniz platformda yer alan No Man's Sky sürümünün mod destekleyip desteklemediğini öğrenmek için internette arama yapın. Eğer mod desteği varsa çalışması olasıdır.\n<br />-Bir oyun güncellemesi geldiği zaman Steam harici platformlarda oyunun güncellenmesi biraz zaman alabilir. Bu sırada yeni oyun sürümüne uygun Türkçe yama sürümü yayınlanmış olabilir. Oyuna sahip olduğunuz platformda oyununuz güncellenene kadar yamanın doğru çalışması için oyun sürümünüze en uygun olan Türkçe Yama dosyasını indirin. Önceki sürüm yamalarını indirme linkindeki \"Eski Sürümler\" klasöründe bulabilirsiniz.\n<br />-Türkçe yamanın yeni sürümünü yüklerken \"MODS\" klasörü içindeki eski yama klasörünü silin veya üzerine yazın.\n<br />\n<br />[b]\n<br />[u]Eski Sürümler:\n<br />[/u]\n<br />[/b] [url=https://drive.google.com/drive/folders/1Lp_QeidFtIhHOiP6944hdQttniPUBuKe]Eski Sürümler[/url][url=https://drive.google.com/drive/folders/1Lp_QeidFtIhHOiP6944hdQttniPUBuKe][/url][/center]\n<br />[center][/center]\n<br />[center][/center]\n<br />[center][b][u]Güncel ForumTakip Link:[/u][/b][/center]\n<br />[center][/center]\n<br />[center][b][u][url=https://forum.shiftdelete.net/konular/no-mans-sky-turkce-yama-guncel.585180/][/url][url=https://forum.shiftdelete.net/konular/no-mans-sky-turkce-yama-guncel.585180/]Güncel Forum Linki[/url][/u][/b][/center]\n<br />[center][/center]\n<br />[center][/center]\n<br />[center][/center]\n<br />",
     "state": "normal",
@@ -438383,7 +438383,7 @@
         "size_kb": 3779,
         "size_in_bytes": 3869279,
         "changelog_html": null,
-        "content_preview_link": "https://file-metadata.nexusmods.com/file/nexus-files-s3-meta/1634/2533/No Man Sky Turkish Translate-2533-4-00-1665423467.rar.json"
+        "content_preview_link": "https://file-metadata.nexusmods.com/file/production-nexus-files-s3-meta/1634/2533/No Man Sky Turkish Translate-2533-4-00-1665423467.rar.json"
       },
       {
         "id": [
@@ -438408,7 +438408,7 @@
         "size_kb": 3789,
         "size_in_bytes": 3879649,
         "changelog_html": null,
-        "content_preview_link": "https://file-metadata.nexusmods.com/file/nexus-files-s3-meta/1634/2533/No  Sky Turkish Translate 4.04-2533-4-04-1666243013.rar.json"
+        "content_preview_link": "https://file-metadata.nexusmods.com/file/production-nexus-files-s3-meta/1634/2533/No  Sky Turkish Translate 4.04-2533-4-04-1666243013.rar.json"
       },
       {
         "id": [
@@ -438433,7 +438433,7 @@
         "size_kb": 3786,
         "size_in_bytes": 3876967,
         "changelog_html": null,
-        "content_preview_link": "https://file-metadata.nexusmods.com/file/nexus-files-s3-meta/1634/2533/No Sky Turkish Translate 4.05-2533-4-05-1666377454.rar.json"
+        "content_preview_link": "https://file-metadata.nexusmods.com/file/production-nexus-files-s3-meta/1634/2533/No Sky Turkish Translate 4.05-2533-4-05-1666377454.rar.json"
       },
       {
         "id": [
@@ -438458,7 +438458,7 @@
         "size_kb": 3791,
         "size_in_bytes": 3881993,
         "changelog_html": null,
-        "content_preview_link": "https://file-metadata.nexusmods.com/file/nexus-files-s3-meta/1634/2533/No Sky Turkish Translate 4.06-2533-4-06-1667979534.rar.json"
+        "content_preview_link": "https://file-metadata.nexusmods.com/file/production-nexus-files-s3-meta/1634/2533/No Sky Turkish Translate 4.06-2533-4-06-1667979534.rar.json"
       },
       {
         "id": [
@@ -438483,7 +438483,7 @@
         "size_kb": 3792,
         "size_in_bytes": 3883141,
         "changelog_html": null,
-        "content_preview_link": "https://file-metadata.nexusmods.com/file/nexus-files-s3-meta/1634/2533/No Sky Turkish Translate 4.07-2533-4-07-1669277910.rar.json"
+        "content_preview_link": "https://file-metadata.nexusmods.com/file/production-nexus-files-s3-meta/1634/2533/No Sky Turkish Translate 4.07-2533-4-07-1669277910.rar.json"
       },
       {
         "id": [
@@ -438508,7 +438508,7 @@
         "size_kb": 3795,
         "size_in_bytes": 3886299,
         "changelog_html": null,
-        "content_preview_link": "https://file-metadata.nexusmods.com/file/nexus-files-s3-meta/1634/2533/No Sky Turkish Translate 4.08-2533-4-08-1670489429.rar.json"
+        "content_preview_link": "https://file-metadata.nexusmods.com/file/production-nexus-files-s3-meta/1634/2533/No Sky Turkish Translate 4.08-2533-4-08-1670489429.rar.json"
       },
       {
         "id": [
@@ -438533,7 +438533,7 @@
         "size_kb": 3860,
         "size_in_bytes": 3952332,
         "changelog_html": null,
-        "content_preview_link": "https://file-metadata.nexusmods.com/file/nexus-files-s3-meta/1634/2533/No Sky Turkish Translate 4.10-2533-4-10-1677142223.rar.json"
+        "content_preview_link": "https://file-metadata.nexusmods.com/file/production-nexus-files-s3-meta/1634/2533/No Sky Turkish Translate 4.10-2533-4-10-1677142223.rar.json"
       },
       {
         "id": [
@@ -438558,7 +438558,7 @@
         "size_kb": 3861,
         "size_in_bytes": 3953613,
         "changelog_html": null,
-        "content_preview_link": "https://file-metadata.nexusmods.com/file/nexus-files-s3-meta/1634/2533/No Sky Turkish Translate 4.12-2533-4-12-1677898654.rar.json"
+        "content_preview_link": "https://file-metadata.nexusmods.com/file/production-nexus-files-s3-meta/1634/2533/No Sky Turkish Translate 4.12-2533-4-12-1677898654.rar.json"
       },
       {
         "id": [
@@ -438583,7 +438583,7 @@
         "size_kb": 3864,
         "size_in_bytes": 3956794,
         "changelog_html": null,
-        "content_preview_link": "https://file-metadata.nexusmods.com/file/nexus-files-s3-meta/1634/2533/No Man Sky Turkish Translate 4.13-2533-4-13-1678703201.rar.json"
+        "content_preview_link": "https://file-metadata.nexusmods.com/file/production-nexus-files-s3-meta/1634/2533/No Man Sky Turkish Translate 4.13-2533-4-13-1678703201.rar.json"
       },
       {
         "id": [
@@ -438608,7 +438608,7 @@
         "size_kb": 3898,
         "size_in_bytes": 3991614,
         "changelog_html": null,
-        "content_preview_link": "https://file-metadata.nexusmods.com/file/nexus-files-s3-meta/1634/2533/No Man Sky Turkish Translate 4.21-2533-4-21-1681235266.rar.json"
+        "content_preview_link": "https://file-metadata.nexusmods.com/file/production-nexus-files-s3-meta/1634/2533/No Man Sky Turkish Translate 4.21-2533-4-21-1681235266.rar.json"
       },
       {
         "id": [
@@ -438633,7 +438633,7 @@
         "size_kb": 3898,
         "size_in_bytes": 3991807,
         "changelog_html": null,
-        "content_preview_link": "https://file-metadata.nexusmods.com/file/nexus-files-s3-meta/1634/2533/No Man Sky Turkish Translate 4.23-2533-4-23-1682498809.rar.json"
+        "content_preview_link": "https://file-metadata.nexusmods.com/file/production-nexus-files-s3-meta/1634/2533/No Man Sky Turkish Translate 4.23-2533-4-23-1682498809.rar.json"
       },
       {
         "id": [
@@ -438658,7 +438658,7 @@
         "size_kb": 3901,
         "size_in_bytes": 3994424,
         "changelog_html": null,
-        "content_preview_link": "https://file-metadata.nexusmods.com/file/nexus-files-s3-meta/1634/2533/No Man Sky Turkish Translate 4.25-2533-4-25-1685758928.rar.json"
+        "content_preview_link": "https://file-metadata.nexusmods.com/file/production-nexus-files-s3-meta/1634/2533/No Man Sky Turkish Translate 4.25-2533-4-25-1685758928.rar.json"
       },
       {
         "id": [
@@ -438683,7 +438683,7 @@
         "size_kb": 3938,
         "size_in_bytes": 4032798,
         "changelog_html": null,
-        "content_preview_link": "https://file-metadata.nexusmods.com/file/nexus-files-s3-meta/1634/2533/No Man Sky Turkish Translate 4.30.3-2533-4-30-3-1686864805.rar.json"
+        "content_preview_link": "https://file-metadata.nexusmods.com/file/production-nexus-files-s3-meta/1634/2533/No Man Sky Turkish Translate 4.30.3-2533-4-30-3-1686864805.rar.json"
       },
       {
         "id": [
@@ -438708,7 +438708,7 @@
         "size_kb": 3940,
         "size_in_bytes": 4034188,
         "changelog_html": null,
-        "content_preview_link": "https://file-metadata.nexusmods.com/file/nexus-files-s3-meta/1634/2533/No Man Sky Turkish Translate 4.36-2533-4-36-1687344846.rar.json"
+        "content_preview_link": "https://file-metadata.nexusmods.com/file/production-nexus-files-s3-meta/1634/2533/No Man Sky Turkish Translate 4.36-2533-4-36-1687344846.rar.json"
       },
       {
         "id": [
@@ -438733,7 +438733,7 @@
         "size_kb": 4200,
         "size_in_bytes": 4300603,
         "changelog_html": null,
-        "content_preview_link": "https://file-metadata.nexusmods.com/file/nexus-files-s3-meta/1634/2533/No Man Sky Turkish Translate 4.44-2533-4-44-1694884216.rar.json"
+        "content_preview_link": "https://file-metadata.nexusmods.com/file/production-nexus-files-s3-meta/1634/2533/No Man Sky Turkish Translate 4.44-2533-4-44-1694884216.rar.json"
       },
       {
         "id": [
@@ -438758,7 +438758,7 @@
         "size_kb": 4211,
         "size_in_bytes": 4311865,
         "changelog_html": null,
-        "content_preview_link": "https://file-metadata.nexusmods.com/file/nexus-files-s3-meta/1634/2533/No Man Sky Turkish Translate 4.46-2533-4-46-1702292329.rar.json"
+        "content_preview_link": "https://file-metadata.nexusmods.com/file/production-nexus-files-s3-meta/1634/2533/No Man Sky Turkish Translate 4.46-2533-4-46-1702292329.rar.json"
       },
       {
         "id": [
@@ -438783,7 +438783,7 @@
         "size_kb": 4306,
         "size_in_bytes": 4408986,
         "changelog_html": null,
-        "content_preview_link": "https://file-metadata.nexusmods.com/file/nexus-files-s3-meta/1634/2533/No Man Sky Turkish Translate 4.50-2533-4-50-1707979282.rar.json"
+        "content_preview_link": "https://file-metadata.nexusmods.com/file/production-nexus-files-s3-meta/1634/2533/No Man Sky Turkish Translate 4.50-2533-4-50-1707979282.rar.json"
       },
       {
         "id": [
@@ -438808,7 +438808,7 @@
         "size_kb": 4306,
         "size_in_bytes": 4409080,
         "changelog_html": null,
-        "content_preview_link": "https://file-metadata.nexusmods.com/file/nexus-files-s3-meta/1634/2533/No Man Sky Turkish Translate 4.51-2533-4-51-1708598084.rar.json"
+        "content_preview_link": "https://file-metadata.nexusmods.com/file/production-nexus-files-s3-meta/1634/2533/No Man Sky Turkish Translate 4.51-2533-4-51-1708598084.rar.json"
       },
       {
         "id": [
@@ -438833,7 +438833,7 @@
         "size_kb": 4305,
         "size_in_bytes": 4408636,
         "changelog_html": null,
-        "content_preview_link": "https://file-metadata.nexusmods.com/file/nexus-files-s3-meta/1634/2533/No Man Sky Turkish Translate 4.51.1-2533-4-51-1708892641.rar.json"
+        "content_preview_link": "https://file-metadata.nexusmods.com/file/production-nexus-files-s3-meta/1634/2533/No Man Sky Turkish Translate 4.51.1-2533-4-51-1708892641.rar.json"
       },
       {
         "id": [
@@ -438858,7 +438858,7 @@
         "size_kb": 4344,
         "size_in_bytes": 4447917,
         "changelog_html": null,
-        "content_preview_link": "https://file-metadata.nexusmods.com/file/nexus-files-s3-meta/1634/2533/No Man Sky Turkish Translate 4.60-2533-4-60-beta-1711976881.rar.json"
+        "content_preview_link": "https://file-metadata.nexusmods.com/file/production-nexus-files-s3-meta/1634/2533/No Man Sky Turkish Translate 4.60-2533-4-60-beta-1711976881.rar.json"
       },
       {
         "id": [
@@ -438883,7 +438883,7 @@
         "size_kb": 4342,
         "size_in_bytes": 4446074,
         "changelog_html": null,
-        "content_preview_link": "https://file-metadata.nexusmods.com/file/nexus-files-s3-meta/1634/2533/No Man Sky Turkish Translate 4.63-2533-4-63-1712410106.rar.json"
+        "content_preview_link": "https://file-metadata.nexusmods.com/file/production-nexus-files-s3-meta/1634/2533/No Man Sky Turkish Translate 4.63-2533-4-63-1712410106.rar.json"
       },
       {
         "id": [
@@ -438908,7 +438908,7 @@
         "size_kb": 4352,
         "size_in_bytes": 4456049,
         "changelog_html": null,
-        "content_preview_link": "https://file-metadata.nexusmods.com/file/nexus-files-s3-meta/1634/2533/No Man Sky Turkish Translate 4.63.1-2533-4-63-1-1712513494.rar.json"
+        "content_preview_link": "https://file-metadata.nexusmods.com/file/production-nexus-files-s3-meta/1634/2533/No Man Sky Turkish Translate 4.63.1-2533-4-63-1-1712513494.rar.json"
       },
       {
         "id": [
@@ -438933,7 +438933,7 @@
         "size_kb": 4352,
         "size_in_bytes": 4456049,
         "changelog_html": null,
-        "content_preview_link": "https://file-metadata.nexusmods.com/file/nexus-files-s3-meta/1634/2533/No Man Sky Turkish Translate 4.63.2-2533-4-63-2-1713170927.rar.json"
+        "content_preview_link": "https://file-metadata.nexusmods.com/file/production-nexus-files-s3-meta/1634/2533/No Man Sky Turkish Translate 4.63.2-2533-4-63-2-1713170927.rar.json"
       },
       {
         "id": [
@@ -438958,7 +438958,7 @@
         "size_kb": 4515,
         "size_in_bytes": 4623037,
         "changelog_html": null,
-        "content_preview_link": "https://file-metadata.nexusmods.com/file/nexus-files-s3-meta/1634/2533/No Man Sky Turkish Translate 4.65-2533-4-65-1714626818.rar.json"
+        "content_preview_link": "https://file-metadata.nexusmods.com/file/production-nexus-files-s3-meta/1634/2533/No Man Sky Turkish Translate 4.65-2533-4-65-1714626818.rar.json"
       },
       {
         "id": [
@@ -438983,7 +438983,7 @@
         "size_kb": 4540,
         "size_in_bytes": 4649439,
         "changelog_html": null,
-        "content_preview_link": "https://file-metadata.nexusmods.com/file/nexus-files-s3-meta/1634/2533/No Man Sky Turkish Translate 4.71-2533-4-71-1717742476.rar.json"
+        "content_preview_link": "https://file-metadata.nexusmods.com/file/production-nexus-files-s3-meta/1634/2533/No Man Sky Turkish Translate 4.71-2533-4-71-1717742476.rar.json"
       },
       {
         "id": [
@@ -439008,7 +439008,7 @@
         "size_kb": 4586,
         "size_in_bytes": 4695965,
         "changelog_html": null,
-        "content_preview_link": "https://file-metadata.nexusmods.com/file/nexus-files-s3-meta/1634/2533/No Man Sky Turkish Translate 5.00-2533-5-00-1721536798.rar.json"
+        "content_preview_link": "https://file-metadata.nexusmods.com/file/production-nexus-files-s3-meta/1634/2533/No Man Sky Turkish Translate 5.00-2533-5-00-1721536798.rar.json"
       },
       {
         "id": [
@@ -439033,7 +439033,7 @@
         "size_kb": 4589,
         "size_in_bytes": 4698728,
         "changelog_html": null,
-        "content_preview_link": "https://file-metadata.nexusmods.com/file/nexus-files-s3-meta/1634/2533/No Man Sky Turkish Translate 5.01-2533-5-01-1721968461.rar.json"
+        "content_preview_link": "https://file-metadata.nexusmods.com/file/production-nexus-files-s3-meta/1634/2533/No Man Sky Turkish Translate 5.01-2533-5-01-1721968461.rar.json"
       },
       {
         "id": [
@@ -439058,7 +439058,7 @@
         "size_kb": 4588,
         "size_in_bytes": 4698094,
         "changelog_html": null,
-        "content_preview_link": "https://file-metadata.nexusmods.com/file/nexus-files-s3-meta/1634/2533/No Man Sky Turkish Translate 5.03-2533-5-03-1722749509.rar.json"
+        "content_preview_link": "https://file-metadata.nexusmods.com/file/production-nexus-files-s3-meta/1634/2533/No Man Sky Turkish Translate 5.03-2533-5-03-1722749509.rar.json"
       },
       {
         "id": [
@@ -439083,7 +439083,7 @@
         "size_kb": 4650,
         "size_in_bytes": 4761883,
         "changelog_html": null,
-        "content_preview_link": "https://file-metadata.nexusmods.com/file/nexus-files-s3-meta/1634/2533/No Man Sky Turkish Translate 5.11-2533-5-11-1726268542.rar.json"
+        "content_preview_link": "https://file-metadata.nexusmods.com/file/production-nexus-files-s3-meta/1634/2533/No Man Sky Turkish Translate 5.11-2533-5-11-1726268542.rar.json"
       },
       {
         "id": [
@@ -439108,7 +439108,7 @@
         "size_kb": 4693,
         "size_in_bytes": 4805737,
         "changelog_html": null,
-        "content_preview_link": "https://file-metadata.nexusmods.com/file/nexus-files-s3-meta/1634/2533/No Man Sky Turkish Translate 5.21-2533-5-21-1730293424.rar.json"
+        "content_preview_link": "https://file-metadata.nexusmods.com/file/production-nexus-files-s3-meta/1634/2533/No Man Sky Turkish Translate 5.21-2533-5-21-1730293424.rar.json"
       },
       {
         "id": [
@@ -439133,7 +439133,7 @@
         "size_kb": 4694,
         "size_in_bytes": 4806933,
         "changelog_html": null,
-        "content_preview_link": "https://file-metadata.nexusmods.com/file/nexus-files-s3-meta/1634/2533/No Man Sky Turkish Translate 5.26-2533-5-26-1732209661.rar.json"
+        "content_preview_link": "https://file-metadata.nexusmods.com/file/production-nexus-files-s3-meta/1634/2533/No Man Sky Turkish Translate 5.26-2533-5-26-1732209661.rar.json"
       },
       {
         "id": [
@@ -439158,7 +439158,7 @@
         "size_kb": 4693,
         "size_in_bytes": 4805549,
         "changelog_html": null,
-        "content_preview_link": "https://file-metadata.nexusmods.com/file/nexus-files-s3-meta/1634/2533/No Man Sky Turkish Translate 5.29-2533-5-29-1734501838.rar.json"
+        "content_preview_link": "https://file-metadata.nexusmods.com/file/production-nexus-files-s3-meta/1634/2533/No Man Sky Turkish Translate 5.29-2533-5-29-1734501838.rar.json"
       },
       {
         "id": [
@@ -439183,7 +439183,7 @@
         "size_kb": 4342,
         "size_in_bytes": 4446004,
         "changelog_html": null,
-        "content_preview_link": "https://file-metadata.nexusmods.com/file/nexus-files-s3-meta/1634/2533/No Man Sky Turkish Translate 5.50-2533-5-50-1738848469.rar.json"
+        "content_preview_link": "https://file-metadata.nexusmods.com/file/production-nexus-files-s3-meta/1634/2533/No Man Sky Turkish Translate 5.50-2533-5-50-1738848469.rar.json"
       },
       {
         "id": [
@@ -439208,7 +439208,7 @@
         "size_kb": 5432,
         "size_in_bytes": 5562048,
         "changelog_html": null,
-        "content_preview_link": "https://file-metadata.nexusmods.com/file/nexus-files-s3-meta/1634/2533/No Man Sky Turkish Translate 5.54-2533-5-54-1739011835.zip.json"
+        "content_preview_link": "https://file-metadata.nexusmods.com/file/production-nexus-files-s3-meta/1634/2533/No Man Sky Turkish Translate 5.54-2533-5-54-1739011835.zip.json"
       },
       {
         "id": [
@@ -439233,7 +439233,7 @@
         "size_kb": 5437,
         "size_in_bytes": 5567458,
         "changelog_html": null,
-        "content_preview_link": "https://file-metadata.nexusmods.com/file/nexus-files-s3-meta/1634/2533/No Man Sky Turkish Translate 5.55-2533-5-55-1739464524.zip.json"
+        "content_preview_link": "https://file-metadata.nexusmods.com/file/production-nexus-files-s3-meta/1634/2533/No Man Sky Turkish Translate 5.55-2533-5-55-1739464524.zip.json"
       },
       {
         "id": [
@@ -439258,7 +439258,7 @@
         "size_kb": 4345,
         "size_in_bytes": 4448986,
         "changelog_html": null,
-        "content_preview_link": "https://file-metadata.nexusmods.com/file/nexus-files-s3-meta/1634/2533/No Man Sky Turkish Translate 5.57-2533-5-57-1740199845.rar.json"
+        "content_preview_link": "https://file-metadata.nexusmods.com/file/production-nexus-files-s3-meta/1634/2533/No Man Sky Turkish Translate 5.57-2533-5-57-1740199845.rar.json"
       },
       {
         "id": [
@@ -439283,7 +439283,7 @@
         "size_kb": 4344,
         "size_in_bytes": 4448295,
         "changelog_html": null,
-        "content_preview_link": "https://file-metadata.nexusmods.com/file/nexus-files-s3-meta/1634/2533/No Man Sky Turkish Translate 5.58-2533-5-58-1741765088.rar.json"
+        "content_preview_link": "https://file-metadata.nexusmods.com/file/production-nexus-files-s3-meta/1634/2533/No Man Sky Turkish Translate 5.58-2533-5-58-1741765088.rar.json"
       },
       {
         "id": [
@@ -439308,7 +439308,7 @@
         "size_kb": 4399,
         "size_in_bytes": 4504932,
         "changelog_html": null,
-        "content_preview_link": "https://file-metadata.nexusmods.com/file/nexus-files-s3-meta/1634/2533/No Man Sky Turkish Translate 5.61-2533-5-61-1743142263.rar.json"
+        "content_preview_link": "https://file-metadata.nexusmods.com/file/production-nexus-files-s3-meta/1634/2533/No Man Sky Turkish Translate 5.61-2533-5-61-1743142263.rar.json"
       },
       {
         "id": [
@@ -439333,7 +439333,7 @@
         "size_kb": 4398,
         "size_in_bytes": 4503976,
         "changelog_html": null,
-        "content_preview_link": "https://file-metadata.nexusmods.com/file/nexus-files-s3-meta/1634/2533/No Man Sky Turkish Translate 5.62-2533-5-62-1743703328.rar.json"
+        "content_preview_link": "https://file-metadata.nexusmods.com/file/production-nexus-files-s3-meta/1634/2533/No Man Sky Turkish Translate 5.62-2533-5-62-1743703328.rar.json"
       },
       {
         "id": [
@@ -439358,7 +439358,7 @@
         "size_kb": 4395,
         "size_in_bytes": 4500323,
         "changelog_html": null,
-        "content_preview_link": "https://file-metadata.nexusmods.com/file/nexus-files-s3-meta/1634/2533/No Man Sky Turkish Translate 5.62a-2533-5-62a-1744028574.rar.json"
+        "content_preview_link": "https://file-metadata.nexusmods.com/file/production-nexus-files-s3-meta/1634/2533/No Man Sky Turkish Translate 5.62a-2533-5-62a-1744028574.rar.json"
       },
       {
         "id": [
@@ -439383,7 +439383,7 @@
         "size_kb": 4478,
         "size_in_bytes": 4585191,
         "changelog_html": null,
-        "content_preview_link": "https://file-metadata.nexusmods.com/file/nexus-files-s3-meta/1634/2533/No Man Sky Turkish Translate 5.70-2533-5-70-1749065470.rar.json"
+        "content_preview_link": "https://file-metadata.nexusmods.com/file/production-nexus-files-s3-meta/1634/2533/No Man Sky Turkish Translate 5.70-2533-5-70-1749065470.rar.json"
       },
       {
         "id": [
@@ -439408,7 +439408,7 @@
         "size_kb": 4480,
         "size_in_bytes": 4587301,
         "changelog_html": null,
-        "content_preview_link": "https://file-metadata.nexusmods.com/file/nexus-files-s3-meta/1634/2533/No Man Sky Turkish Translate 5.72-2533-5-72-1751554648.rar.json"
+        "content_preview_link": "https://file-metadata.nexusmods.com/file/production-nexus-files-s3-meta/1634/2533/No Man Sky Turkish Translate 5.72-2533-5-72-1751554648.rar.json"
       },
       {
         "id": [
@@ -439433,7 +439433,7 @@
         "size_kb": 4543,
         "size_in_bytes": 4651853,
         "changelog_html": null,
-        "content_preview_link": "https://file-metadata.nexusmods.com/file/nexus-files-s3-meta/1634/2533/No Man Sky Turkish Translate 6.00-2533-6-00-1756358929.rar.json"
+        "content_preview_link": "https://file-metadata.nexusmods.com/file/production-nexus-files-s3-meta/1634/2533/No Man Sky Turkish Translate 6.00-2533-6-00-1756358929.rar.json"
       },
       {
         "id": [
@@ -439458,7 +439458,7 @@
         "size_kb": 4543,
         "size_in_bytes": 4651853,
         "changelog_html": null,
-        "content_preview_link": "https://file-metadata.nexusmods.com/file/nexus-files-s3-meta/1634/2533/No Man Sky Turkish Translate 6.00a-2533-6-00-1756359094.rar.json"
+        "content_preview_link": "https://file-metadata.nexusmods.com/file/production-nexus-files-s3-meta/1634/2533/No Man Sky Turkish Translate 6.00a-2533-6-00-1756359094.rar.json"
       },
       {
         "id": [
@@ -439483,7 +439483,7 @@
         "size_kb": 4478,
         "size_in_bytes": 4585062,
         "changelog_html": null,
-        "content_preview_link": "https://file-metadata.nexusmods.com/file/nexus-files-s3-meta/1634/2533/No Man Sky Turkish Translate 6.03-2533-6-03-1757092191.rar.json"
+        "content_preview_link": "https://file-metadata.nexusmods.com/file/production-nexus-files-s3-meta/1634/2533/No Man Sky Turkish Translate 6.03-2533-6-03-1757092191.rar.json"
       },
       {
         "id": [
@@ -439508,7 +439508,7 @@
         "size_kb": 4545,
         "size_in_bytes": 4654343,
         "changelog_html": null,
-        "content_preview_link": "https://file-metadata.nexusmods.com/file/nexus-files-s3-meta/1634/2533/No Man Sky Turkish Translate 6.05-2533-6-05-1760343626.rar.json"
+        "content_preview_link": "https://file-metadata.nexusmods.com/file/production-nexus-files-s3-meta/1634/2533/No Man Sky Turkish Translate 6.05-2533-6-05-1760343626.rar.json"
       },
       {
         "id": [
@@ -439533,7 +439533,7 @@
         "size_kb": 4562,
         "size_in_bytes": 4671311,
         "changelog_html": null,
-        "content_preview_link": "https://file-metadata.nexusmods.com/file/nexus-files-s3-meta/1634/2533/No Man Sky Turkish Translate 6.11-2533-6-11-1761587882.rar.json"
+        "content_preview_link": "https://file-metadata.nexusmods.com/file/production-nexus-files-s3-meta/1634/2533/No Man Sky Turkish Translate 6.11-2533-6-11-1761587882.rar.json"
       },
       {
         "id": [
@@ -439558,7 +439558,7 @@
         "size_kb": 4560,
         "size_in_bytes": 4669099,
         "changelog_html": null,
-        "content_preview_link": "https://file-metadata.nexusmods.com/file/nexus-files-s3-meta/1634/2533/No Man Sky Turkish Translate 6.17-2533-6-17-1764098614.rar.json"
+        "content_preview_link": "https://file-metadata.nexusmods.com/file/production-nexus-files-s3-meta/1634/2533/No Man Sky Turkish Translate 6.17-2533-6-17-1764098614.rar.json"
       },
       {
         "id": [
@@ -439583,7 +439583,7 @@
         "size_kb": 4563,
         "size_in_bytes": 4672973,
         "changelog_html": null,
-        "content_preview_link": "https://file-metadata.nexusmods.com/file/nexus-files-s3-meta/1634/2533/No Man Sky Turkish Translate 6.18-2533-6-18-1765393978.rar.json"
+        "content_preview_link": "https://file-metadata.nexusmods.com/file/production-nexus-files-s3-meta/1634/2533/No Man Sky Turkish Translate 6.18-2533-6-18-1765393978.rar.json"
       },
       {
         "id": [
@@ -439608,7 +439608,7 @@
         "size_kb": 4603,
         "size_in_bytes": 4713115,
         "changelog_html": null,
-        "content_preview_link": "https://file-metadata.nexusmods.com/file/nexus-files-s3-meta/1634/2533/No Man Sky Turkish Translate 6.23-2533-6-23-1774361519.rar.json"
+        "content_preview_link": "https://file-metadata.nexusmods.com/file/production-nexus-files-s3-meta/1634/2533/No Man Sky Turkish Translate 6.23-2533-6-23-1774361519.rar.json"
       },
       {
         "id": [
@@ -439633,7 +439633,7 @@
         "size_kb": 4676,
         "size_in_bytes": 4787942,
         "changelog_html": null,
-        "content_preview_link": "https://file-metadata.nexusmods.com/file/nexus-files-s3-meta/1634/2533/No Man Sky Turkish Translate 6.30-beta-2533-6-30-beta-1775738996.rar.json"
+        "content_preview_link": "https://file-metadata.nexusmods.com/file/production-nexus-files-s3-meta/1634/2533/No Man Sky Turkish Translate 6.30-beta-2533-6-30-beta-1775738996.rar.json"
       },
       {
         "id": [
@@ -439658,7 +439658,7 @@
         "size_kb": 2352,
         "size_in_bytes": 2408558,
         "changelog_html": null,
-        "content_preview_link": "https://file-metadata.nexusmods.com/file/nexus-files-s3-meta/1634/2533/No Man Sky Turkish Translate 6.34-2533-6-34-1777020768.rar.json"
+        "content_preview_link": "https://file-metadata.nexusmods.com/file/production-nexus-files-s3-meta/1634/2533/No Man Sky Turkish Translate 6.34-2533-6-34-1777020768.rar.json"
       },
       {
         "id": [
@@ -439769,8 +439769,8 @@
         "file_id": 50375,
         "name": "No Man Sky Turkish Translate 7.13",
         "version": "7.13",
-        "category_id": 2,
-        "category_name": "UPDATE",
+        "category_id": 4,
+        "category_name": "OLD_VERSION",
         "is_primary": false,
         "size": 2463,
         "file_name": "No Man Sky Turkish Translate 7.13 2533 7.13 2026-11-03T16-58Z lN9fGpRY0.rar",
@@ -439784,6 +439784,31 @@
         "size_in_bytes": 2522991,
         "changelog_html": null,
         "content_preview_link": "https://mod-file-manifests.nexusmods.com/a2/b3/d2/a2b3d293-7877-423c-b595-4e9a306fc394"
+      },
+      {
+        "id": [
+          51001,
+          1634
+        ],
+        "uid": 7017976612665,
+        "file_id": 51001,
+        "name": "No Man Sky Turkish Translate 7.16",
+        "version": "7.16",
+        "category_id": 2,
+        "category_name": "UPDATE",
+        "is_primary": false,
+        "size": 2467,
+        "file_name": "No Man Sky Turkish Translate 7.16 2533 7.16 2026-12-05T09-07Z UKXVZq4M9.rar",
+        "detected_file_extension": "rar",
+        "uploaded_timestamp": 1796461667,
+        "uploaded_time": "2026-12-05T09:07:47.000+00:00",
+        "mod_version": "7.16",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/cf76721b0cc3a45d4d7ac05d73c26f791408668d93cc389d30a52fcfca8b3cd6",
+        "description": "- Türkçe yama oyunun 7.16 sürümüne uyarlandı. Yeni eklenen satırlar çevrilerek aktarıldı.<br />",
+        "size_kb": 2467,
+        "size_in_bytes": 2526703,
+        "changelog_html": null,
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/90/9d/0d/909d0d9c-4dc8-47a8-b116-3cd25b621771"
       }
     ],
     "changelogs": {}
@@ -721232,7 +721257,7 @@
     "version": "7.16",
     "picture_url": "https://staticdelivery.nexusmods.com/mods/1634/images/4840/4840-1795700552-110987004.jpg",
     "author": "dreamzataliban",
-    "updated_timestamp": 1796038747,
+    "updated_timestamp": 1796480993,
     "created_timestamp": 1795700797,
     "description": "[size=5][b]No Man's Sky - Thai Translation (แพตช์ภาษาไทย)[/b][/size]\n<br />แปลไทยโดย [b]dreamzataliban[/b][i][แปลโดย Claude Opus 5.5][/i]\n<br />ม็อดสำหรับ No Man's Sky (PC / Steam) - ทดสอบกับเกมเวอร์ชัน [b]7.16[/b] (Holiday Expeditions 2026)\n<br />\n<br />[line]\n<br />\n<br />[size=4][b]สิ่งที่แปล[/b][/size]\n<br />แปลโดยใช้ AI Claude ช่วยแปล และตรวจทานโดยผู้ทำม็อด\n<br />[list]\n<br />[*]เมนู การตั้งค่า และหน้าจอ HUD ทั้งหมด[/*]\n<br />[*]ภารกิจหลัก ภารกิจรอง บันทึกภารกิจ และคำแนะนำ[/*]\n<br />[*]ไอเทม ทรัพยากร เทคโนโลยี สูตรคราฟต์ และคำอธิบายแคตตาล็อก[/*]\n<br />[*]บทสนทนา NPC เหตุการณ์สุ่ม Nexus กองยาน และการสำรวจ (Expedition)[/*]\n<br />[/list]จำนวนข้อความที่แปล (จากทั้งหมด 85,083 ข้อความในเกมเวอร์ชัน 7.16)\n<br />[list]\n<br />[*]ThaiFull: [b]79,277[/b] ข้อความ (93%)[/*]\n<br />[*]ThaiFullProMax: ประมาณ [b]99%[/b][/*]\n<br />[*]ItemEN: [b]69,887[/b] ข้อความ (82%) เพราะคงชื่อไอเทม ทรัพยากร และเทคโนโลยี 9,390 ชื่อไว้เป็นภาษาอังกฤษ[/*]\n<br />[/list][size=4][b]จุดเด่น[/b][/size]\n<br />[list]\n<br />[*]ฟอนต์ไทยที่รวมเข้ากับฟอนต์เกมทั้ง 9 ไฟล์[/*]\n<br />[*]ไม่ต้องใช้โปรแกรมติดตั้งหรือตัวจัดการม็อด แค่คัดลอกโฟลเดอร์ไปวางในโฟลเดอร์เกม[/*]\n<br />[*]มีให้เลือก 3 แบบ ตามความถนัดของผู้เล่น[/*]\n<br />[/list][size=4][b]มีให้เลือก 3 ไฟล์ (เลือกติดตั้งแค่ไฟล์เดียว)[/b][/size]\n<br />[list]\n<br />[*][b]No Man's Sky ThaiMod V7.16[/b] [b](ThaiFull)[/b] - แปลไทยทั้งหมด รวมชื่อไอเทม ทรัพยากร และเทคโนโลยี (93%)[/*]\n<br />[*][b]No Man's Sky ThaiMod V7.16 (ThaiFullProMax)[/b] - แปลไทยสุด 99% รวมชื่อสุ่มของยาน อาวุธ สัตว์ พืช ไอเทมโบราณ ชื่ออัปเกรด และข้อความในเครดิต[/*]\n<br />[*][b]No Man's Sky ThaiMod V7.16 (ItemEN)[/b] - คงชื่อไอเทม ทรัพยากร เทคโนโลยี ชิ้นส่วนฐาน อาหาร และปลาไว้เป็นภาษาอังกฤษ (ค้นในวิกิหรือคู่มือออนไลน์ได้ง่าย) ส่วนเนื้อหาอื่นเป็นภาษาไทย[/*]\n<br />[/list][size=4][b]สิ่งที่อยู่ในชุดนี้[/b][/size]\n<br />[list]\n<br />[*]โฟลเดอร์ [font=Courier New]GAMEDATA[/font] (ม็อดอยู่ใน [font=Courier New]GAMEDATA&#92;MODS&#92;ThaiTranslation[/font])[/*]\n<br />[*]ไฟล์สัญญาอนุญาตของฟอนต์ไทย [font=Courier New]OFL.txt[/font] (SIL Open Font License)[/*]\n<br />[/list][size=4][b]ไม่ได้แปล (ตั้งใจคงไว้เป็นภาษาอังกฤษ)[/b][/size]\n<br />[list]\n<br />[*]ไฟล์ ThaiFull และ ItemEN: ชื่อที่เกมสุ่มสร้าง (สัตว์ พืช ยาน มัลติทูล) ชื่ออัปเกรด และรายชื่อทีมงาน (Credits)[/*]\n<br />[*]ไฟล์ ThaiFullProMax: เฉพาะชื่อคนในรายชื่อทีมงาน[/*]\n<br />[*]ทุกไฟล์: ชื่อดาวและระบบดาว เพราะเกมสุ่มสร้างจากตัวอักษร ไม่ได้มาจากไฟล์ภาษา[/*]\n<br />[/list][line]\n<br />\n<br />[size=4][b]วิธีติดตั้ง[/b][/size]\n<br />[list=1]\n<br />[*]ปิดเกมก่อน[/*]\n<br />[*]แตกไฟล์ zip[/*]\n<br />[*]คัดลอกโฟลเดอร์ [b]GAMEDATA[/b] ไปวางในโฟลเดอร์เกม No Man's Sky แล้วกดรวมโฟลเดอร์ (ใน Steam: คลิกขวาที่เกม &gt; Manage &gt; Browse local files)[/*]\n<br />[*]ในเกมตั้งภาษาเป็น [b]English[/b] แล้วเล่นได้เลย[/*]\n<br />[/list]ตอนเปิดเกมจะมีหน้าเตือนว่าใช้ม็อด (Mod Warning) ให้กดข้ามได้ตามปกติ\n<br />\n<br />[line]\n<br />\n<br />[size=4][b]วิธีถอนการติดตั้ง[/b][/size]\n<br />[list]\n<br />[*]ลบโฟลเดอร์ [font=Courier New]GAMEDATA&#92;MODS&#92;ThaiTranslation[/font][/*]\n<br />[/list][line]\n<br />\n<br />[size=4][b]ข้อควรรู้[/b][/size]\n<br />[list]\n<br />[*]บทพูดต่างดาวที่ยังไม่ได้เรียนคำ อาจแสดงตัวอักษรต่างดาวติดกันเป็นก้อนยาว เพราะภาษาไทยไม่เว้นวรรคระหว่างคำ[/*]\n<br />[*]เมื่อเกมอัปเดต ข้อความใหม่อาจยังเป็นภาษาอังกฤษจนกว่าม็อดจะอัปเดตตาม[/*]\n<br />[*]ใช้ได้กับเกมลิขสิทธิ์บน Steam[/*]\n<br />[*]เจอคำแปลผิด ข้อความล้นกรอบ หรือสระลอย แจ้งได้ที่แท็บ [b]Posts[/b] หรือ [b]Bugs[/b] พร้อมแนบภาพหน้าจอครับ[/*]\n<br />[/list][line]\n<br />\n<br />[size=5][b]English[/b][/size]\n<br />\n<br />[size=4][b]About[/b][/size]\n<br />A Thai translation mod for [b]No Man's Sky[/b] (PC / Steam) by [b]dreamzataliban[/b][i](translation assisted by Claude Opus 5.5)[/i], including Thai fonts. Translated with the help of AI (Claude) and reviewed by the mod author. Tested with game version [b]7.16[/b] (Holiday Expeditions 2026).\n<br />\n<br />[size=4][b]What's translated[/b][/size]\n<br />[list]\n<br />[*]All menus, settings and HUD[/*]\n<br />[*]Main and side missions, mission log and guides[/*]\n<br />[*]Items, resources, technology, recipes and catalogue descriptions[/*]\n<br />[*]NPC dialogue, random events, Nexus, fleet and Expeditions[/*]\n<br />[/list]Translation coverage (out of 85,083 strings in game version 7.16)\n<br />[list]\n<br />[*]ThaiFull: [b]79,277[/b] strings (93%)[/*]\n<br />[*]ThaiFullProMax: about [b]99%[/b][/*]\n<br />[*]ItemEN: [b]69,887[/b] strings (82%), because 9,390 item, resource and technology names are kept in English[/*]\n<br />[/list][size=4][b]Highlights[/b][/size]\n<br />[list]\n<br />[*]Thai glyphs merged into all 9 game fonts[/*]\n<br />[*]No installer or mod manager needed, just copy a folder into the game folder[/*]\n<br />[*]Three versions to choose from[/*]\n<br />[/list][size=4][b]Three files available (install only one)[/b][/size]\n<br />[list]\n<br />[*][b]No Man's Sky ThaiMod V7.16[/b] (ThaiFull) - full Thai, including item, resource and technology names (93%)[/*]\n<br />[*][b]No Man's Sky ThaiMod V7.16 ThaiFullProMax[/b] - maximum Thai (99%), also translates procedural ship, weapon, creature, flora and relic names, upgrade names and credits text[/*]\n<br />[*][b]No Man's Sky ThaiMod V7.16 ItemEN[/b] - keeps item, resource, technology, base part, food and fish names in English (easy to look up on the wiki); everything else in Thai[/*]\n<br />[/list][size=4][b]What's included[/b][/size]\n<br />[list]\n<br />[*]The [font=Courier New]GAMEDATA[/font] folder (the mod lives in [font=Courier New]GAMEDATA&#92;MODS&#92;ThaiTranslation[/font])[/*]\n<br />[*]Font license file [font=Courier New]OFL.txt[/font] (SIL Open Font License)[/*]\n<br />[/list][size=4][b]Not translated (kept in English on purpose)[/b][/size]\n<br />[list]\n<br />[*]ThaiFull and ItemEN: procedurally generated names (creatures, flora, ships, multi-tools), upgrade names and staff credits[/*]\n<br />[*]ThaiFullProMax: only people's names in the credits[/*]\n<br />[*]All files: planet and system names, which the game builds from random letters[/*]\n<br />[/list][size=4][b]Installation[/b][/size]\n<br />[list=1]\n<br />[*]Close the game.[/*]\n<br />[*]Extract the zip.[/*]\n<br />[*]Copy the [b]GAMEDATA[/b] folder into your No Man's Sky game folder and merge (Steam: right-click the game &gt; Manage &gt; Browse local files).[/*]\n<br />[*]Set the in-game language to [b]English[/b] and play.[/*]\n<br />[/list]The game shows a Mod Warning screen at start-up; just continue.\n<br />\n<br />[size=4][b]Uninstallation[/b][/size]\n<br />[list]\n<br />[*]Delete the folder [font=Courier New]GAMEDATA&#92;MODS&#92;ThaiTranslation[/font][/*]\n<br />[/list][size=4][b]Notes[/b][/size]\n<br />[list]\n<br />[*]Untranslated alien words in NPC speech may appear as one long block, because Thai does not use spaces between words.[/*]\n<br />[*]New text added by game updates may stay in English until the mod is updated.[/*]\n<br />[*]Requires a legitimate Steam copy of the game.[/*]\n<br />[*]Found a bad translation, overflowing text or misplaced Thai vowels? Please report it in the [b]Posts[/b] or [b]Bugs[/b] tab with a screenshot.[/*]\n<br />[/list][line]\n<br />\n<br />[size=4][b]สนับสนุนผู้แปล / Support[/b][/size]\n<br />ม็อดนี้ฟรีและจะฟรีตลอดไป หากชอบและอยากให้กำลังใจ สามารถสนับสนุนค่ากาแฟได้ตามสะดวก (ไม่บังคับ)\n<br />This mod is and will always be free. If you enjoy it and would like to support the work, a tip is appreciated but never required.\n<br />\n<br />[img width=250,height=250]https://i.postimg.cc/syxxhcSF/367575.jpg[/img]\n<br />PromptPay (Thailand)\n<br />\n<br />[line]\n<br />\n<br />[size=4][b]Credits[/b][/size]\n<br />[list]\n<br />[*]Thai translation and modding: [b]dreamzataliban[/b][/*]\n<br />[*]Thai fonts: SIL Open Font License (OFL.txt included in the mod download)[/*]\n<br />[*]No Man's Sky by Hello Games. This is an unofficial fan translation and is not affiliated with or endorsed by the developer or publisher.[/*]\n<br />[/list]",
     "state": "normal",
@@ -721260,7 +721285,7 @@
         "description": "แพตช์ภาษาไทย No Man's Sky เวอร์ชัน 7.15.1 แปล 79,277 จาก 85,083 ข้อความ (93%) ครบทั้งเมนู ภารกิจ ไอเทม เทคโนโลยี บทสนทนา NPC และการสำรวจ พร้อมฟอนต์ไทย ไม่แปล: ชื่อที่เกมสุ่มสร้างและรายชื่อทีมงาน",
         "size_kb": 7154,
         "size_in_bytes": 7325998,
-        "changelog_html": "เพิ่มเครดิตผู้แปล\nเพิ่มเครดิตผู้แปล",
+        "changelog_html": "เพิ่มเครดิตผู้แปล\nเพิ่มเครดิตผู้แปล\nแก้ข้อความระยะในโหมดสแกนแร่/แก๊สที่ถูกตัด\nแก้ข้อความระยะในโหมดสแกนแร่/แก๊สที่ถูกตัด\nแก้ข้อความระยะในโหมดสแกนแร่/แก๊สที่ถูกตัด",
         "content_preview_link": "https://mod-file-manifests.nexusmods.com/51/1c/f0/511cf00d-5062-43d1-94f5-69157beaf792"
       },
       {
@@ -721285,7 +721310,7 @@
         "description": "แพตช์ภาษาไทย No Man's Sky เวอร์ชัน 7.15.1 แบบชื่อไอเทมอังกฤษ แปล 69,887 จาก 85,083 ข้อความ (82%) เหมือนไฟล์หลัก แต่คงชื่อไอเทม ทรัพยากร เทคโนโลยี 9,390 ชื่อเป็นอังกฤษ หาในวิกิง่ายไม่แปล: ชื่อที่เกมสุ่มสร้างและรายชื่อทีมงาน",
         "size_kb": 7234,
         "size_in_bytes": 7407812,
-        "changelog_html": "เพิ่มเครดิตผู้แปล\nเพิ่มเครดิตผู้แปล",
+        "changelog_html": "เพิ่มเครดิตผู้แปล\nเพิ่มเครดิตผู้แปล\nแก้ข้อความระยะในโหมดสแกนแร่/แก๊สที่ถูกตัด\nแก้ข้อความระยะในโหมดสแกนแร่/แก๊สที่ถูกตัด\nแก้ข้อความระยะในโหมดสแกนแร่/แก๊สที่ถูกตัด",
         "content_preview_link": "https://mod-file-manifests.nexusmods.com/1a/2c/ae/1a2caeeb-57b7-427d-8db6-e053f25611e0"
       },
       {
@@ -721310,7 +721335,7 @@
         "description": "แพตช์ภาษาไทย No Man's Sky เวอร์ชัน 7.15.1 แปล 79,277 จาก 85,083 ข้อความ (93%) ครบทั้งเมนู ภารกิจ ไอเทม เทคโนโลยี บทสนทนา NPC และการสำรวจ พร้อมฟอนต์ไทย | ไม่แปล: ชื่อที่เกมสุ่มสร้างและรายชื่อทีมงาน",
         "size_kb": 7154,
         "size_in_bytes": 7326087,
-        "changelog_html": "เพิ่มเครดิตผู้แปล\nเพิ่มเครดิตผู้แปล",
+        "changelog_html": "เพิ่มเครดิตผู้แปล\nเพิ่มเครดิตผู้แปล\nแก้ข้อความระยะในโหมดสแกนแร่/แก๊สที่ถูกตัด\nแก้ข้อความระยะในโหมดสแกนแร่/แก๊สที่ถูกตัด\nแก้ข้อความระยะในโหมดสแกนแร่/แก๊สที่ถูกตัด",
         "content_preview_link": "https://mod-file-manifests.nexusmods.com/a5/56/b8/a556b8f9-ce3e-4108-a7b7-0722bf0cd729"
       },
       {
@@ -721335,7 +721360,7 @@
         "description": "แพตช์ภาษาไทย No Man's Sky เวอร์ชัน 7.15.1 แบบชื่อไอเทมอังกฤษ แปล 69,887 จาก 85,083 ข้อความ (82%) เหมือนไฟล์หลัก แต่คงชื่อไอเทม ทรัพยากร เทคโนโลยี 9,390 ชื่อเป็นอังกฤษ หาในวิกิง่าย | ไม่แปล: ชื่อที่เกมสุ่มสร้างและรายชื่อทีมงาน",
         "size_kb": 7233,
         "size_in_bytes": 7407294,
-        "changelog_html": "เพิ่มเครดิตผู้แปล\nเพิ่มเครดิตผู้แปล",
+        "changelog_html": "เพิ่มเครดิตผู้แปล\nเพิ่มเครดิตผู้แปล\nแก้ข้อความระยะในโหมดสแกนแร่/แก๊สที่ถูกตัด\nแก้ข้อความระยะในโหมดสแกนแร่/แก๊สที่ถูกตัด\nแก้ข้อความระยะในโหมดสแกนแร่/แก๊สที่ถูกตัด",
         "content_preview_link": "https://mod-file-manifests.nexusmods.com/44/5d/5f/445d5f64-f923-4fd5-826a-70ac743e6a61"
       },
       {
@@ -721360,7 +721385,7 @@
         "description": "แพตช์ภาษาไทย No Man's Sky เวอร์ชัน 7.15.1 แบบแปลไทยสุด แปล 84,523 จาก 85,083 ข้อความ (99%) รวมชื่อสุ่มยาน อาวุธ สัตว์ พืช ไอเทมโบราณ ชื่ออัปเกรด และเครดิต | ไม่แปล: ชื่อคนในเครดิต (ชื่อดาวเกมสุ่มจากตัวอักษร จึงยังเป็นอังกฤษ)",
         "size_kb": 7152,
         "size_in_bytes": 7324512,
-        "changelog_html": "เพิ่มเครดิตผู้แปล\nเพิ่มเครดิตผู้แปล",
+        "changelog_html": "เพิ่มเครดิตผู้แปล\nเพิ่มเครดิตผู้แปล\nแก้ข้อความระยะในโหมดสแกนแร่/แก๊สที่ถูกตัด\nแก้ข้อความระยะในโหมดสแกนแร่/แก๊สที่ถูกตัด\nแก้ข้อความระยะในโหมดสแกนแร่/แก๊สที่ถูกตัด",
         "content_preview_link": "https://mod-file-manifests.nexusmods.com/36/83/07/36830766-e34d-4159-a89e-54b698da4f19"
       },
       {
@@ -721372,9 +721397,9 @@
         "file_id": 50949,
         "name": "No Man's Sky ThaiMod V7.15.1 (ThaiFull)",
         "version": "7.15.1",
-        "category_id": 1,
-        "category_name": "MAIN",
-        "is_primary": true,
+        "category_id": 4,
+        "category_name": "OLD_VERSION",
+        "is_primary": false,
         "size": 7154,
         "file_name": "No Man's Sky ThaiMod V7.15.1 (ThaiFull) 4840 7.15.1 2026-11-30T11-37Z xDwj9UsFz.zip",
         "detected_file_extension": "zip",
@@ -721385,7 +721410,7 @@
         "description": "แพตช์ภาษาไทย No Man's Sky เวอร์ชัน 7.15.1 แปล 79,277 จาก 85,083 ข้อความ (93%) ครบทั้งเมนู ภารกิจ ไอเทม เทคโนโลยี บทสนทนา NPC และการสำรวจ พร้อมฟอนต์ไทย | ไม่แปล: ชื่อที่เกมสุ่มสร้างและรายชื่อทีมงาน",
         "size_kb": 7154,
         "size_in_bytes": 7326278,
-        "changelog_html": "เพิ่มเครดิตผู้แปล\nเพิ่มเครดิตผู้แปล",
+        "changelog_html": "เพิ่มเครดิตผู้แปล\nเพิ่มเครดิตผู้แปล\nแก้ข้อความระยะในโหมดสแกนแร่/แก๊สที่ถูกตัด\nแก้ข้อความระยะในโหมดสแกนแร่/แก๊สที่ถูกตัด\nแก้ข้อความระยะในโหมดสแกนแร่/แก๊สที่ถูกตัด",
         "content_preview_link": "https://mod-file-manifests.nexusmods.com/dd/36/c1/dd36c1b1-7e41-43d0-8066-6080da8b5e31"
       },
       {
@@ -721397,8 +721422,8 @@
         "file_id": 50950,
         "name": "No Man's Sky ThaiMod V7.15.1 (ItemEN)",
         "version": "7.15.1",
-        "category_id": 1,
-        "category_name": "MAIN",
+        "category_id": 4,
+        "category_name": "OLD_VERSION",
         "is_primary": false,
         "size": 7233,
         "file_name": "No Man's Sky ThaiMod V7.15.1 (ItemEN) 4840 7.15.1 2026-11-30T11-38Z vlBhwFQfN.zip",
@@ -721410,7 +721435,7 @@
         "description": "แพตช์ภาษาไทย No Man's Sky เวอร์ชัน 7.15.1 แบบชื่อไอเทมอังกฤษ แปล 69,887 จาก 85,083 ข้อความ (82%) เหมือนไฟล์หลัก แต่คงชื่อไอเทม ทรัพยากร เทคโนโลยี 9,390 ชื่อเป็นอังกฤษ หาในวิกิง่าย | ไม่แปล: ชื่อที่เกมสุ่มสร้างและรายชื่อทีมงาน",
         "size_kb": 7233,
         "size_in_bytes": 7407546,
-        "changelog_html": "เพิ่มเครดิตผู้แปล\nเพิ่มเครดิตผู้แปล",
+        "changelog_html": "เพิ่มเครดิตผู้แปล\nเพิ่มเครดิตผู้แปล\nแก้ข้อความระยะในโหมดสแกนแร่/แก๊สที่ถูกตัด\nแก้ข้อความระยะในโหมดสแกนแร่/แก๊สที่ถูกตัด\nแก้ข้อความระยะในโหมดสแกนแร่/แก๊สที่ถูกตัด",
         "content_preview_link": "https://mod-file-manifests.nexusmods.com/95/65/c2/9565c214-4861-4156-bdd6-80bac01ad258"
       },
       {
@@ -721422,8 +721447,8 @@
         "file_id": 50951,
         "name": "No Man's Sky ThaiMod V7.15.1 (ThaiFullProMax)",
         "version": "7.15.1",
-        "category_id": 1,
-        "category_name": "MAIN",
+        "category_id": 4,
+        "category_name": "OLD_VERSION",
         "is_primary": false,
         "size": 7152,
         "file_name": "No Man's Sky ThaiMod V7.15.1 (ThaiFullProMax) 4840 7.15.1 2026-11-30T11-39Z 2B5KARZsF.zip",
@@ -721435,8 +721460,83 @@
         "description": "แพตช์ภาษาไทย No Man's Sky เวอร์ชัน 7.15.1 แบบแปลไทยสุด แปล 84,523 จาก 85,083 ข้อความ (99%) รวมชื่อสุ่มยาน อาวุธ สัตว์ พืช ไอเทมโบราณ ชื่ออัปเกรด และเครดิต | ไม่แปล: ชื่อคนในเครดิต (ชื่อดาวเกมสุ่มจากตัวอักษร จึงยังเป็นอังกฤษ)",
         "size_kb": 7152,
         "size_in_bytes": 7324501,
-        "changelog_html": "เพิ่มเครดิตผู้แปล\nเพิ่มเครดิตผู้แปล",
+        "changelog_html": "เพิ่มเครดิตผู้แปล\nเพิ่มเครดิตผู้แปล\nแก้ข้อความระยะในโหมดสแกนแร่/แก๊สที่ถูกตัด\nแก้ข้อความระยะในโหมดสแกนแร่/แก๊สที่ถูกตัด\nแก้ข้อความระยะในโหมดสแกนแร่/แก๊สที่ถูกตัด",
         "content_preview_link": "https://mod-file-manifests.nexusmods.com/ae/ea/65/aeea65a7-f389-4b75-bff6-ab3a945d0cb4"
+      },
+      {
+        "id": [
+          51006,
+          1634
+        ],
+        "uid": 7017976612670,
+        "file_id": 51006,
+        "name": "No Man's Sky ThaiMod V7.16 (ThaiFull)",
+        "version": "7.16",
+        "category_id": 1,
+        "category_name": "MAIN",
+        "is_primary": true,
+        "size": 7073,
+        "file_name": "No Man's Sky ThaiMod V7.16 (ThaiFull) 4840 7.16 2026-12-05T14-28Z OyPDz29ut.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1796480937,
+        "uploaded_time": "2026-12-05T14:28:57.000+00:00",
+        "mod_version": "7.16",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/60ee5e3c40d1d68e5ca5c425d99d9706d2842cddd86f785be8f1b70e28ae6465",
+        "description": "แพตช์ภาษาไทย No Man's Sky เวอร์ชัน 7.16 แปล 79,277 จาก 85,083 ข้อความ (93%) ครบทั้งเมนู ภารกิจ ไอเทม เทคโนโลยี บทสนทนา NPC และการสำรวจ พร้อมฟอนต์ไทย | ไม่แปล: ชื่อที่เกมสุ่มสร้างและรายชื่อทีมงาน",
+        "size_kb": 7073,
+        "size_in_bytes": 7243421,
+        "changelog_html": null,
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/f4/81/b0/f481b067-3788-4359-bdb4-b8803c9512a8"
+      },
+      {
+        "id": [
+          51007,
+          1634
+        ],
+        "uid": 7017976612671,
+        "file_id": 51007,
+        "name": "No Man's Sky ThaiMod V7.16 (ThaiFullProMax)",
+        "version": "7.16",
+        "category_id": 1,
+        "category_name": "MAIN",
+        "is_primary": false,
+        "size": 7070,
+        "file_name": "No Man's Sky ThaiMod V7.16 (ThaiFullProMax) 4840 7.16 2026-12-05T14-29Z AeW3TdC7e.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1796480971,
+        "uploaded_time": "2026-12-05T14:29:31.000+00:00",
+        "mod_version": "7.16",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/c164e4cff4d5ccf0d9fd89617e468b36e2c4acdc60417e0a8cafaf15687cb608",
+        "description": "แพตช์ภาษาไทย No Man's Sky เวอร์ชัน 7.16 แบบแปลไทยสุด แปล 84,523 จาก 85,083 ข้อความ (99%) รวมชื่อสุ่มยาน อาวุธ สัตว์ พืช ไอเทมโบราณ ชื่ออัปเกรด และเครดิต | ไม่แปล: ชื่อคนในเครดิต (ชื่อดาวเกมสุ่มจากตัวอักษร จึงยังเป็นอังกฤษ)",
+        "size_kb": 7070,
+        "size_in_bytes": 7239910,
+        "changelog_html": null,
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/91/ee/92/91ee9268-e1b4-485f-92fe-efdf70b2cacf"
+      },
+      {
+        "id": [
+          51008,
+          1634
+        ],
+        "uid": 7017976612672,
+        "file_id": 51008,
+        "name": "No Man's Sky ThaiMod V7.16 (ItemEN)",
+        "version": "7.16",
+        "category_id": 1,
+        "category_name": "MAIN",
+        "is_primary": false,
+        "size": 7155,
+        "file_name": "No Man's Sky ThaiMod V7.16 (ItemEN) 4840 7.16 2026-12-05T14-29Z pQZbnWJ3A.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1796480993,
+        "uploaded_time": "2026-12-05T14:29:53.000+00:00",
+        "mod_version": "7.16",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/bb050ee870446c427027162a7ef9a598811a95053427afe9bf43537e4d2d3f22",
+        "description": "แพตช์ภาษาไทย No Man's Sky เวอร์ชัน 7.16 แบบชื่อไอเทมอังกฤษ แปล 69,887 จาก 85,083 ข้อความ (82%) เหมือนไฟล์หลัก แต่คงชื่อไอเทม ทรัพยากร เทคโนโลยี 9,390 ชื่อเป็นอังกฤษ หาในวิกิง่าย | ไม่แปล: ชื่อที่เกมสุ่มสร้างและรายชื่อทีมงาน",
+        "size_kb": 7155,
+        "size_in_bytes": 7327710,
+        "changelog_html": null,
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/ca/81/8a/ca818ace-4f94-45c8-8bd8-026fd81b24b7"
       }
     ],
     "changelogs": {
@@ -721446,6 +721546,14 @@
         "แก้ข้อความระยะในโหมดสแกนแร่/แก๊สที่ถูกตัด",
         "แก้ข้อความระยะในโหมดสแกนแร่/แก๊สที่ถูกตัด",
         "แก้ข้อความระยะในโหมดสแกนแร่/แก๊สที่ถูกตัด"
+      ],
+      "7.16": [
+        "NMS Thai Mod V7.16 (รองรับเกม 7.16 Holiday Expeditions 2026)",
+        "- แปลข้อความใหม่ของแพตช์ 7.16 (ของแต่งฐาน, สัญลักษณ์ใหม่, ตั้งค่า FSR4 ฯลฯ)",
+        "- อัปเดตคำแปลที่เกมแก้ข้อความต้นฉบับ",
+        "- แก้ข้อความถูกตัด: คำอธิบายในหน้าตั้งค่า, ชื่อดาวที่ยังไม่ค้นพบ, ข้อความพัลส์เอนจิน",
+        "- แก้ข้อความซ้อนกันในแผนที่กาแล็กซี (จุดหมาย/ตัวกรอง)",
+        "มี 3 แบบ: ThaiFull / ItemEN (ชื่อไอเทมอังกฤษ) / ThaiFullProMax"
       ]
     }
   },
