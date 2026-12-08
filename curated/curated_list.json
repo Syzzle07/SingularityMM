@@ -721685,9 +721685,9 @@
     "version": "1",
     "picture_url": "https://staticdelivery.nexusmods.com/mods/1634/images/4854/4854-1795721335-1314716375.png",
     "author": "kat6",
-    "updated_timestamp": 1795721438,
+    "updated_timestamp": 1796692875,
     "created_timestamp": 1795721438,
-    "description": "[heading][u][color=#ff7700]Features[/color][/u][/heading]\n<br />[list]\n<br />[*][b]25 unique scanning functions[/b] accessible directly from your starship's Economy Scanner through the X quick menu.[/*]\n<br />[*][b]Deep Range Planetary Scanner[/b] – Locate specific planetary biomes across nearby star systems.[/*]\n<br />[*][b]Points Of Interest Scanner[/b] – Locate structures, landmarks, and other points of interest within your current star system.[/*]\n<br />[*]Unlimited scans without resource consumption.[/*]\n<br />[*]Integrated into the native game interface.[/*]\n<br />[*]No additional mod dependencies.[/*]\n<br />[/list][color=#ffff00][u]Planetary Searches[/u][/color]\n<br />[list]\n<br />[*]Living Worlds – Lush and paradise planets[/*]\n<br />[*]Desert Worlds[/*]\n<br />[*]Ocean Worlds[/*]\n<br />[*]Volcanic Worlds[/*]\n<br />[*]Gas Giants[/*]\n<br />[*]Frozen Worlds[/*]\n<br />[*]Extreme Worlds – Planets with extreme weather[/*]\n<br />[/list][color=#ffff00][u]Points Of Interest[/u][/color]\n<br />[list]\n<br />[*]Portals[/*]\n<br />[*]Planetary Archives[/*]\n<br />[*]Ancient Ruins[/*]\n<br />[*]Dig Sites[/*]\n<br />[*]Alien Monoliths[/*]\n<br />[*]Ancient Plaques[/*]\n<br />[*]Trading Posts[/*]\n<br />[*]Minor Settlements[/*]\n<br />[*]Observatories[/*]\n<br />[*]Transmission Towers[/*]\n<br />[*]Manufacturing Facilities[/*]\n<br />[*]Abandoned Buildings[/*]\n<br />[*]Crashed Starships[/*]\n<br />[*]Crashed Freighters[/*]\n<br />[*]Sentinel Interceptors[/*]\n<br />[*]Harmonic Camps[/*]\n<br />[*]Underwater Ruins[/*]\n<br />[*]Sunken Freighters[/*]\n<br />[/list][b]Explore with purpose. Spend less time searching and more time discovering the universe.[/b]\n<br />\n<br />[b][youtube]GBtZ7Kb3TbQ[/youtube][/b]",
+    "description": "[heading][u][color=#ff7700]Features[/color][/u][/heading]\n<br />[list]\n<br />[*][b]25 unique scanning functions[/b] accessible directly from your starship's Economy Scanner through the X quick menu.[/*]\n<br />[*][b]Deep Range Planetary Scanner[/b] – Locate specific planetary biomes across nearby star systems.[/*]\n<br />[*][b]Points Of Interest Scanner[/b] – Locate structures, landmarks, and other points of interest within your current star system.[/*]\n<br />[*]Unlimited scans without resource consumption.[/*]\n<br />[*]Integrated into the native game interface.[/*]\n<br />[*]No additional mod dependencies.[/*]\n<br />[/list][color=#ffff00][u]Planetary Searches[/u][/color]\n<br />[list]\n<br />[*]Living Worlds – Lush and paradise planets[/*]\n<br />[*]Desert Worlds[/*]\n<br />[*]Ocean Worlds[/*]\n<br />[*]Volcanic Worlds[/*]\n<br />[*]Gas Giants[/*]\n<br />[*]Frozen Worlds[/*]\n<br />[*]Extreme Worlds – Planets with extreme weather[/*]\n<br />[/list][color=#ffff00][u]Points Of Interest[/u][/color]\n<br />[list]\n<br />[*]Portals[/*]\n<br />[*]Planetary Archives[/*]\n<br />[*]Ancient Ruins[/*]\n<br />[*]Dig Sites[/*]\n<br />[*]Alien Monoliths[/*]\n<br />[*]Ancient Plaques[/*]\n<br />[*]Trading Posts[/*]\n<br />[*]Minor Settlements[/*]\n<br />[*]Observatories[/*]\n<br />[*]Transmission Towers[/*]\n<br />[*]Manufacturing Facilities[/*]\n<br />[*]Abandoned Buildings[/*]\n<br />[*]Crashed Starships[/*]\n<br />[*]Crashed Freighters[/*]\n<br />[*]Sentinel Interceptors[/*]\n<br />[*]Harmonic Camps[/*]\n<br />[*]Underwater Ruins[/*]\n<br />[*]Sunken Freighters[/*]\n<br />[/list][heading][b][u][color=#ff7700]Deep Range Scanner II – v1.0[/color][/u][/b][/heading]\n<br />[b]Deep Range Scanner II greatly expands planetary discovery with 27 live search options. Each planetary category now includes options to specifically locate planets with orbiting moons or planetary rings.\n<br />The new Earth Like category allows players to search for lush planets with green grass, blue daytime skies, and blue oceans, with optional moon or ring requirements.\n<br />All searches are performed dynamically, with automatic galaxy map navigation.\n<br />Simple drag-and-drop installation. No additional software required.\n<br />[/b]\n<br />[heading][b][u][color=#ffff00]Realistic Star Systems – Compatibility Patch[/color][/u][/b][/heading]\n<br />[b]This optional compatibility patch allows Deep Range Scanner II and Realistic Star Systems to operate together without DLL conflicts.\n<br />It preserves advanced planetary searches alongside expanded star systems, increased moon distances, enlarged moons, and existing pulse drive adjustments.\n<br />Both mods must be installed before applying this patch. Simply extract it into your main No Man's Sky installation directory.\n<br />Compatibility with both mods running simultaneously is currently experimental.[/b]\n<br />\n<br />[b][color=#ffff00][u]Explore with purpose. Spend less time searching and more time discovering the universe.[/u][/color][/b]\n<br />\n<br />[b][youtube]GBtZ7Kb3TbQ[/youtube][/b]",
     "state": "normal",
     "warningMessage": "",
     "files": [
@@ -721702,7 +721702,7 @@
         "version": "1",
         "category_id": 1,
         "category_name": "MAIN",
-        "is_primary": true,
+        "is_primary": false,
         "size": 20,
         "file_name": "Deep Range Scanner 4854 1 2026-11-26T19-29Z rv2uEjpEL.rar",
         "detected_file_extension": "rar",
@@ -721715,6 +721715,81 @@
         "size_in_bytes": 21169,
         "changelog_html": null,
         "content_preview_link": "https://mod-file-manifests.nexusmods.com/ca/58/2e/ca582e5d-cd31-40c6-88e8-b651403008a9"
+      },
+      {
+        "id": [
+          51024,
+          1634
+        ],
+        "uid": 7017976612688,
+        "file_id": 51024,
+        "name": "Deep Range Scanner II V1.0",
+        "version": "1",
+        "category_id": 4,
+        "category_name": "OLD_VERSION",
+        "is_primary": false,
+        "size": 48,
+        "file_name": "Deep Range Scanner II V1.0 4854 1 2026-12-08T00-59Z FpHgXM7ZM.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1796691543,
+        "uploaded_time": "2026-12-08T00:59:03.000+00:00",
+        "mod_version": "1",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/0d4deeac25c7efebb54bf9eaa37173bae3d0a45e6cdd9df4f94677af854a66bb",
+        "description": "",
+        "size_kb": 48,
+        "size_in_bytes": 49749,
+        "changelog_html": null,
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/1e/32/0d/1e320de7-ad47-4294-a234-830d7e281205"
+      },
+      {
+        "id": [
+          51025,
+          1634
+        ],
+        "uid": 7017976612689,
+        "file_id": 51025,
+        "name": "Realistic Star Systems Compatibility",
+        "version": "1",
+        "category_id": 5,
+        "category_name": "MISCELLANEOUS",
+        "is_primary": false,
+        "size": 11,
+        "file_name": "Realistic Star Systems Compatibility 4854 1 2026-12-08T01-00Z kAMZq0aWT.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1796691628,
+        "uploaded_time": "2026-12-08T01:00:28.000+00:00",
+        "mod_version": "1",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/45794cb1ff8cc8c60eb6fe8b1e402f766ce80edaee3e1593be37d0e2eea80808",
+        "description": "",
+        "size_kb": 11,
+        "size_in_bytes": 11479,
+        "changelog_html": null,
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/c3/d5/65/c3d565b1-ec30-4003-bec5-3d8ca2e3851a"
+      },
+      {
+        "id": [
+          51026,
+          1634
+        ],
+        "uid": 7017976612690,
+        "file_id": 51026,
+        "name": "Deep Range Scanner II V1.0",
+        "version": "2",
+        "category_id": 1,
+        "category_name": "MAIN",
+        "is_primary": true,
+        "size": 48,
+        "file_name": "Deep Range Scanner II V1.0 4854 2 2026-12-08T01-21Z 31ISml2oD.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1796692875,
+        "uploaded_time": "2026-12-08T01:21:15.000+00:00",
+        "mod_version": "2",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/3bba7ee428bc2b97a032d34b0fd5a335ea4265551457f5e49acaaeaba2e249f1",
+        "description": "",
+        "size_kb": 48,
+        "size_in_bytes": 49835,
+        "changelog_html": null,
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/46/27/2a/46272a0a-1dc7-47b1-9f1b-5356185867d7"
       }
     ],
     "changelogs": {}
@@ -722303,5 +722378,1020 @@
       }
     ],
     "changelogs": {}
+  },
+  {
+    "mod_id": 4864,
+    "name": "Corvettes and Coffee Decal in Game",
+    "summary": "replaces \"Peeping Fauna\" sticker image with the C&amp;C decal image. left names in build menus for accessibility.",
+    "version": "1",
+    "picture_url": "https://staticdelivery.nexusmods.com/mods/1634/images/4864/4864-1796086292-1626904605.png",
+    "author": "yourdreamgirl94",
+    "updated_timestamp": 1796086429,
+    "created_timestamp": 1796086429,
+    "description": "[size=4][b]Description[/b][/size]\n<br />[size=3][color=#D4D4D8]Replaces Peeping Fauna with C&amp;C decal image[/color][/size]\n<br />\n<br />[size=4][b]Installation instructions[/b][/size]\n<br />[size=3][color=#D4D4D8]install folder into MOD folder. or use whatever MOD manager tool you may have[/color][/size]\n<br />\n<br />[size=4][b]Main features[/b][/size]\n<br />[size=3][color=#D4D4D8]high def image of C&amp;C Decal [/color][/size]\n<br />\n<br />[size=4][b]Requirements[/b][/size]\n<br />[size=3][color=#D4D4D8]current updates 7.15.01[/color][/size]\n<br />\n<br />[size=4][b]Shout outs[/b][/size]\n<br />To MaverickNMS and all of the C&amp;C Community",
+    "state": "normal",
+    "warningMessage": "",
+    "files": [
+      {
+        "id": [
+          50953,
+          1634
+        ],
+        "uid": 7017976612617,
+        "file_id": 50953,
+        "name": "CandC Decal",
+        "version": "1",
+        "category_id": 1,
+        "category_name": "MAIN",
+        "is_primary": true,
+        "size": 519,
+        "file_name": "CandC Decal 4864 1 2026-12-01T00-53Z eV714amO3.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1796086406,
+        "uploaded_time": "2026-12-01T00:53:26.000+00:00",
+        "mod_version": "1",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/454ee30051a7319b5f14380c47a2230732a9b993838fefb6546b42f5b32157ea",
+        "description": "",
+        "size_kb": 519,
+        "size_in_bytes": 532398,
+        "changelog_html": null,
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/e9/31/7c/e9317c3e-14e6-49d8-8dec-e874f16945cc"
+      }
+    ],
+    "changelogs": {}
+  },
+  {
+    "mod_id": 4866,
+    "name": "Star Wars-Inspired Music Overhaul",
+    "summary": "A galactic space-opera soundtrack overhaul for No Man's Sky. inspired by classic Star Wars-style orchestral scores, 100% royalty-free and copyright-safe.",
+    "version": "2.5.4",
+    "picture_url": "https://staticdelivery.nexusmods.com/mods/1634/images/4866/4866-1796293185-139337362.png",
+    "author": "OrionNMS",
+    "updated_timestamp": 1796683650,
+    "created_timestamp": 1796294761,
+    "description": "[center]\n<br />[size=6][color=#FFE81F][b][img width=422]https://staticdelivery.nexusmods.com/mods/1634/images/4866/4866-1796293055-1413346598.png[/img][/b][/color][/size][/center]\n<br />[center][size=6][color=#FFE81F][b]MUSIC OVERHAUL[/b][/color][/size]\n<br />[color=#66B2FF][i]A Galactic Space-Opera Soundtrack for No Man's Sky[/i][/color]\n<br />[size=2]81 Orchestral, Sci-Fi &amp; Ambient Tracks • 18 Dynamic Contexts • 100% Royalty-Free[/size]\n<br />[/center]\n<br />\n<br />[quote][color=#FFE81F][b]NMS Music Overhaul[/b][/color] replaces the vanilla soundtrack with inspired classic [b][i]Star Wars[/i]-style[/b] space musics without any copyrighted OSTs.[/quote][size=4][color=#FFE81F][b]▌ KEY FEATURES[/b][/color][/size]\n<br />[list]\n<br />[*][color=#66B2FF][b]18 Dynamic Musical Contexts[/b][/color] — Reacts in real time to Main Menu, Planetary Biomes (Normal, Toxic, Radioactive, Hot, Cold, Storms), Caves, Underwater, Deep Space, Space Stations, Space Anomaly, Freighters, Derelict Freighters, Settlements, Cantina, Ground Combat, and Space Battles.[/*]\n<br />[*][color=#66B2FF][b]Interactive F9 Music Manager[/b][/color] — Enable/disable individual tracks (ON/OFF), play/preview any track on demand, or live-rescan newly added/removed external tracks without restarting the game.[/*]\n<br />[*][color=#66B2FF][b]Seamless Crossfading &amp; Volume Sync[/b][/color] — Automatically follows your in-game Music Volume slider, mutes vanilla music cleanly, and applies gradual distant/muffled acoustics inside the main menu, space stations, bases, freighters, anomaly, and underwater.[/*]\n<br />[*][color=#66B2FF][b]Smart Pacing &amp; Context Memory[/b][/color] — Natural 1–2 min atmospheric silence breaks, smooth underwater planet-track continuity, and automatic crossfade resume back to the previous track when returning to a context.[/*]\n<br />[*][color=#66B2FF][b]Balanced &amp; Weighted Rotation[/b][/color] — Consistent volume across all 81 tracks with smart weighting so calm ambient themes breathe in space/planets while signature space-opera themes shine.[/*]\n<br />[/list][line]\n<br />[size=4][color=#FFE81F][b]▌ UPDATE LOG[/b][/color][/size]\n<br />[color=#66B2FF][b]v2.5.4 — External Tracks, Interactive F9 Manager &amp; Immersion Overhaul[/b][/color]\n<br />[list]\n<br />[*][b]External Music Folder:[/b] All 81 tracks now live in\n<br />[code]GAMEDATA&#92;MODS&#92;nms_music_overhaul_assets&#92;tracks&#92;[/code][/*]\n<br />[*][b]Interactive F9 Music Manager:[/b] Toggle any track ON/OFF (saved automatically), play/preview tracks on demand, live [b]RESCAN[/b] external folders in-game, and quick [b]F8 / F9 / F10 / F11[/b] reference.[/*]\n<br />[*][b]F11 Vanilla Toggle:[/b] Press [b]F11[/b] anytime to switch back to Vanilla NMS music (automatically mutes the mod and restores clarity).[/*]\n<br />[*][b]Underwater Continuity &amp; Context Resume:[/b] Keeps the planet track muffled underwater until the next song, and crossfades back to your previous track when returning to a context.[/*]\n<br />[*][b]Track Weighting &amp; Sensor Fixes:[/b] Calmer Space/Planet rotation (with boosted [i]Deep Space Array[/i], [i]Space Documentary[/i], and [i]Space Cantina[/i] in Stations/Anomaly).[/*]\n<br />[/list][line]\n<br />[size=4][color=#FFE81F][b]▌ HOTKEYS[/b][/color][/size]\n<br />[list]\n<br />[*][color=#FFE81F][b]F8[/b][/color] — Skip to another track in the current context[/*]\n<br />[*][color=#FFE81F][b]F9[/b][/color] — Open / close the interactive Music Manager (toggle tracks ON/OFF, play, rescan)[/*]\n<br />[*][color=#FFE81F][b]F10[/b][/color] — Mute / unmute NMS Music Overhaul[/*]\n<br />[*][color=#FFE81F][b]F11[/b][/color] — Toggle Vanilla NMS music (unmutes vanilla &amp; mutes mod)[/*]\n<br />[/list][line]\n<br />[size=4][color=#FFE81F][b]▌ INSTALLATION (1 STEP — STANDALONE)[/b][/color][/size]\n<br />[list=1]\n<br />[*]Extract the ZIP directly into your [b]No Man's Sky[/b] root folder:\n<br />[code]C:&#92;Program Files (x86)&#92;Steam&#92;steamapps&#92;common&#92;No Man's Sky&#92;[/code][/*]\n<br />[*]Launch the game! Verify these files and folder are in place:\n<br />[code]Binaries&#92;winmm.dll\n<br />Binaries&#92;OrionCore.dll\n<br />GAMEDATA&#92;MODS&#92;nms_music_overhaul.orionmod\n<br />GAMEDATA&#92;MODS&#92;nms_music_overhaul_assets&#92;tracks&#92;[/code][/*]\n<br />[/list][line]\n<br />[size=4][color=#FFE81F][b]▌ POWERED BY ORION STUDIO &amp; SDK (OPEN SOURCE / MIT)[/b][/color][/size]\n<br />This mod is built with [url=https://github.com/DobbiyOfc/NMS-Orion-Modding][color=#66B2FF][b]Orion Studio / Orion SDK[/b][/color][/url] an open-source Luau modding framework for [i]No Man's Sky[/i]\n<br />[url=https://github.com/DobbiyOfc/NMS-Orion-Modding][color=#FFE81F][b]Orion Studio on GitHub[/b][/color][/url]!\n<br />[line]\n<br />[size=4][color=#FFE81F][b]▌ MUSIC LICENSES &amp; CREDITS[/b][/color][/size]\n<br />[list]\n<br />[*][color=#66B2FF][b]CC0 1.0 / Public Domain (34 tracks):[/b][/color] [i]Gustav Holst – The Planets, Op. 32[/i] (Internet Archive CC0) &amp; curated tracks from [b]OpenGameArt.org (CC0 1.0)[/b].[/*]\n<br />[*][color=#FFE81F][b]Lead Composer — Luis Humanoide (47 tracks, Pixabay Content License):[/b][/color] Orchestral &amp; sci-fi tracks — [url=https://www.instagram.com/luis_humanoide/][color=#FF77AA][b]Instagram (@luis_humanoide)[/b][/color][/url] • [url=https://pixabay.com/users/luis_humanoide-12661853/][color=#66B2FF]Pixabay Profile[/color][/url].[/*]\n<br />[*]Full per-track manifest is included in [b]LICENSES_AND_CREDITS.md[/b] inside the archive.[/*]\n<br />[/list][line]\n<br />[color=#FFE81F][b]▌ ADDING OR REMOVING MUSIC (OPTIONAL)[/b][/color]\n<br />Drop or delete [b].ogg[/b], [b].mp3[/b], [b].wav[/b], or [b].flac[/b] files directly inside\n<br />[code]GAMEDATA&#92;MODS&#92;nms_music_overhaul_assets&#92;tracks&#92;&lt;context&gt;&#92;[/code]— then press [b]F9[/b] in-game and click [b]RESCAN[/b] (or press [b]R[/b]) to reload immediately! [i](See HOW_TO_ADD_MUSIC.txt inside for [w=] weight and [g=] gain tags.)[/i]\n<br />",
+    "state": "normal",
+    "warningMessage": "",
+    "files": [
+      {
+        "id": [
+          50975,
+          1634
+        ],
+        "uid": 7017976612639,
+        "file_id": 50975,
+        "name": "NMS Music Overhaul V1.0.0 Nexus",
+        "version": "1",
+        "category_id": 4,
+        "category_name": "OLD_VERSION",
+        "is_primary": false,
+        "size": 138326,
+        "file_name": "NMS Music Overhaul V1.0.0 Nexus 4866 1 2026-12-03T10-41Z QR3q07rTv.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1796294462,
+        "uploaded_time": "2026-12-03T10:41:02.000+00:00",
+        "mod_version": "1",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/47fbbe8484f77094ef4a24b28fe56a2c5a1745f8d4d389331177810445ab0d51",
+        "description": "",
+        "size_kb": 138326,
+        "size_in_bytes": 141646670,
+        "changelog_html": null,
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/9e/62/79/9e62791c-2275-4253-89b8-ea228b926e63"
+      },
+      {
+        "id": [
+          50976,
+          1634
+        ],
+        "uid": 7017976612640,
+        "file_id": 50976,
+        "name": "NMS Music Overhaul V1.0.0 Nexus",
+        "version": "2",
+        "category_id": 4,
+        "category_name": "OLD_VERSION",
+        "is_primary": false,
+        "size": 138330,
+        "file_name": "NMS Music Overhaul V1.0.0 Nexus 4866 2 2026-12-03T13-39Z 8gT07OIdl.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1796305162,
+        "uploaded_time": "2026-12-03T13:39:22.000+00:00",
+        "mod_version": "2",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/28f1a7eacecca5f1a721f7f9684b6d21b433c2d6e39ce7a717fe83fadf590801",
+        "description": "",
+        "size_kb": 138330,
+        "size_in_bytes": 141650259,
+        "changelog_html": null,
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/95/64/63/95646313-b956-4f43-8209-47b535c507a8"
+      },
+      {
+        "id": [
+          50977,
+          1634
+        ],
+        "uid": 7017976612641,
+        "file_id": 50977,
+        "name": "NMS Music Overhaul V1.0.0 Nexus",
+        "version": "3",
+        "category_id": 7,
+        "category_name": "ARCHIVED",
+        "is_primary": false,
+        "size": 138330,
+        "file_name": "NMS Music Overhaul V1.0.0 Nexus 4866 3 2026-12-03T14-57Z oPfwFL8GV.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1796309862,
+        "uploaded_time": "2026-12-03T14:57:42.000+00:00",
+        "mod_version": "3",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/ce03fc098619a2ffda1eaee5f17f84be3dbbdfa21b1dcf2b5ad63e450bb186f8",
+        "description": "Fixed gamepad bugs",
+        "size_kb": 138330,
+        "size_in_bytes": 141650533,
+        "changelog_html": null,
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/c2/61/d2/c261d297-06b6-452d-9a30-c3f67179b203"
+      },
+      {
+        "id": [
+          50981,
+          1634
+        ],
+        "uid": 7017976612645,
+        "file_id": 50981,
+        "name": "NMS Music Overhaul V1.0.0 Nexus",
+        "version": "4",
+        "category_id": 4,
+        "category_name": "OLD_VERSION",
+        "is_primary": false,
+        "size": 138330,
+        "file_name": "NMS Music Overhaul V1.0.0 Nexus 4866 4 2026-12-03T16-59Z tScz2hUYR.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1796317155,
+        "uploaded_time": "2026-12-03T16:59:15.000+00:00",
+        "mod_version": "4",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/dae410b5a5df4dd57a8f3e6444ddf75f50c9f5e6d93ddc684b9e2d78bf2746bc",
+        "description": "Fixed gamepad bugs",
+        "size_kb": 138330,
+        "size_in_bytes": 141650403,
+        "changelog_html": null,
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/bd/5e/9c/bd5e9cb7-ee12-4830-82b6-13b585542f93"
+      },
+      {
+        "id": [
+          50989,
+          1634
+        ],
+        "uid": 7017976612653,
+        "file_id": 50989,
+        "name": "NMS Music Overhaul V2.5.1",
+        "version": "5",
+        "category_id": 4,
+        "category_name": "OLD_VERSION",
+        "is_primary": false,
+        "size": 138332,
+        "file_name": "NMS Music Overhaul V2.5.1 4866 5 2026-12-04T00-57Z hfsARgqev.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1796345821,
+        "uploaded_time": "2026-12-04T00:57:01.000+00:00",
+        "mod_version": "5",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/4331f05bb472335cb0dea2e628043ed27b88a0f25769f18971ae4670c688f94b",
+        "description": "Fixed a bug that prevented music from “Space” from playing in “Space” (it continued from the previous context)",
+        "size_kb": 138332,
+        "size_in_bytes": 141652230,
+        "changelog_html": "Fixed a bug that prevented music from “Space” from playing in “Space” (it continued from the previous context)",
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/60/e5/8a/60e58a5b-16f1-4fa3-a200-b4c02ee0525b"
+      },
+      {
+        "id": [
+          50994,
+          1634
+        ],
+        "uid": 7017976612658,
+        "file_id": 50994,
+        "name": "NMS Music Overhaul V2.5.4",
+        "version": "6",
+        "category_id": 7,
+        "category_name": "ARCHIVED",
+        "is_primary": false,
+        "size": 140322,
+        "file_name": "NMS Music Overhaul V2.5.4 4866 6 2026-12-04T17-24Z AeW3TdC19.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1796405099,
+        "uploaded_time": "2026-12-04T17:24:59.000+00:00",
+        "mod_version": "6",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/44242de11bd2bb46f105e55367f988678fe98cf6c77ec8fa0fb628948de18b78",
+        "description": "You can now replace the songs in the “assets” folder<br />- Never add or remove existing folders<br />- Only remove or add songs",
+        "size_kb": 140322,
+        "size_in_bytes": 143690268,
+        "changelog_html": "v2.5.1 — External Music Folder, Interactive F9 Manager &amp; Immersion Overhaul\n- Externalized all 81 tracks to GAMEDATA&#92;MODS&#92;nms_music_overhaul_assets&#92;tracks&#92; (add or delete .ogg/.mp3/.wav/.flac tracks freely; lightweight 3.6 MB .orionmod).\n- New interactive F9 Music Manager (Mouse &amp; Keyboard): enable/disable tracks (saved persistently), preview/play any track immediately, RESCAN external folders live without restarting, and clear F8/F9/F10/F11 hotkey guide.\n- Added F11 hotkey to toggle Vanilla NMS music (automatically mutes/unmutes the mod).\n- Gradual volume &amp; low-pass muffle transitions: distant/muffled acoustics in Main Menu, Space Stations, and Base Interiors, with deeper distance in Freighters and Space Anomaly.",
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/5d/a9/b4/5da9b4b7-5bb5-4bed-8244-680e31206642"
+      },
+      {
+        "id": [
+          50995,
+          1634
+        ],
+        "uid": 7017976612659,
+        "file_id": 50995,
+        "name": "NMS Music Overhaul V2.5.4",
+        "version": "6",
+        "category_id": 4,
+        "category_name": "OLD_VERSION",
+        "is_primary": false,
+        "size": 140322,
+        "file_name": "NMS Music Overhaul V2.5.4 4866 6 2026-12-04T17-36Z lN9fGpRUy.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1796405775,
+        "uploaded_time": "2026-12-04T17:36:15.000+00:00",
+        "mod_version": "6",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/44d2b45dae9587190167380074b9ca95dc001c2fb5518a8da34e34712c6723e8",
+        "description": "You can now replace the songs in the “assets” folder<br />- Never add or remove existing folders<br />- Only remove or add songs",
+        "size_kb": 140322,
+        "size_in_bytes": 143690187,
+        "changelog_html": "v2.5.1 — External Music Folder, Interactive F9 Manager &amp; Immersion Overhaul\n- Externalized all 81 tracks to GAMEDATA&#92;MODS&#92;nms_music_overhaul_assets&#92;tracks&#92; (add or delete .ogg/.mp3/.wav/.flac tracks freely; lightweight 3.6 MB .orionmod).\n- New interactive F9 Music Manager (Mouse &amp; Keyboard): enable/disable tracks (saved persistently), preview/play any track immediately, RESCAN external folders live without restarting, and clear F8/F9/F10/F11 hotkey guide.\n- Added F11 hotkey to toggle Vanilla NMS music (automatically mutes/unmutes the mod).\n- Gradual volume &amp; low-pass muffle transitions: distant/muffled acoustics in Main Menu, Space Stations, and Base Interiors, with deeper distance in Freighters and Space Anomaly.",
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/7f/90/17/7f901714-541a-4107-b5ac-33a6c6d7d33c"
+      },
+      {
+        "id": [
+          51014,
+          1634
+        ],
+        "uid": 7017976612678,
+        "file_id": 51014,
+        "name": "NMS Music Overhaul V2.5.5",
+        "version": "7",
+        "category_id": 4,
+        "category_name": "OLD_VERSION",
+        "is_primary": false,
+        "size": 140556,
+        "file_name": "NMS Music Overhaul V2.5.5 4866 7 2026-12-06T15-22Z HZO4arlyT.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1796570555,
+        "uploaded_time": "2026-12-06T15:22:35.000+00:00",
+        "mod_version": "7",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/aaf5af237d33a37b503c8c48f5572017d6b792cdeffc18796f0fe4936eea49f2",
+        "description": "You can now replace the songs in the “assets” folder<br />- Never add or remove existing folders<br />- Only remove or add songs",
+        "size_kb": 140556,
+        "size_in_bytes": 143929427,
+        "changelog_html": "General improvements &amp; fix",
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/37/a5/fb/37a5fb7a-b5b2-4736-962d-c42a714219ba"
+      },
+      {
+        "id": [
+          51022,
+          1634
+        ],
+        "uid": 7017976612686,
+        "file_id": 51022,
+        "name": "NMS Music Overhaul V2.5.5",
+        "version": "8",
+        "category_id": 4,
+        "category_name": "OLD_VERSION",
+        "is_primary": false,
+        "size": 231807,
+        "file_name": "NMS Music Overhaul V2.5.5 4866 8 2026-12-07T18-44Z YjQ5seMR8.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1796669080,
+        "uploaded_time": "2026-12-07T18:44:40.000+00:00",
+        "mod_version": "8",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/6758f83147a8a345147e39cdc36d987d0d7f4ebe99f818eec542ebf2a2e30e84",
+        "description": "v2.6.0: Fixed OrionCore.dll external track loading, added auto energy/volume balancing for calm planets...",
+        "size_kb": 231807,
+        "size_in_bytes": 237370863,
+        "changelog_html": "## Changelog — Version 2.6.0\n### Fixes &amp; Stability\n- **Fixed default vanilla music playing instead of mod tracks:** Updated the bundled `OrionCore.dll` to properly read the external `nms_music_overhaul_assets` folder and increased the startup boot budget so large track libraries never fail to initialize.\n- **Fixed false storm detection on extreme planets:** Extreme toxic and radioactive planets are no longer mistaken for storms; storm detection now tracks per-planet baselines and triggers only on real weather spikes.\n- **Improved Settlement detection:** Now detects settlements reliably via UI pages, Wwise events, and a 220u settlement anchor.\nVersion 2.6.0\nFixes &amp; Stability\n- Fixed OrionCore.dll external track loading and increased the startup boot budget so nms_music_overhaul_assets always initializes instead of falling back to vanilla music.\nNew Features\n- Zero-Byte .repeat Track Sharing: Reuse tracks across multiple context.",
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/b9/44/d4/b944d426-2be6-41a8-babe-b93f244e4e22"
+      },
+      {
+        "id": [
+          51023,
+          1634
+        ],
+        "uid": 7017976612687,
+        "file_id": 51023,
+        "name": "NMS Music Overhaul V2.6.0",
+        "version": "9",
+        "category_id": 1,
+        "category_name": "MAIN",
+        "is_primary": true,
+        "size": 231807,
+        "file_name": "NMS Music Overhaul V2.6.0 4866 9 2026-12-07T22-47Z 58qnW1yTT.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1796683650,
+        "uploaded_time": "2026-12-07T22:47:30.000+00:00",
+        "mod_version": "9",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/6758f83147a8a345147e39cdc36d987d0d7f4ebe99f818eec542ebf2a2e30e84",
+        "description": "v2.6.0: Fixed OrionCore.dll external track loading, added auto energy/volume balancing for calm planets...",
+        "size_kb": 231807,
+        "size_in_bytes": 237370863,
+        "changelog_html": null,
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/f3/6f/4b/f36f4baf-f699-4f3e-a235-19db5b649596"
+      }
+    ],
+    "changelogs": {
+      "5": [
+        "Fixed a bug that prevented music from “Space” from playing in “Space” (it continued from the previous context)"
+      ],
+      "6": [
+        "v2.5.1 — External Music Folder, Interactive F9 Manager &amp; Immersion Overhaul",
+        "- Externalized all 81 tracks to GAMEDATA&#92;MODS&#92;nms_music_overhaul_assets&#92;tracks&#92; (add or delete .ogg/.mp3/.wav/.flac tracks freely; lightweight 3.6 MB .orionmod).",
+        "- New interactive F9 Music Manager (Mouse &amp; Keyboard): enable/disable tracks (saved persistently), preview/play any track immediately, RESCAN external folders live without restarting, and clear F8/F9/F10/F11 hotkey guide.",
+        "- Added F11 hotkey to toggle Vanilla NMS music (automatically mutes/unmutes the mod).",
+        "- Gradual volume &amp; low-pass muffle transitions: distant/muffled acoustics in Main Menu, Space Stations, and Base Interiors, with deeper distance in Freighters and Space Anomaly."
+      ],
+      "7": [
+        "General improvements &amp; fix"
+      ],
+      "8": [
+        "## Changelog — Version 2.6.0",
+        "### Fixes &amp; Stability",
+        "- **Fixed default vanilla music playing instead of mod tracks:** Updated the bundled `OrionCore.dll` to properly read the external `nms_music_overhaul_assets` folder and increased the startup boot budget so large track libraries never fail to initialize.",
+        "- **Fixed false storm detection on extreme planets:** Extreme toxic and radioactive planets are no longer mistaken for storms; storm detection now tracks per-planet baselines and triggers only on real weather spikes.",
+        "- **Improved Settlement detection:** Now detects settlements reliably via UI pages, Wwise events, and a 220u settlement anchor.",
+        "Version 2.6.0",
+        "Fixes &amp; Stability",
+        "- Fixed OrionCore.dll external track loading and increased the startup boot budget so nms_music_overhaul_assets always initializes instead of falling back to vanilla music.",
+        "New Features",
+        "- Zero-Byte .repeat Track Sharing: Reuse tracks across multiple context."
+      ]
+    }
+  },
+  {
+    "mod_id": 4867,
+    "name": "Walk on Corvettes",
+    "summary": "Causes you to walk on corvettes. Sprint still let's you run.",
+    "version": "1",
+    "picture_url": "https://staticdelivery.nexusmods.com/mods/1634/images/4867/4867-1796313232-1397822030.png",
+    "author": "RyldvirRedbeard",
+    "updated_timestamp": 1796313247,
+    "created_timestamp": 1796313247,
+    "description": "Causes you to walk on corvettes. Sprint still let's you run.",
+    "state": "normal",
+    "warningMessage": "",
+    "files": [
+      {
+        "id": [
+          50978,
+          1634
+        ],
+        "uid": 7017976612642,
+        "file_id": 50978,
+        "name": "Walk On Corvettes",
+        "version": "1",
+        "category_id": 1,
+        "category_name": "MAIN",
+        "is_primary": true,
+        "size": 1,
+        "file_name": "Walk On Corvettes 4867 1 2026-12-03T15-50Z 4tDiNufzk.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1796313042,
+        "uploaded_time": "2026-12-03T15:50:42.000+00:00",
+        "mod_version": "1",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/2da4cf9339288e48f5d8a28f8f8588a2b8f23495786d42fc5217e30c21fe19e6",
+        "description": "",
+        "size_kb": 1,
+        "size_in_bytes": 1075,
+        "changelog_html": null,
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/75/fd/83/75fd8388-ae10-4e0e-ac8d-4f83f55063e2"
+      }
+    ],
+    "changelogs": {}
+  },
+  {
+    "mod_id": 4868,
+    "name": "Earn Your Medals - Expensive Freighters",
+    "summary": "If you ever thought that certain freighters costing less than certain starships is a bit weird.",
+    "version": "1.0",
+    "picture_url": "https://staticdelivery.nexusmods.com/mods/1634/images/4868/4868-1796333236-2058278904.png",
+    "author": "Arianeth",
+    "updated_timestamp": 1796333438,
+    "created_timestamp": 1796333438,
+    "description": "[size=4]This mod increases the prices of all freighters. This version multiplies their minimum price by x12 and their maximum price by x3. Aditionnaly, it slightly changes the pacing through the class progression (100 / 125 / 150 / 200% instead of 100 / 140 / 160 / 200%). You can alter these values via the provided LUA file.[/size]\n<br />\n<br />[size=4]This was created using AI, and tested as best I can. I'm no modder, I just tinker with things (but this one is fairly simple, it [u][b]shouldn't[/b][/u] break anything). A huge thank to [url=https://www.nexusmods.com/nomanssky/users/45932167]Mjjstral[/url] for AMUMSS.[/size]",
+    "state": "normal",
+    "warningMessage": "",
+    "files": [
+      {
+        "id": [
+          50987,
+          1634
+        ],
+        "uid": 7017976612651,
+        "file_id": 50987,
+        "name": "Earn Your Medals - Expensive Freighters",
+        "version": "1.0",
+        "category_id": 1,
+        "category_name": "MAIN",
+        "is_primary": true,
+        "size": 2,
+        "file_name": "Earn Your Medals - Expensive Freighters 4868 1.0 2026-12-03T21-29Z L5bXM3OnP.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1796333348,
+        "uploaded_time": "2026-12-03T21:29:08.000+00:00",
+        "mod_version": "1.0",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/ab26dc8fb62e8d336e38b385ee8c6c4240a86bccf990f492d319d88dfdb9a0d8",
+        "description": "",
+        "size_kb": 2,
+        "size_in_bytes": 2896,
+        "changelog_html": null,
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/50/66/80/50668044-d7e9-4cf9-bbbe-d46697829d1c"
+      }
+    ],
+    "changelogs": {}
+  },
+  {
+    "mod_id": 4870,
+    "name": "Fast Boot",
+    "summary": "Fast Boot: No Man's Sky opens straight to the main menu with no key press. Skips the Hello Games and Havok logos and the mods-detected warning.",
+    "version": "1.1.0",
+    "picture_url": "https://staticdelivery.nexusmods.com/mods/1634/images/4870/4870-1796414992-1449636179.png",
+    "author": "GhaziAO",
+    "updated_timestamp": 1796469006,
+    "created_timestamp": 1796415255,
+    "description": "[size=4][b]WHAT IT DOES[/b][/size]\n<br />Skips the Hello Games logo, the Havok logo and the mods-detected message. The game opens straight to the main menu, no key press needed. Everything after that stays vanilla.\n<br />\n<br />Settings: [font=Courier New]GAMEDATA/MODS/FastBoot/FastBoot.ini[/font] (mods-detected message) and the .EXML files in the same folder (logos).\n<br />\n<br />✅ Works on No Man's Sky 7.16 (Steam).\n<br />\n<br />[line]\n<br />[size=4][b]REQUIREMENTS[/b][/size]\n<br />[url=https://www.nexusmods.com/nomanssky/mods/4874]GhaziAO Core[/url]\n<br />\n<br />[line]\n<br />[size=4][b]INSTALL[/b][/size]\n<br />[b]Vortex:[/b] install Fast Boot and GhaziAO Core.\n<br />[b]Manual:[/b] extract FastBoot into [font=Courier New]GAMEDATA/MODS[/font], then install GhaziAO Core.\n<br />[b]Updating from 1.0.0:[/b] remove the old FastBoot ModWarningSkip file. GhaziAO Core's [font=Courier New]winmm.dll[/font] replaces it: same file name, same job. The old [font=Courier New]Binaries/FastBoot.ini[/font] and [font=Courier New]Binaries/FastBoot.log[/font] are no longer used and can be deleted.\n<br />\n<br />[line]\n<br />[size=4][b]UNINSTALL[/b][/size]\n<br />[b]Vortex:[/b] remove Fast Boot.\n<br />[b]Manual:[/b] delete [font=Courier New]GAMEDATA/MODS/FastBoot[/font].\n<br />GhaziAO Core is a separate mod; keep it if another of my mods uses it.",
+    "state": "normal",
+    "warningMessage": "",
+    "files": [
+      {
+        "id": [
+          50996,
+          1634
+        ],
+        "uid": 7017976612660,
+        "file_id": 50996,
+        "name": "FastBoot",
+        "version": "1.0.0",
+        "category_id": 7,
+        "category_name": "ARCHIVED",
+        "is_primary": false,
+        "size": 1,
+        "file_name": "FastBoot 4870 1.0.0 2026-12-04T20-13Z yIucYBLE1.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1796415209,
+        "uploaded_time": "2026-12-04T20:13:29.000+00:00",
+        "mod_version": "1.0.0",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/fd43889203390f0fbadbf24de445ccf5b5b1cc71c0bb64580cdd539f7bc36dbd",
+        "description": "Skips the logos. Goes in GAMEDATA/MODS.",
+        "size_kb": 1,
+        "size_in_bytes": 1369,
+        "changelog_html": null,
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/ea/50/63/ea5063e1-71d2-4de3-978c-854b771e4bcc"
+      },
+      {
+        "id": [
+          50997,
+          1634
+        ],
+        "uid": 7017976612661,
+        "file_id": 50997,
+        "name": "FastBoot ModWarningSkip",
+        "version": "1.0.0",
+        "category_id": 7,
+        "category_name": "ARCHIVED",
+        "is_primary": false,
+        "size": 40,
+        "file_name": "FastBoot ModWarningSkip 4870 1.0.0 2026-12-04T20-13Z zYpLKAV5x.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1796415221,
+        "uploaded_time": "2026-12-04T20:13:41.000+00:00",
+        "mod_version": "1.0.0",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/377952962bad998b9ec16fc291473b23441fe93c732e03c42bd5cb8b13167699",
+        "description": "Skips the mods-detected message. Goes in Binaries.",
+        "size_kb": 40,
+        "size_in_bytes": 41441,
+        "changelog_html": null,
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/f8/b9/2b/f8b92b7b-a28a-428a-a740-3206201c7a4f"
+      },
+      {
+        "id": [
+          51005,
+          1634
+        ],
+        "uid": 7017976612669,
+        "file_id": 51005,
+        "name": "FastBoot",
+        "version": "1.1.0",
+        "category_id": 1,
+        "category_name": "MAIN",
+        "is_primary": true,
+        "size": 1,
+        "file_name": "FastBoot 4870 1.1.0 2026-12-05T11-10Z uhKkQ8bsY.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1796469006,
+        "uploaded_time": "2026-12-05T11:10:06.000+00:00",
+        "mod_version": "1.1.0",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/0db653279287afe5dfc40d14ae5ecec2eba486f3c6a2783ee2ec38ae1d5a2fa7",
+        "description": "Skips the logos and the mods-detected message. Goes in GAMEDATA/MODS.",
+        "size_kb": 1,
+        "size_in_bytes": 1752,
+        "changelog_html": null,
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/c7/40/d8/c740d866-2026-4bde-8608-9a685c2be9e3"
+      }
+    ],
+    "changelogs": {}
+  },
+  {
+    "mod_id": 4871,
+    "name": "The Grey Council Alliance Kit",
+    "summary": "The Grey Council Alliance (r/oldmansky) custom banner with the alliance logo for our members to wear proudly. Three decals of the official logo have been added to the Quicksilver shop for purchase. As far as I am aware, this is the first alliance decal that has been added to the game as a new item. It does not replace any existing game items.",
+    "version": "1",
+    "picture_url": "https://staticdelivery.nexusmods.com/mods/1634/images/4871/4871-1796428805-463515252.png",
+    "author": "L3Home",
+    "updated_timestamp": 1796428996,
+    "created_timestamp": 1796428996,
+    "description": "[size=4][b]Description[/b][/size]\n<br />\n<br />[size=3][color=#D4D4D8]This mod adds official decals and a banner for The Grey Council alliance.[/color][/size]\n<br />\n<br />[size=3][color=#D4D4D8]Our group started on the sub r/oldmansky and have expanded into a top-10 NMS alliance, seemingly overnight. Our alliance is overwhelmingly populated by \"OGs\" (Original Gamers) in our late forties or beyond, who have found the game we'd always dreamt of as kids, back when we were playing those old precursors to the modern video game. We're a pretty chill group, though whether that's due to temperament or just advancing age, I wouldn't hazard a guess. A good group of gamers though, and worth a visit to our sub to say hi![/color][/size]\n<br />\n<br />\n<br />[size=4][b]Installation instructions[/b][/size]\n<br />\n<br />[size=3][color=#D4D4D8]Simply extract directly into the Steam installation folder for NMS, in the \"GAMEDATA/MODS\" folder.[/color][/size]\n<br />\n<br />[size=3][color=#D4D4D8]The full path will usually end up looking like this:[/color][/size]\n<br />\n<br />[size=3][color=#D4D4D8]C:&#92;Program Files (x86)&#92;Steam&#92;steamapps&#92;common&#92;No Man's Sky&#92;GAMEDATA&#92;MODS&#92;L3 The Grey Council Alliance Kit[/color][/size]\n<br />\n<br />\n<br />[size=4][b]Main features[/b][/size]\n<br />\n<br />[list]\n<br />[*][size=3]Adds a banner that can be applied at the Appearance Modifier. Has a gray gradient background, allowing you to still choose additional colors for it to fade into, so you can personalize the look of the banner. Displays our official alliance logo much like the alien race banners do.[/size][/*]\n<br />[*][size=3]Adds a simple white line-art version of our logo, perfect for that stenciled look.[/size][/*]\n<br />[*][size=3]Adds our official color-matched black version of the logo.[/size][/*]\n<br />[*][size=3]Adds our official color-matched gray version of the logo.[/size][/*]\n<br />[*][size=3]All elements are available for purchase at the Quicksilver vendor in the Space Anomaly.[/size][/*]\n<br />[*][size=3]The Quicksilver prices for banner (220) and decals (400) are identical to other banners and decals, for balance. Earn them! ;-)[/size][/*]\n<br />[*][size=3]LUA file is included.[/size][/*]\n<br />[/list]\n<br />[size=4][b]Special Offer to Other Alliances[/b][/size]\n<br />\n<br />[size=3][color=#D4D4D8]Adding a new decal to the game is not the easiest thing to do, especially if you do not have a coder among your members. This is why I'm offering to include your own custom decal to this mod, and with nothing expected in return. While the name of this mod will not change, your members can download and install this mod to make your own decal available. This means that ANYONE with this mod installed will see not only their own alliance's logos on their corvettes and bases, but also see each other's, even if they don't buy them from the Quicksilver vendor.[/color][/size]\n<br />\n<br />[size=3][color=#D4D4D8]If you would like your own alliance logo to be added to the game as a brand-new decal (not a replacement of existing decals), I am willing to add it to this mod for your alliance members to install, buy at the vendor, and use![/color][/size]\n<br />\n<br />[size=3][color=#D4D4D8]OFFER DETAILS:[/color][/size]\n<br />[list]\n<br />[*][size=3][color=#D4D4D8]Only one decal per alliance. Please do not request more. I can not offer banners at this time.[/color][/size][/*]\n<br />[*][size=3][color=#D4D4D8]Images may be submitted to me here in a DM. Include the official name of your alliance so I can name the item properly in the store.[/color][/size][/*]\n<br />[*][size=3][color=#D4D4D8]The artwork must be provided in a standard image format, and will be reduced to game requirements, so must be legible at 256x256 pixels in size. Use a transparent background (PNG is preferred for this reason) unless the logo fills the square entirely.[/color][/size][/*]\n<br />[*][size=3][color=#D4D4D8]The logo must be \"ready to go\" and not require alterations.[/color][/size][/*]\n<br />[*][size=3][color=#D4D4D8]This offer is only extended to alliances in good standing within the community.[/color][/size][/*]\n<br />[*]I reserve the right to refuse alliances or artwork for any reason. I will immediately decline to work with rude people, or to include offensive artwork.[/*]\n<br />[/list]",
+    "state": "normal",
+    "warningMessage": "",
+    "files": [
+      {
+        "id": [
+          50998,
+          1634
+        ],
+        "uid": 7017976612662,
+        "file_id": 50998,
+        "name": "L3 The Grey Council Alliance Kit V1.0",
+        "version": "1",
+        "category_id": 1,
+        "category_name": "MAIN",
+        "is_primary": true,
+        "size": 1024,
+        "file_name": "L3 The Grey Council Alliance Kit V1.0 4871 1 2026-12-05T00-02Z cEkp5sXQl.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1796428978,
+        "uploaded_time": "2026-12-05T00:02:58.000+00:00",
+        "mod_version": "1",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/2f31bb420abed7a553e27f209d6f4ca6774bb26b2a1e2fda2417fda5958b4b17",
+        "description": "",
+        "size_kb": 1024,
+        "size_in_bytes": 1048875,
+        "changelog_html": null,
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/b7/ae/a7/b7aea7a0-e43f-47a9-b096-808d81a056ec"
+      }
+    ],
+    "changelogs": {}
+  },
+  {
+    "mod_id": 4872,
+    "name": "Infinite Stacks",
+    "summary": "Infinite Stacks: every slot holds up to 2,000,000 of one item in every inventory, refiners included. Items that never stacked before (Portable Refiners, base parts, curiosities, quest items) stack too.",
+    "version": "1.0.0",
+    "picture_url": "https://staticdelivery.nexusmods.com/mods/1634/images/4872/4872-1796458948-1817196210.png",
+    "author": "GhaziAO",
+    "updated_timestamp": 1796459007,
+    "created_timestamp": 1796459007,
+    "description": "[size=4][b]WHAT IT DOES[/b][/size]\n<br />Every slot holds up to 2,000,000 of one item: raw materials and products, in the exosuit, starship, freighter, exocraft, storage containers, base storage and refiners.\n<br />Items that never stack in vanilla stack too: Portable Refiners, Save Beacons, base parts, curiosities and quest items. \n<br />Creature eggs stay single.\n<br />Works with every Inventory Stack Limits setting. Everything else stays vanilla.\n<br />\n<br />Settings: the commented values in the three .EXML files in [font=Courier New]GAMEDATA/MODS/InfiniteStacks[/font] (vanilla values listed next to each).\n<br />\n<br />✅ Works on No Man's Sky 7.16 (Steam).\n<br />\n<br />[line]\n<br />[size=4][b]REQUIREMENTS[/b][/size]\n<br />None.\n<br />\n<br />[line]\n<br />[size=4][b]INSTALL[/b][/size]\n<br />[b]Vortex:[/b] install.\n<br />[b]Manual:[/b] extract InfiniteStacks into [font=Courier New]GAMEDATA/MODS[/font].\n<br />Use one stack-size mod only: others change the same values.\n<br />\n<br />[line]\n<br />[size=4][b]UNINSTALL[/b][/size]\n<br />Stacks above the vanilla limit are cut back to it when a save loads without this mod, and the rest is lost. The same happens if a game update stops the mod from loading. Split big stacks to vanilla sizes before you remove it.\n<br />[b]Vortex:[/b] remove InfiniteStacks.\n<br />[b]Manual:[/b] delete [font=Courier New]GAMEDATA/MODS/InfiniteStacks[/font].",
+    "state": "normal",
+    "warningMessage": "",
+    "files": [
+      {
+        "id": [
+          51000,
+          1634
+        ],
+        "uid": 7017976612664,
+        "file_id": 51000,
+        "name": "InfiniteStacks",
+        "version": "1.0.0",
+        "category_id": 1,
+        "category_name": "MAIN",
+        "is_primary": true,
+        "size": 6,
+        "file_name": "InfiniteStacks 4872 1.0.0 2026-12-05T08-23Z bqtarIPCg.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1796458995,
+        "uploaded_time": "2026-12-05T08:23:15.000+00:00",
+        "mod_version": "1.0.0",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/8bb6d03d37b5d249cb4092f238d1e805d0096060ccd46d5c721196c247712443",
+        "description": "Huge stacks for every item. Goes in GAMEDATA/MODS.",
+        "size_kb": 6,
+        "size_in_bytes": 6617,
+        "changelog_html": null,
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/d1/9c/b8/d19cb8fe-189b-4989-a4ee-ed91f2ee5af0"
+      }
+    ],
+    "changelogs": {}
+  },
+  {
+    "mod_id": 4873,
+    "name": "Floating Islands Trees Variety",
+    "summary": "Latest breakthrough in math community: 10 &gt; 1",
+    "version": "7.16",
+    "picture_url": "https://staticdelivery.nexusmods.com/mods/1634/images/4873/4873-1796468207-166367217.png",
+    "author": "FriendlyFirePL",
+    "updated_timestamp": 1796468665,
+    "created_timestamp": 1796468665,
+    "description": "[size=5][b]Description[/b][/size]\n<br />\n<br />This mod replaces the 1 fixed tree model found on floating islands spawning on various planets with selection of up to 10 procedurally generated tree models. These trees can feature different shapes of leaves, colours and bark styles, improving the overall look of the floating islands. As a bonus, the new trees will have actual names, instead of displaying the \"Unknown\" label like with the vanilla tree.\n<br />\n<br />Keep in mind, these trees do not count towards the flora of given planet and will not be registered in Discovery page upon scanning (but players can still earn units from scanning those).\n<br />\n<br />\n<br />[line]\n<br />\n<br />[b][size=5]Technical information[/size][/b]\n<br />\n<br />[quote][b]Files modified by this mod:[/b]\n<br />\n<br />METADATA&#92;SIMULATION&#92;ENVIRONMENT&#92;SELECTABLEOBJECTTABLE.MBIN[/quote]\n<br />[quote][b]Mod specification:[/b]\n<br />\n<br />✅ EXML patch mod\n<br />\n<br />This mod is likely to work with other mods modifying the same file.[/quote]\n<br />[line]\n<br />\n<br />[size=5][b]Installation[/b][/size]\n<br />\n<br />[quote][b]Installation with ZIP archive (manual / mod manager)[/b]\n<br />\n<br />Download the provided ZIP archive and extract its contents into game's mods directory: [b]GAMEDATA&#92;MODS[/b]\n<br />\n<br />(if the MODS folder doesn't exist, create it yourself)\n<br />\n<br />After extracting check that the GAMEDATA&#92;MODS directory contains the dedicated folder for this mod (FF_ModName_ModVersion), not just individual files / folders (ex. TEXTURES, MODELS, METADATA, etc.).\n<br />\n<br />If you experience problems with installing mods, please refer to the [url=http://tinyurl.com/nmsmodding550]NMS Modding After 5.50 article[/url] by Gumsk.[/quote]",
+    "state": "normal",
+    "warningMessage": "",
+    "files": [
+      {
+        "id": [
+          51002,
+          1634
+        ],
+        "uid": 7017976612666,
+        "file_id": 51002,
+        "name": "Floating Islands Trees Variety",
+        "version": "7.16",
+        "category_id": 1,
+        "category_name": "MAIN",
+        "is_primary": true,
+        "size": 1,
+        "file_name": "Floating Islands Trees Variety 4873 7.16 2026-12-05T10-55Z gb4dJyoae.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1796468115,
+        "uploaded_time": "2026-12-05T10:55:15.000+00:00",
+        "mod_version": "7.16",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/6d0d55629c9a036647bc0a52e31e719d39713267a205c2ac92365c02b07e781d",
+        "description": "",
+        "size_kb": 1,
+        "size_in_bytes": 1567,
+        "changelog_html": "initial release for game version 7.16 (Holiday Expeditions 2025)",
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/68/14/06/681406c8-c2f1-4d0f-a785-c3b6454c5e55"
+      }
+    ],
+    "changelogs": {
+      "7.16": [
+        "initial release for game version 7.16 (Holiday Expeditions 2025)"
+      ]
+    }
+  },
+  {
+    "mod_id": 4874,
+    "name": "GhaziAO Core",
+    "summary": "GhaziAO Core: the shared native part of GhaziAO's No Man's Sky mods. Does nothing on its own; each mod that needs it switches its own part on.",
+    "version": "1.1.0",
+    "picture_url": "https://staticdelivery.nexusmods.com/mods/1634/images/4874/4874-1796468474-1159951235.png",
+    "author": "GhaziAO",
+    "updated_timestamp": 1796492966,
+    "created_timestamp": 1796468551,
+    "description": "[size=4][b]WHAT IT DOES[/b][/size]\n<br />On its own it changes nothing. A mod's part only runs when that mod is installed.\n<br />If a game update changes the code a part needs, that part switches itself off and the game runs vanilla. What it did is written to [font=Courier New]Binaries/GhaziAO.log[/font].\n<br />\n<br />✅ Works on No Man's Sky 7.16 (Steam).\n<br />\n<br />[line]\n<br />[size=4][b]REQUIREMENTS[/b][/size]\n<br />None. Don't combine it with other mods that install a [font=Courier New]winmm.dll[/font].\n<br />\n<br />[line]\n<br />[size=4][b]INSTALL[/b][/size]\n<br />[b]Vortex:[/b] install.\n<br />[b]Manual:[/b] extract [font=Courier New]winmm.dll[/font] into [font=Courier New]Binaries[/font].\n<br />\n<br />[line]\n<br />[size=4][b]UNINSTALL[/b][/size]\n<br />[b]Vortex:[/b] remove GhaziAO Core.\n<br />[b]Manual:[/b] delete [font=Courier New]Binaries/winmm.dll[/font] and [font=Courier New]Binaries/GhaziAO.log[/font].",
+    "state": "normal",
+    "warningMessage": "",
+    "files": [
+      {
+        "id": [
+          51003,
+          1634
+        ],
+        "uid": 7017976612667,
+        "file_id": 51003,
+        "name": "GhaziAOCore",
+        "version": "1.0.0",
+        "category_id": 4,
+        "category_name": "OLD_VERSION",
+        "is_primary": false,
+        "size": 43,
+        "file_name": "GhaziAOCore 4874 1.0.0 2026-12-05T11-01Z EwAQ86nRY.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1796468504,
+        "uploaded_time": "2026-12-05T11:01:44.000+00:00",
+        "mod_version": "1.0.0",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/d4647a3ec540ed0ca1508d64a6ed8bf019b009384266d6891c78674edf61573c",
+        "description": "Shared native part. Goes in Binaries.",
+        "size_kb": 43,
+        "size_in_bytes": 44135,
+        "changelog_html": null,
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/24/7a/2b/247a2bb4-7762-46b3-b8c9-237c30f7e442"
+      },
+      {
+        "id": [
+          51009,
+          1634
+        ],
+        "uid": 7017976612673,
+        "file_id": 51009,
+        "name": "GhaziAOCore",
+        "version": "1.1.0",
+        "category_id": 1,
+        "category_name": "MAIN",
+        "is_primary": true,
+        "size": 48,
+        "file_name": "GhaziAOCore 4874 1.1.0 2026-12-05T17-49Z n0CrIxcm1.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1796492966,
+        "uploaded_time": "2026-12-05T17:49:26.000+00:00",
+        "mod_version": "1.1.0",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/1ddb791472fa2d5687aed0714b2fb6273c2b662117b9cba641028cc8761c707b",
+        "description": "Shared native part. Goes in Binaries.",
+        "size_kb": 48,
+        "size_in_bytes": 50021,
+        "changelog_html": "Adds the Dialogue Skip module. Fast Boot and Better Refiners work as before.",
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/d1/20/33/d1203307-2a76-46b8-b12e-0ab403001718"
+      }
+    ],
+    "changelogs": {
+      "1.1.0": [
+        "Adds the Dialogue Skip module. Fast Boot and Better Refiners work as before."
+      ]
+    }
+  },
+  {
+    "mod_id": 4875,
+    "name": "Better Refiners",
+    "summary": "Better Refiners: refiners and the nutrient processor work instantly and refine a whole stack in one run, past the 4,095 limit. Portable Refiner fuel lasts 10x longer.",
+    "version": "1.0.0",
+    "picture_url": "https://staticdelivery.nexusmods.com/mods/1634/images/4875/4875-1796468782-878408113.png",
+    "author": "GhaziAO",
+    "updated_timestamp": 1796468834,
+    "created_timestamp": 1796468834,
+    "description": "[size=4][b]WHAT IT DOES[/b][/size]\n<br />Every refiner and the nutrient processor works instantly.\n<br />One run refines the whole input stack instead of stopping at 4,095: it keeps going until the input is used up or the output slot is full. The refiner window shows the real total.\n<br />A full fuel tank in the Portable Refiner lasts 10× longer.\n<br />Everything else stays vanilla.\n<br />\n<br />Settings in [font=Courier New]GAMEDATA/MODS/BetterRefiners[/font]: speed in [font=Courier New]GLOBALS/GCGAMEPLAYGLOBALS.GLOBAL.EXML[/font] (vanilla and \"fast\" values listed), whole-stack refining in [font=Courier New]BetterRefiners.ini[/font].\n<br />\n<br />✅ Works on No Man's Sky 7.16 (Steam).\n<br />\n<br />[line]\n<br />[size=4][b]REQUIREMENTS[/b][/size]\n<br />[url=https://www.nexusmods.com/nomanssky/mods/CORE_ID][/url][url=https://www.nexusmods.com/nomanssky/mods/4874?tab=description][/url][url=https://www.nexusmods.com/nomanssky/mods/4874]GhaziAO Core[/url]\n<br />\n<br />[line]\n<br />[size=4][b]INSTALL[/b][/size]\n<br />[b]Vortex:[/b] install Better Refiners and GhaziAO Core.\n<br />[b]Manual:[/b] extract BetterRefiners into [font=Courier New]GAMEDATA/MODS[/font], and GhaziAO Core's [font=Courier New]winmm.dll[/font] into [font=Courier New]Binaries[/font].\n<br />\n<br />[line]\n<br />[size=4][b]UNINSTALL[/b][/size]\n<br />Let running refiners finish first.\n<br />[b]Vortex:[/b] remove Better Refiners.\n<br />[b]Manual:[/b] delete [font=Courier New]GAMEDATA/MODS/BetterRefiners[/font].",
+    "state": "normal",
+    "warningMessage": "",
+    "files": [
+      {
+        "id": [
+          51004,
+          1634
+        ],
+        "uid": 7017976612668,
+        "file_id": 51004,
+        "name": "BetterRefiners",
+        "version": "1.0.0",
+        "category_id": 1,
+        "category_name": "MAIN",
+        "is_primary": true,
+        "size": 2,
+        "file_name": "BetterRefiners 4875 1.0.0 2026-12-05T11-06Z VMJOtCiyV.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1796468813,
+        "uploaded_time": "2026-12-05T11:06:53.000+00:00",
+        "mod_version": "1.0.0",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/dcd2aa59a613f1a402fa1d8c552c8795a30250ebc1a871f6a5987933c088d7e7",
+        "description": "Instant refiners, whole stacks, longer fuel. Goes in GAMEDATA/MODS.",
+        "size_kb": 2,
+        "size_in_bytes": 2351,
+        "changelog_html": null,
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/d0/34/b2/d034b21f-2f2f-41fb-9254-fbe40005cf27"
+      }
+    ],
+    "changelogs": {}
+  },
+  {
+    "mod_id": 4876,
+    "name": "Dialogue Skip",
+    "summary": "Dialogue Skip: instant dialogue text; continue pages, reply text and lone Leave pages move on by themselves. Every real choice stays yours.",
+    "version": "1.0.0",
+    "picture_url": "https://staticdelivery.nexusmods.com/mods/1634/images/4876/4876-1796493216-2100751239.png",
+    "author": "GhaziAO",
+    "updated_timestamp": 1796493272,
+    "created_timestamp": 1796493272,
+    "description": "[size=4][b]WHAT IT DOES[/b][/size]\n<br />Dialogue text appears instantly, for every race, terminal and story scene.\n<br />\"Continue\" pages and reply text move on by themselves, and the buttons appear right away.\n<br />A page whose only button is a free \"Leave\" (or one the game picks anyway when you walk away) is pressed for you.\n<br />Every real choice stays yours, and nothing that costs something is ever pressed.\n<br />\n<br />Everything else stays vanilla. Settings are in\n<br />[font=Courier New]GAMEDATA&#92;MODS&#92;DialogueSkip&#92;DialogueSkip.ini\n<br />[/font]\n<br />✅ Works on No Man's Sky 7.16.\n<br />[line]\n<br />[size=4][b]REQUIREMENTS[/b][/size]\n<br />[url=https://www.nexusmods.com/nomanssky/mods/4874]GhaziAO Core[/url]\n<br />[line]\n<br />[size=4][b]INSTALL[/b][/size]\n<br />Vortex: install DialogueSkip and GhaziAO Core.\n<br />Manual: extract DialogueSkip into GAMEDATA&#92;MODS and GhaziAO Core into Binaries.\n<br />[line]\n<br />[size=4][b]UNINSTALL[/b][/size]\n<br />Delete this folder:\n<br />[font=Courier New]GAMEDATA&#92;MODS&#92;DialogueSkip[/font]\n<br />Keep GhaziAO Core if another GhaziAO mod uses it.",
+    "state": "normal",
+    "warningMessage": "",
+    "files": [
+      {
+        "id": [
+          51010,
+          1634
+        ],
+        "uid": 7017976612674,
+        "file_id": 51010,
+        "name": "DialogueSkip",
+        "version": "1.0.0",
+        "category_id": 1,
+        "category_name": "MAIN",
+        "is_primary": true,
+        "size": 2,
+        "file_name": "DialogueSkip 4876 1.0.0 2026-12-05T17-54Z 9Lg6VZ1bK.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1796493256,
+        "uploaded_time": "2026-12-05T17:54:16.000+00:00",
+        "mod_version": "1.0.0",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/53df3da1ac5e6366b63d5cd1e2ffe92ec35c1a8c06ba6774529fd8a981c6eb00",
+        "description": "Instant dialogue; continue pages skip themselves. Goes in GAMEDATA/MODS.",
+        "size_kb": 2,
+        "size_in_bytes": 2975,
+        "changelog_html": "First release: instant dialogue text; continue pages, reply text and lone Leave pages move on by themselves. Built for No Man's Sky 7.16 (Steam).",
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/b0/f7/2f/b0f72f85-339f-48a5-8c59-28ec6007ee56"
+      }
+    ],
+    "changelogs": {
+      "1.0.0": [
+        "First release: instant dialogue text; continue pages, reply text and lone Leave pages move on by themselves. Built for No Man's Sky 7.16 (Steam)."
+      ]
+    }
+  },
+  {
+    "mod_id": 4877,
+    "name": "Red and brown water to shades of blue",
+    "summary": "I hate brown water because it looks like manure. I also hate red water because it looks like wastewater from a slaughterhouse. So I made this mod with the help of ChatGPT (this is my first and only mod). It changes all brown and red water colors to shades of blue (see picture for comparison). I hope you like it.",
+    "version": "1",
+    "picture_url": "https://staticdelivery.nexusmods.com/mods/1634/images/4877/4877-1796567539-667117424.png",
+    "author": "Cyron43",
+    "updated_timestamp": 1796567628,
+    "created_timestamp": 1796567628,
+    "description": "[size=4][b]Description[/b][/size]\n<br />[color=#D4D4D8]I hate brown water because it looks like manure. I also hate red water because it looks like wastewater from a slaughterhouse. So I made this mod with the help of ChatGPT (this is my first and only mod). It changes all brown and red water colors to shades of blue (see picture for comparison): I hope you like it.[/color]\n<br />\n<br />[size=4][b]Installation instructions[/b][/size]\n<br />[color=#D4D4D8]Simply extract the content of the zip file to the mod folder (C:&#92;Program Files (x86)&#92;Steam&#92;steamapps&#92;common&#92;No Man's Sky&#92;GAMEDATA&#92;Mods)[/color]\n<br />\n<br />[size=4][b]Main features[/b][/size]\n<br />[size=3][color=#D4D4D8]Replaces all red and brown water colors with shades of blue.[/color][/size]\n<br />\n<br />[size=4][b]Requirements[/b][/size]\n<br />[size=3][color=#D4D4D8]No additional requirements.[/color][/size]",
+    "state": "normal",
+    "warningMessage": "",
+    "files": [
+      {
+        "id": [
+          51013,
+          1634
+        ],
+        "uid": 7017976612677,
+        "file_id": 51013,
+        "name": "Red Brown Water To Blue",
+        "version": "1",
+        "category_id": 1,
+        "category_name": "MAIN",
+        "is_primary": true,
+        "size": 2,
+        "file_name": "Red Brown Water To Blue 4877 1 2026-12-06T14-33Z 2B5KARZ8G.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1796567591,
+        "uploaded_time": "2026-12-06T14:33:11.000+00:00",
+        "mod_version": "1",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/59de5ee96a55b9b3cfc225788a49247f8d65dfc32ae3447563c8480d6e310c36",
+        "description": "",
+        "size_kb": 2,
+        "size_in_bytes": 2618,
+        "changelog_html": "V1 : Initial release",
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/b5/47/5a/b5475aed-6580-4067-9e2f-b945c72c7754"
+      }
+    ],
+    "changelogs": {
+      "1": [
+        "V1 : Initial release"
+      ]
+    }
+  },
+  {
+    "mod_id": 4878,
+    "name": "No Man's Sky Thai Translation - NoRush2Play",
+    "summary": "Thai translation for No Man’s Sky by NoRush2Play. Tested in-game on Xbox PC / Game Pass. Steam is untested. Free; not for sale.",
+    "version": "1.0",
+    "picture_url": "https://staticdelivery.nexusmods.com/mods/1634/images/4878/4878-1796616199-1802386692.jpg",
+    "author": "NoRush2Play",
+    "updated_timestamp": 1796616942,
+    "created_timestamp": 1796616942,
+    "description": "[center][size=6][b]No Man's Sky Thai Translation - NoRush2Play[/b][/size]\n<br />[size=4]เวอร์ชัน 1.0 — แปลไทยโดย NoRush2Play[/size]\n<br />[b]ทดสอบในเกมบน Xbox PC / Game Pass • Steam ยังไม่ได้ทดสอบ[/b]\n<br />[b]แจกฟรี ห้ามจำหน่าย[/b]\n<br />\n<br />[size=5][b]ติดตามผู้จัดทำ NoRush2Play[/b][/size]\n<br />[url=https://www.facebook.com/profile.php?id=61585625496882]Facebook Page[/url] | [url=https://youtube.com/@norush2play]YouTube[/url]\n<br />\n<br />[size=5][b]สนับสนุนผู้จัดทำ (Donation)[/b][/size]\n<br />[url=https://drive.google.com/uc?export=view&amp;id=1f4TPX8BxDUR65RdK081kRljBHVB0FLsp]เปิดภาพ QR Code สำหรับสนับสนุน[/url][/center]\n<br />[line]\n<br />[size=5][b]ภาษาไทย[/b][/size]\n<br />ม็อดแปลภาษาไทยสำหรับ No Man's Sky: Forsaken โดย NoRush2Play แปลข้อความหลัก 71,002 บรรทัด ครอบคลุม 85,149 ตำแหน่งในชุดภาษา English และ US English พร้อมฟอนต์และเมนูภาษาไทย\n<br />\n<br />[b]สถานะการทดสอบ:[/b] ชุดแจกนี้ทดสอบในฉากเล่นจริงบน Xbox PC / Game Pass แล้ว ส่วน Steam ยังไม่ได้ทดสอบ\n<br />\n<br />[b]วิธีติดตั้งบน PC[/b]\n<br />1. สำรองเซฟก่อนติดตั้ง แล้วแตกไฟล์ ZIP\n<br />2. คัดลอกโฟลเดอร์ NoRush2Play_Thai ไปยัง GAMEDATA&#92;MODS&#92; ในโฟลเดอร์เกม (สร้าง MODS หากยังไม่มี)\n<br />Xbox PC / Game Pass: &lt;ไดรฟ์เกม&gt;&#92;XboxGames&#92;No Man's Sky&#92;Content&#92;GAMEDATA&#92;MODS&#92;\n<br />Steam: ...&#92;steamapps&#92;common&#92;No Man's Sky&#92;GAMEDATA&#92;MODS&#92; (ยังไม่ได้ทดสอบ)\n<br />3. ตรวจ Binaries&#92;SETTINGS&#92;GCMODSETTINGS.MXML ให้ DisableAllMods เป็น false แล้วเปิดเกม\n<br />\n<br />[b]ถอนการติดตั้ง:[/b] นำโฟลเดอร์ NoRush2Play_Thai ออกจาก GAMEDATA&#92;MODS&#92; แล้วเปิดเกมใหม่\n<br />[b]เครดิต:[/b] แปลโดย NoRush2Play แจกฟรีห้ามจำหน่าย ฟอนต์ดัดแปลงจาก IBM Plex Sans Thai © IBM ภายใต้ SIL OFL 1.1 (แนบใน ZIP) เกมเป็นผลงานของ Hello Games\n<br />[line]\n<br />[size=5][b]English[/b][/size]\n<br />Thai translation for No Man's Sky: Forsaken by NoRush2Play, covering 71,002 main text lines and 85,149 positions in the English and US English sets, including Thai fonts and menus.\n<br />\n<br />[b]Testing:[/b] This release has been tested in-game on Xbox PC / Game Pass. Steam is untested.\n<br />[b]Install:[/b] Back up your saves, extract the ZIP, and copy NoRush2Play_Thai to GAMEDATA&#92;MODS&#92; in the game folder. Create MODS if needed. In Binaries&#92;SETTINGS&#92;GCMODSETTINGS.MXML, ensure DisableAllMods is false. Steam path: steamapps&#92;common&#92;No Man's Sky&#92;GAMEDATA&#92;MODS&#92; (untested).\n<br />[b]Uninstall:[/b] Remove NoRush2Play_Thai from GAMEDATA&#92;MODS&#92; and restart the game.\n<br />[b]Credits:[/b] NoRush2Play. Free; sale prohibited. Font based on IBM Plex Sans Thai © IBM, licensed under SIL OFL 1.1 (included). No Man's Sky belongs to Hello Games.",
+    "state": "normal",
+    "warningMessage": "",
+    "files": [
+      {
+        "id": [
+          51015,
+          1634
+        ],
+        "uid": 7017976612679,
+        "file_id": 51015,
+        "name": "NoMansSky Thai Translation NoRush2Play V1.0",
+        "version": "1.0",
+        "category_id": 7,
+        "category_name": "ARCHIVED",
+        "is_primary": false,
+        "size": 7803,
+        "file_name": "NoMansSky Thai Translation NoRush2Play V1.0 4878 1.0 2026-12-07T04-03Z eV714amJW.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1796616233,
+        "uploaded_time": "2026-12-07T04:03:53.000+00:00",
+        "mod_version": "1.0",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/a3560cd01acf6f37960790bccdc649593065e84e4205b4af06cf09486593885a",
+        "description": "",
+        "size_kb": 7803,
+        "size_in_bytes": 7990628,
+        "changelog_html": "v1.0 — ชุดแปลไทยพร้อมฟอนต์และเมนูภาษาไทย",
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/0a/54/c1/0a54c1fe-4609-4f2d-8fa2-f1efa884c516"
+      },
+      {
+        "id": [
+          51016,
+          1634
+        ],
+        "uid": 7017976612680,
+        "file_id": 51016,
+        "name": "NoMansSky Thai Translation NoRush2Play V1.0",
+        "version": "1.0",
+        "category_id": 1,
+        "category_name": "MAIN",
+        "is_primary": true,
+        "size": 7807,
+        "file_name": "NoMansSky Thai Translation NoRush2Play V1.0 4878 1.0 2026-12-07T04-08Z s60W14Sdq.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1796616486,
+        "uploaded_time": "2026-12-07T04:08:06.000+00:00",
+        "mod_version": "1.0",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/15b0852f6bf6ad7eb6f60643b8c3ebd7106ad18bae4ae1dd18f7f7877d7b9972",
+        "description": "",
+        "size_kb": 7807,
+        "size_in_bytes": 7995334,
+        "changelog_html": "v1.0 — ชุดแปลไทยพร้อมฟอนต์และเมนูภาษาไทย",
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/b1/b2/62/b1b26253-41ea-4f6a-af1f-f658962237a1"
+      }
+    ],
+    "changelogs": {
+      "1.0": [
+        "v1.0 — ชุดแปลไทยพร้อมฟอนต์และเมนูภาษาไทย"
+      ]
+    }
+  },
+  {
+    "mod_id": 4879,
+    "name": "Dramnox Outfits - Public Beta",
+    "summary": "Customize your Anomaly with clothing and accessories from outfit packs. Three packs are included, with options you can equip at the Appearance Modifier.",
+    "version": "1",
+    "picture_url": "https://staticdelivery.nexusmods.com/mods/1634/images/4879/4879-1796626045-996901381.png",
+    "author": "Dramnox",
+    "updated_timestamp": 1796626284,
+    "created_timestamp": 1796626284,
+    "description": "Dramnox Outfits adds 13 clothing and accessory options for the Anomaly. It includes the Dramnox Starter Pack, Vex Hoodie, and Black Techwear. The Windows app combines outfit packs into one mod built from your own game files.\n<br />\n<br />INSTALLATION\n<br />1. Extract the ZIP to its own folder outside No Man’s Sky. Keep the files together.\n<br />2. Close the game and open Dramnox Outfits.exe. All three packs should appear. Use Browse if the app needs help finding your game.\n<br />3. Click Build &amp; Install. If prompted, install Microsoft .NET Runtime 8 (Windows x64) or newer.\n<br />4. Launch the game and use an Appearance Modifier. Check Head, Torso, Legs, and Boots.\n<br />\n<br />ADDING AND CREATING PACKS\n<br />Put each new pack folder into packs next to Dramnox Outfits.exe, then refresh and rebuild with the game closed. Players can equip the outfits without Blender. The optional Character Studio add-on lets creators export packs from Blender 5.2. It supports fitted hats and glasses and prepared GLBs for the other available clothing slots. Creators supply their own fitting reference.\n<br />\n<br />COMPATIBILITY\n<br />Tested on Windows Steam with No Man’s Sky 7.16 (build 27085133). The app flags mods that overwrite the same player or Appearance Modifier files. Multiplayer appearance is untested. After a game update, open the app again to check whether the mod needs a rebuild.\n<br />\n<br />UNINSTALL AND BUG REPORTS\n<br />Close the game and use Uninstall in the app. The app verifies a save backup before installing or uninstalling. For bug reports, use Copy report in the app. Include the outfit name and a screenshot for visual issues.\n<br />\n<br />CREDITS\n<br />Dramnox Studio. Some models were generated with Meshy and adapted to fit No Man’s Sky. AI tools were also used in development and writing this listing. See the included third-party notices for MBINCompiler, HGPAKtool, and runtime credits.\n<br />\n<br />PUBLIC BETA 1\n<br />Includes Starter Pack 0.4.3, Vex Hoodie 0.1.1, and Black Techwear 0.2.0.",
+    "state": "normal",
+    "warningMessage": "",
+    "files": [
+      {
+        "id": [
+          51019,
+          1634
+        ],
+        "uid": 7017976612683,
+        "file_id": 51019,
+        "name": "Dramnox Outfits   Public Beta 1",
+        "version": "1",
+        "category_id": 1,
+        "category_name": "MAIN",
+        "is_primary": false,
+        "size": 206249,
+        "file_name": "Dramnox Outfits Public Beta 1 4879 1 2026-12-07T06-50Z L5bXM3Oqb.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1796626236,
+        "uploaded_time": "2026-12-07T06:50:36.000+00:00",
+        "mod_version": "1",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/e0e16797a0b49995d917912f18bdb51b287216d4f8d9a7a2f5d2021ea09a79c7",
+        "description": "",
+        "size_kb": 206249,
+        "size_in_bytes": 211199937,
+        "changelog_html": null,
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/41/f7/d6/41f7d668-f145-43d8-9528-d1843d51e957"
+      }
+    ],
+    "changelogs": {}
+  },
+  {
+    "mod_id": 4880,
+    "name": "Clean Sentinel Cockpit",
+    "summary": "Removes an assortment of wires and cables littering the sentinel ships' cockpit, for those who dislike the visual clutter. Two options of \"tidyness\" included.",
+    "version": "7.16",
+    "picture_url": "https://staticdelivery.nexusmods.com/mods/1634/images/4880/4880-1796659303-1691614152.jpg",
+    "author": "PhoenixDive and Babscoole",
+    "updated_timestamp": 1796660586,
+    "created_timestamp": 1796660586,
+    "description": "Removes wires and cables in the Sentinel cockpit.  Original version by PhoenixDive, which I wrote the Lua script for him.  He's since hidden the original mod.  Updated&#92;pubished with permission.\n<br />\n<br />Two different versions:\n<br />\n<br />1)  Cleaner:  Removes most wires&#92;cables.\n<br />\n<br />2)  Cleanest:  Removes all the clutter.\n<br />\n<br />Please use only one.\n<br />\n<br />Luas included.\n<br />\n<br />Install:  Extract to GAMEDATA&#92;MODS\n<br />\n<br />Files Modified:\n<br />MODELS&#92;COMMON&#92;SPACECRAFT&#92;SENTINELSHIP&#92;SENTINELCOCKPIT.SCENE.MBIN\n<br />MODELS&#92;COMMON&#92;SPACECRAFT&#92;SENTINELSHIP&#92;COCKPITCHAIR.SCENE.MBIN\n<br />\n<br />To use the Lua to combine with other mods that make changes to the same files, please see [url=https://www.nexusmods.com/nomanssky/mods/2626]How to use AMUMSS at No Man's Sky Nexus - Mods and Community (nexusmods.com)[/url]\n<br />",
+    "state": "normal",
+    "warningMessage": "",
+    "files": [
+      {
+        "id": [
+          51020,
+          1634
+        ],
+        "uid": 7017976612684,
+        "file_id": 51020,
+        "name": "Clean Sentinel Cockpit Cleaner",
+        "version": "7.16",
+        "category_id": 1,
+        "category_name": "MAIN",
+        "is_primary": false,
+        "size": 23,
+        "file_name": "Clean Sentinel Cockpit Cleaner 4880 7.16 2026-12-07T16-14Z PuUGp5gKL.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1796660058,
+        "uploaded_time": "2026-12-07T16:14:18.000+00:00",
+        "mod_version": "7.16",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/d16da2f86acfcb6e680b32ddabd03f8fd5c0796105f025c29890c796a1f769ce",
+        "description": "Use only one version.  Lua Script Included.",
+        "size_kb": 23,
+        "size_in_bytes": 24035,
+        "changelog_html": "Initial Upload",
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/70/23/1c/70231cc8-0ff5-445e-97ac-767dc5a58e8f"
+      },
+      {
+        "id": [
+          51021,
+          1634
+        ],
+        "uid": 7017976612685,
+        "file_id": 51021,
+        "name": "Clean Sentinel Cockpit Cleanest",
+        "version": "7.16",
+        "category_id": 1,
+        "category_name": "MAIN",
+        "is_primary": false,
+        "size": 22,
+        "file_name": "Clean Sentinel Cockpit Cleanest 4880 7.16 2026-12-07T16-14Z CmY2hwkjh.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1796660097,
+        "uploaded_time": "2026-12-07T16:14:57.000+00:00",
+        "mod_version": "7.16",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/0b90e3905a34837a3917b3642992fd17e2447d7d29b93cd649f6e1deb83cdc43",
+        "description": "Use only one version.  Lua Script Included.",
+        "size_kb": 22,
+        "size_in_bytes": 23452,
+        "changelog_html": "Initial Upload",
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/03/2c/2b/032c2be4-18c8-4d94-a804-b2939269e028"
+      }
+    ],
+    "changelogs": {
+      "7.16": [
+        "Initial Upload"
+      ]
+    }
   }
 ]
