@@ -653685,10 +653685,10 @@
     "summary": "Increased cost for the charts sold by the cartographer. To make the Navigation Data kind of a needed resource instead of just clutter in the inventory.",
     "version": "1.1",
     "picture_url": "https://staticdelivery.nexusmods.com/mods/1634/images/3980/3980-1767639654-1226921472.png",
-    "author": "Corvo",
+    "author": "Arianeth",
     "updated_timestamp": 1789047684,
     "created_timestamp": 1767640099,
-    "description": "My first mod, and as I just didn't have a clue about how to make it by myself, I used the mod \"More And Cheaper Star Maps\" by [url=https://www.nexusmods.com/nomanssky/users/1932252]jackty89[/url] (my thanks to him!) as a model.\n<br />\n<br />The objective is simple : increasing the cost of charts sold by the cartographer, in any space station.\n<br />\n<br />♦ [b]Planetary Chart[/b] • [b]Commercial Cartographic Data[/b] for [b][color=#6fa8dc]3[/color][/b] Navigation Data\n<br />♦ [b]Planetary Chart[/b] • [b]Alien Cartographic Data[/b] for [color=#6fa8dc][b]3[/b][/color] Navigation Data\n<br />♦ [b]Artifact Chart[/b] • [b]Dig Site Cartographic Data[/b] for [b][color=#6fa8dc]6[/color][/b] Navigation Data\n<br />♦ [b]Planetary Chart[/b] • [b]Secret Cartographic Data[/b] for [b][color=#6fa8dc]6[/color][/b] Navigation Data\n<br />♦ [b]Planetary Chart[/b] • [b]Emergency Cartographic Data[/b] for [b][color=#6fa8dc]9[/color][/b] Navigation Data\n<br />♦ [b]Exosuit Upgrade Chart[/b] • [b]Encrypted Navigation Data[/b] for [b][color=#6fa8dc]12[/color][/b] Navigation Data\n<br />♦ [b]Settlement Chart[/b] • [b]Specialist Planetary[/b] Chart for [b][color=#6fa8dc]15[/color][/b] Navigation Data\n<br />\n<br />The LUA is provided, so you can put any value you want.",
+    "description": "[size=4]My first mod, and as I just didn't have a clue about how to make it by myself, I used the mod \"More And Cheaper Star Maps\" by [url=https://www.nexusmods.com/nomanssky/users/1932252]jackty89[/url] (my thanks to him!) as a model.[/size]\n<br />\n<br />[size=4]The objective is simple : increasing the cost of charts sold by the cartographer, in any space station.[/size]\n<br />\n<br />[size=4]• [b]Planetary Chart[/b] • [b]Commercial Cartographic Data[/b] for [b][color=#6fa8dc]3[/color][/b] Navigation Data[/size]\n<br />[size=4]• [b]Planetary Chart[/b] • [b]Alien Cartographic Data[/b] for [color=#6fa8dc][b]3[/b][/color] Navigation Data[/size]\n<br />[size=4]• [b]Artifact Chart[/b] • [b]Dig Site Cartographic Data[/b] for [b][color=#6fa8dc]6[/color][/b] Navigation Data[/size]\n<br />[size=4]• [b]Planetary Chart[/b] • [b]Secret Cartographic Data[/b] for [b][color=#6fa8dc]6[/color][/b] Navigation Data[/size]\n<br />[size=4]• [b]Planetary Chart[/b] • [b]Emergency Cartographic Data[/b] for [b][color=#6fa8dc]9[/color][/b] Navigation Data[/size]\n<br />[size=4]• [b]Exosuit Upgrade Chart[/b] • [b]Encrypted Navigation Data[/b] for [b][color=#6fa8dc]12[/color][/b] Navigation Data[/size]\n<br />[size=4]• [b]Settlement Chart[/b] • [b]Specialist Planetary[/b] Chart for [b][color=#6fa8dc]15[/color][/b] Navigation Data[/size]\n<br />\n<br />[size=4]The LUA is provided, so you can put any value you want. A huge thank to [url=https://www.nexusmods.com/nomanssky/users/45932167]Mjjstral[/url] for AMUMSS. [/size]\n<br />\n<br />[size=4]♦ [b]Manual Installation[/b][/size]\n<br />[list=1]\n<br />[*][size=4]Download the mod from the [b]Files[/b] tab.[/size][/*]\n<br />[*][size=4]Open your No Man’s Sky installation folder. On Steam, right-click the game and select [b]Manage → Browse local files[/b].[/size][/*]\n<br />[*][size=4]Extract the archive into[/size]\n<br />[code]No Man's Sky&#92;GAMEDATA&#92;MODS[/code][size=4]Create the [b]MODS [/b]folder if it’s missing, and keep the extracted folder structure intact.[/size][/*]\n<br />[*][size=4]Launch the game.[/size][/*]\n<br />[/list][size=4][b]♦ Uninstall:[/b] Close the game and remove the folder you added.[/size] ",
     "state": "normal",
     "warningMessage": "",
     "files": [
@@ -722762,7 +722762,7 @@
     "author": "Arianeth",
     "updated_timestamp": 1796333438,
     "created_timestamp": 1796333438,
-    "description": "[size=4]This mod increases the prices of all freighters. This version multiplies their minimum price by x12 and their maximum price by x3. Aditionnaly, it slightly changes the pacing through the class progression (100 / 125 / 150 / 200% instead of 100 / 140 / 160 / 200%). You can alter these values via the provided LUA file.[/size]\n<br />\n<br />[size=4]This was created using AI, and tested as best I can. I'm no modder, I just tinker with things (but this one is fairly simple, it [u][b]shouldn't[/b][/u] break anything). A huge thank to [url=https://www.nexusmods.com/nomanssky/users/45932167]Mjjstral[/url] for AMUMSS.[/size]",
+    "description": "[size=4]This mod increases the prices of all freighters. This version multiplies their minimum price by x12 and their maximum price by x3. Aditionnaly, it slightly changes the pacing through the class progression ([color=#6fa8dc][b]100 [/b][/color]/ [color=#6fa8dc][b]125 [/b][/color]/ [color=#6fa8dc][b]150[/b][/color] / [color=#6fa8dc][b]200[/b][/color]% instead of [color=#6fa8dc][b]100 [/b][/color]/ [color=#6fa8dc][b]140 [/b][/color]/ [color=#6fa8dc][b]160 [/b][/color]/ [color=#6fa8dc][b]200[/b][/color]%). You can alter these values via the provided LUA file.[/size]\n<br />\n<br />[size=4]This was created using AI, and tested as best I can. I'm no modder, I just tinker with things (but this one is fairly simple, it [u][b]shouldn't[/b][/u] break anything). A huge thank to [url=https://www.nexusmods.com/nomanssky/users/45932167]Mjjstral[/url] for AMUMSS.[/size]\n<br />[size=4]\n<br />♦ [b]Manual Installation[/b][/size]\n<br />[list=1]\n<br />[*][size=4]Download the mod from the [b]Files[/b] tab.[/size][/*]\n<br />[*][size=4]Open your No Man’s Sky installation folder. On Steam, right-click the game and select [b]Manage → Browse local files[/b].[/size][/*]\n<br />[*][size=4]Extract the archive into[/size]\n<br />[code]No Man's Sky&#92;GAMEDATA&#92;MODS[/code][size=4]Create the [b]MODS [/b]folder if it’s missing, and keep the extracted folder structure intact.[/size][/*]\n<br />[*][size=4]Launch the game.[/size][/*]\n<br />[/list][size=4][b]♦ Uninstall:[/b] Close the game and remove the folder you added.[/size]",
     "state": "normal",
     "warningMessage": "",
     "files": [
@@ -723016,10 +723016,10 @@
     "mod_id": 4874,
     "name": "GhaziAO Core",
     "summary": "GhaziAO Core: the shared native part of GhaziAO's No Man's Sky mods. Does nothing on its own; each mod that needs it switches its own part on.",
-    "version": "1.1.0",
+    "version": "1.2.0",
     "picture_url": "https://staticdelivery.nexusmods.com/mods/1634/images/4874/4874-1796468474-1159951235.png",
     "author": "GhaziAO",
-    "updated_timestamp": 1796492966,
+    "updated_timestamp": 1796748481,
     "created_timestamp": 1796468551,
     "description": "[size=4][b]WHAT IT DOES[/b][/size]\n<br />On its own it changes nothing. A mod's part only runs when that mod is installed.\n<br />If a game update changes the code a part needs, that part switches itself off and the game runs vanilla. What it did is written to [font=Courier New]Binaries/GhaziAO.log[/font].\n<br />\n<br />✅ Works on No Man's Sky 7.16 (Steam).\n<br />\n<br />[line]\n<br />[size=4][b]REQUIREMENTS[/b][/size]\n<br />None. Don't combine it with other mods that install a [font=Courier New]winmm.dll[/font].\n<br />\n<br />[line]\n<br />[size=4][b]INSTALL[/b][/size]\n<br />[b]Vortex:[/b] install.\n<br />[b]Manual:[/b] extract [font=Courier New]winmm.dll[/font] into [font=Courier New]Binaries[/font].\n<br />\n<br />[line]\n<br />[size=4][b]UNINSTALL[/b][/size]\n<br />[b]Vortex:[/b] remove GhaziAO Core.\n<br />[b]Manual:[/b] delete [font=Courier New]Binaries/winmm.dll[/font] and [font=Courier New]Binaries/GhaziAO.log[/font].",
     "state": "normal",
@@ -723059,9 +723059,9 @@
         "file_id": 51009,
         "name": "GhaziAOCore",
         "version": "1.1.0",
-        "category_id": 1,
-        "category_name": "MAIN",
-        "is_primary": true,
+        "category_id": 4,
+        "category_name": "OLD_VERSION",
+        "is_primary": false,
         "size": 48,
         "file_name": "GhaziAOCore 4874 1.1.0 2026-12-05T17-49Z n0CrIxcm1.zip",
         "detected_file_extension": "zip",
@@ -723074,11 +723074,39 @@
         "size_in_bytes": 50021,
         "changelog_html": "Adds the Dialogue Skip module. Fast Boot and Better Refiners work as before.",
         "content_preview_link": "https://mod-file-manifests.nexusmods.com/d1/20/33/d1203307-2a76-46b8-b12e-0ab403001718"
+      },
+      {
+        "id": [
+          51027,
+          1634
+        ],
+        "uid": 7017976612691,
+        "file_id": 51027,
+        "name": "GhaziAOCore",
+        "version": "1.2.0",
+        "category_id": 1,
+        "category_name": "MAIN",
+        "is_primary": true,
+        "size": 54,
+        "file_name": "GhaziAOCore 4874 1.2.0 2026-12-08T16-48Z DcGFLK6kA.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1796748481,
+        "uploaded_time": "2026-12-08T16:48:01.000+00:00",
+        "mod_version": "1.2.0",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/e6ac4507af33158f818e8efb8a2b5eb3dfd87e340c6f70225b65cf819e4bab43",
+        "description": "Shared native part. Goes in Binaries.",
+        "size_kb": 54,
+        "size_in_bytes": 56251,
+        "changelog_html": "Adds the Quick Feet module. Fast Boot, Better Refiners and Dialogue Skip work as before.",
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/8a/1c/c6/8a1cc675-a457-4aab-b54c-530e6ee50d7d"
       }
     ],
     "changelogs": {
       "1.1.0": [
         "Adds the Dialogue Skip module. Fast Boot and Better Refiners work as before."
+      ],
+      "1.2.0": [
+        "Adds the Quick Feet module. Fast Boot, Better Refiners and Dialogue Skip work as before."
       ]
     }
   },
