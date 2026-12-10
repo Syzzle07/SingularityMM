@@ -722422,7 +722422,7 @@
   },
   {
     "mod_id": 4866,
-    "name": "Star Wars-Inspired Music Overhaul",
+    "name": "Star Wars Music Overhaul (Custom Songs)",
     "summary": "A galactic space-opera soundtrack overhaul for No Man's Sky. inspired by classic Star Wars-style orchestral scores, 100% royalty-free and copyright-safe.",
     "version": "2.6.0",
     "picture_url": "https://staticdelivery.nexusmods.com/mods/1634/images/4866/4866-1796293185-139337362.png",
@@ -723181,11 +723181,11 @@
     "name": "Dialogue Skip",
     "summary": "Dialogue Skip: instant dialogue text; continue pages, reply text and lone Leave pages move on by themselves. Every real choice stays yours.",
     "version": "1.0.0",
-    "picture_url": "https://staticdelivery.nexusmods.com/mods/1634/images/4876/4876-1796493216-2100751239.png",
+    "picture_url": "https://staticdelivery.nexusmods.com/mods/1634/images/4876/4876-1796838597-1654244619.png",
     "author": "GhaziAO",
     "updated_timestamp": 1796493272,
     "created_timestamp": 1796493272,
-    "description": "[size=4][b]WHAT IT DOES[/b][/size]\n<br />Dialogue text appears instantly, for every race, terminal and story scene.\n<br />\"Continue\" pages and reply text move on by themselves, and the buttons appear right away.\n<br />A page whose only button is a free \"Leave\" (or one the game picks anyway when you walk away) is pressed for you.\n<br />Every real choice stays yours, and nothing that costs something is ever pressed.\n<br />\n<br />Everything else stays vanilla. Settings are in\n<br />[font=Courier New]GAMEDATA&#92;MODS&#92;DialogueSkip&#92;DialogueSkip.ini\n<br />[/font]\n<br />✅ Works on No Man's Sky 7.16.\n<br />[line]\n<br />[size=4][b]REQUIREMENTS[/b][/size]\n<br />[url=https://www.nexusmods.com/nomanssky/mods/4874]GhaziAO Core[/url]\n<br />[line]\n<br />[size=4][b]INSTALL[/b][/size]\n<br />Vortex: install DialogueSkip and GhaziAO Core.\n<br />Manual: extract DialogueSkip into GAMEDATA&#92;MODS and GhaziAO Core into Binaries.\n<br />[line]\n<br />[size=4][b]UNINSTALL[/b][/size]\n<br />Delete this folder:\n<br />[font=Courier New]GAMEDATA&#92;MODS&#92;DialogueSkip[/font]\n<br />Keep GhaziAO Core if another GhaziAO mod uses it.",
+    "description": "[size=4][b]WHAT IT DOES[/b][/size]\n<br />Dialogue text appears instantly, for every race, terminal and story scene.\n<br />\"Continue\" pages and reply text move on by themselves, and the buttons appear right away.\n<br />A page whose only button is a free \"Leave\" (or one the game picks anyway when you walk away) is pressed for you.\n<br />Every real choice stays yours, and nothing that costs something is ever pressed.\n<br />Everything else stays vanilla.\n<br />\n<br />Settings in [font=Courier New]GAMEDATA/MODS/DialogueSkip/DialogueSkip.ini[/font]\n<br />\n<br />✅ Works on No Man's Sky 7.16 (Steam).\n<br />\n<br />[line]\n<br />[size=4][b]REQUIREMENTS[/b][/size]\n<br />[url=https://www.nexusmods.com/nomanssky/mods/4874]GhaziAO Core[/url]\n<br />\n<br />[line]\n<br />[size=4][b]INSTALL[/b][/size]\n<br />[b]Vortex:[/b] install Dialogue Skip and GhaziAO Core.\n<br />[b]Manual:[/b] extract DialogueSkip into [font=Courier New]GAMEDATA/MODS[/font], and GhaziAO Core's [font=Courier New]winmm.dll[/font] into [font=Courier New]Binaries[/font].\n<br />\n<br />[line]\n<br />[size=4][b]UNINSTALL[/b][/size]\n<br />[b]Vortex:[/b] remove Dialogue Skip.\n<br />[b]Manual:[/b] delete [font=Courier New]GAMEDATA/MODS/DialogueSkip[/font]",
     "state": "normal",
     "warningMessage": "",
     "files": [
@@ -723340,10 +723340,10 @@
     "mod_id": 4879,
     "name": "Dramnox Outfits - Public Beta",
     "summary": "Customize your Anomaly with clothing and accessories from outfit packs. Three packs are included, with options you can equip at the Appearance Modifier.",
-    "version": "1",
+    "version": "1.1",
     "picture_url": "https://staticdelivery.nexusmods.com/mods/1634/images/4879/4879-1796626045-996901381.png",
     "author": "Dramnox",
-    "updated_timestamp": 1796626284,
+    "updated_timestamp": 1796873274,
     "created_timestamp": 1796626284,
     "description": "Dramnox Outfits adds 13 clothing and accessory options for the Anomaly. It includes the Dramnox Starter Pack, Vex Hoodie, and Black Techwear. The Windows app combines outfit packs into one mod built from your own game files.\n<br />\n<br />INSTALLATION\n<br />1. Extract the ZIP to its own folder outside No Man’s Sky. Keep the files together.\n<br />2. Close the game and open Dramnox Outfits.exe. All three packs should appear. Use Browse if the app needs help finding your game.\n<br />3. Click Build &amp; Install. If prompted, install Microsoft .NET Runtime 8 (Windows x64) or newer.\n<br />4. Launch the game and use an Appearance Modifier. Check Head, Torso, Legs, and Boots.\n<br />\n<br />ADDING AND CREATING PACKS\n<br />Put each new pack folder into packs next to Dramnox Outfits.exe, then refresh and rebuild with the game closed. Players can equip the outfits without Blender. The optional Character Studio add-on lets creators export packs from Blender 5.2. It supports fitted hats and glasses and prepared GLBs for the other available clothing slots. Creators supply their own fitting reference.\n<br />\n<br />COMPATIBILITY\n<br />Tested on Windows Steam with No Man’s Sky 7.16 (build 27085133). The app flags mods that overwrite the same player or Appearance Modifier files. Multiplayer appearance is untested. After a game update, open the app again to check whether the mod needs a rebuild.\n<br />\n<br />UNINSTALL AND BUG REPORTS\n<br />Close the game and use Uninstall in the app. The app verifies a save backup before installing or uninstalling. For bug reports, use Copy report in the app. Include the outfit name and a screenshot for visual issues.\n<br />\n<br />CREDITS\n<br />Dramnox Studio. Some models were generated with Meshy and adapted to fit No Man’s Sky. AI tools were also used in development and writing this listing. See the included third-party notices for MBINCompiler, HGPAKtool, and runtime credits.\n<br />\n<br />PUBLIC BETA 1\n<br />Includes Starter Pack 0.4.3, Vex Hoodie 0.1.1, and Black Techwear 0.2.0.",
     "state": "normal",
@@ -723358,8 +723358,8 @@
         "file_id": 51019,
         "name": "Dramnox Outfits   Public Beta 1",
         "version": "1",
-        "category_id": 1,
-        "category_name": "MAIN",
+        "category_id": 4,
+        "category_name": "OLD_VERSION",
         "is_primary": false,
         "size": 206249,
         "file_name": "Dramnox Outfits Public Beta 1 4879 1 2026-12-07T06-50Z L5bXM3Oqb.zip",
@@ -723373,9 +723373,38 @@
         "size_in_bytes": 211199937,
         "changelog_html": null,
         "content_preview_link": "https://mod-file-manifests.nexusmods.com/41/f7/d6/41f7d668-f145-43d8-9528-d1843d51e957"
+      },
+      {
+        "id": [
+          51032,
+          1634
+        ],
+        "uid": 7017976612696,
+        "file_id": 51032,
+        "name": "Dramnox Outfits Public Beta 1.1",
+        "version": "1.1",
+        "category_id": 7,
+        "category_name": "ARCHIVED",
+        "is_primary": true,
+        "size": 205139,
+        "file_name": "Dramnox Outfits Public Beta 1.1 4879 1.1 2026-12-10T03-27Z s60W14SdS.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1796873274,
+        "uploaded_time": "2026-12-10T03:27:54.000+00:00",
+        "mod_version": "1.1",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/ad04cd4d19cfe202f07ce7fa009f8041c523e46d9c8945208ea76d9e2ed63632",
+        "description": "",
+        "size_kb": 205139,
+        "size_in_bytes": 210063040,
+        "changelog_html": "Rebuilt the Dramnox Outfits app and the bundled HGPAKtool with a PyInstaller bootloader compiled from source. The included outfits and generated game mod are unchanged.",
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/f4/10/bf/f410bf9d-fb90-48ad-aaa8-49215263924b"
       }
     ],
-    "changelogs": {}
+    "changelogs": {
+      "1.1": [
+        "Rebuilt the Dramnox Outfits app and the bundled HGPAKtool with a PyInstaller bootloader compiled from source. The included outfits and generated game mod are unchanged."
+      ]
+    }
   },
   {
     "mod_id": 4880,
