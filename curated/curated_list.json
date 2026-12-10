@@ -723139,10 +723139,10 @@
     "mod_id": 4875,
     "name": "Better Refiners",
     "summary": "Better Refiners: refiners and the nutrient processor work instantly and refine a whole stack in one run, past the 4,095 limit. Portable Refiner fuel lasts 10x longer.",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "picture_url": "https://staticdelivery.nexusmods.com/mods/1634/images/4875/4875-1796468782-878408113.png",
     "author": "GhaziAO",
-    "updated_timestamp": 1796468834,
+    "updated_timestamp": 1796894488,
     "created_timestamp": 1796468834,
     "description": "[size=4][b]WHAT IT DOES[/b][/size]\n<br />Every refiner and the nutrient processor works instantly.\n<br />One run refines the whole input stack instead of stopping at 4,095: it keeps going until the input is used up or the output slot is full. The refiner window shows the real total.\n<br />A full fuel tank in the Portable Refiner lasts 10× longer.\n<br />Everything else stays vanilla.\n<br />\n<br />Settings in [font=Courier New]GAMEDATA/MODS/BetterRefiners[/font]: speed in [font=Courier New]GLOBALS/GCGAMEPLAYGLOBALS.GLOBAL.EXML[/font] (vanilla and \"fast\" values listed), whole-stack refining in [font=Courier New]BetterRefiners.ini[/font].\n<br />\n<br />✅ Works on No Man's Sky 7.16 (Steam).\n<br />\n<br />[line]\n<br />[size=4][b]REQUIREMENTS[/b][/size]\n<br />[url=https://www.nexusmods.com/nomanssky/mods/CORE_ID][/url][url=https://www.nexusmods.com/nomanssky/mods/4874?tab=description][/url][url=https://www.nexusmods.com/nomanssky/mods/4874]GhaziAO Core[/url]\n<br />\n<br />[line]\n<br />[size=4][b]INSTALL[/b][/size]\n<br />[b]Vortex:[/b] install Better Refiners and GhaziAO Core.\n<br />[b]Manual:[/b] extract BetterRefiners into [font=Courier New]GAMEDATA/MODS[/font], and GhaziAO Core's [font=Courier New]winmm.dll[/font] into [font=Courier New]Binaries[/font].\n<br />\n<br />[line]\n<br />[size=4][b]UNINSTALL[/b][/size]\n<br />Let running refiners finish first.\n<br />[b]Vortex:[/b] remove Better Refiners.\n<br />[b]Manual:[/b] delete [font=Courier New]GAMEDATA/MODS/BetterRefiners[/font].",
     "state": "normal",
@@ -723157,9 +723157,9 @@
         "file_id": 51004,
         "name": "BetterRefiners",
         "version": "1.0.0",
-        "category_id": 1,
-        "category_name": "MAIN",
-        "is_primary": true,
+        "category_id": 4,
+        "category_name": "OLD_VERSION",
+        "is_primary": false,
         "size": 2,
         "file_name": "BetterRefiners 4875 1.0.0 2026-12-05T11-06Z VMJOtCiyV.zip",
         "detected_file_extension": "zip",
@@ -723172,9 +723172,38 @@
         "size_in_bytes": 2351,
         "changelog_html": null,
         "content_preview_link": "https://mod-file-manifests.nexusmods.com/d0/34/b2/d034b21f-2f2f-41fb-9254-fbe40005cf27"
+      },
+      {
+        "id": [
+          51033,
+          1634
+        ],
+        "uid": 7017976612697,
+        "file_id": 51033,
+        "name": "BetterRefiners",
+        "version": "1.0.1",
+        "category_id": 1,
+        "category_name": "MAIN",
+        "is_primary": true,
+        "size": 2,
+        "file_name": "BetterRefiners 4875 1.0.1 2026-12-10T09-21Z rv2uEjpBk.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1796894488,
+        "uploaded_time": "2026-12-10T09:21:28.000+00:00",
+        "mod_version": "1.0.1",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/3d7fdbea3ae3df845fcefe5728fa418b155d4319c46d2eebb877c1975ab845ed",
+        "description": "Instant refiners, whole stacks, longer fuel. Goes in GAMEDATA/MODS.",
+        "size_kb": 2,
+        "size_in_bytes": 2341,
+        "changelog_html": "Fixes Portable Refiner fuel: a full tank now lasts 10x longer, as the page says.",
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/9d/c7/f9/9dc7f978-2ead-42b6-9f00-dfb396323585"
       }
     ],
-    "changelogs": {}
+    "changelogs": {
+      "1.0.1": [
+        "Fixes Portable Refiner fuel: a full tank now lasts 10x longer, as the page says."
+      ]
+    }
   },
   {
     "mod_id": 4876,
