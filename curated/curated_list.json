@@ -722828,7 +722828,7 @@
     "author": "GhaziAO",
     "updated_timestamp": 1796469006,
     "created_timestamp": 1796415255,
-    "description": "[size=4][b]WHAT IT DOES[/b][/size]\n<br />Skips the Hello Games logo, the Havok logo and the mods-detected message. The game opens straight to the main menu, no key press needed. Everything after that stays vanilla.\n<br />\n<br />Settings: [font=Courier New]GAMEDATA/MODS/FastBoot/FastBoot.ini[/font] (mods-detected message) and the .EXML files in the same folder (logos).\n<br />\n<br />✅ Works on No Man's Sky 7.16 (Steam).\n<br />\n<br />[line]\n<br />[size=4][b]REQUIREMENTS[/b][/size]\n<br />[url=https://www.nexusmods.com/nomanssky/mods/4874]GhaziAO Core[/url]\n<br />\n<br />[line]\n<br />[size=4][b]INSTALL[/b][/size]\n<br />[b]Vortex:[/b] install Fast Boot and GhaziAO Core.\n<br />[b]Manual:[/b] extract FastBoot into [font=Courier New]GAMEDATA/MODS[/font], then install GhaziAO Core.\n<br />[b]Updating from 1.0.0:[/b] remove the old FastBoot ModWarningSkip file. GhaziAO Core's [font=Courier New]winmm.dll[/font] replaces it: same file name, same job. The old [font=Courier New]Binaries/FastBoot.ini[/font] and [font=Courier New]Binaries/FastBoot.log[/font] are no longer used and can be deleted.\n<br />\n<br />[line]\n<br />[size=4][b]UNINSTALL[/b][/size]\n<br />[b]Vortex:[/b] remove Fast Boot.\n<br />[b]Manual:[/b] delete [font=Courier New]GAMEDATA/MODS/FastBoot[/font].\n<br />GhaziAO Core is a separate mod; keep it if another of my mods uses it.",
+    "description": "[center][size=6][b]Fast Boot[/b][/size]\n<br />[color=#b9a2a8]Opens straight to the main menu. No logos, no warning, no key press.[/color]\n<br />✅ No Man's Sky 7.16 (Steam)  ·  Requires [url=https://www.nexusmods.com/nomanssky/mods/4874]GhaziAO Core[/url][/center]\n<br />[line]\n<br />[size=4][b][color=#BE3455]WHAT IT DOES[/color][/b][/size]\n<br />[list]\n<br />[*][b]No logos.[/b] Skips the Hello Games logo and the Havok logo.[/*]\n<br />[*][b]No mods-detected message.[/b][/*]\n<br />[*][b]Straight to the main menu,[/b] no key press needed. Everything after that stays vanilla.[/*]\n<br />[/list][b]Settings:[/b] [font=Courier New]GAMEDATA/MODS/FastBoot/FastBoot.ini[/font] (mods-detected message) and the .EXML files in the same folder (logos).\n<br />[line]\n<br />[size=4][b][color=#BE3455]INSTALL[/color][/b][/size]\n<br />[b]Vortex:[/b] install Fast Boot and GhaziAO Core.\n<br />[b]Manual:[/b] extract FastBoot into [font=Courier New]GAMEDATA/MODS[/font], then install GhaziAO Core.\n<br />[b]Updating from 1.0.0:[/b] remove the old FastBoot ModWarningSkip file. GhaziAO Core's [font=Courier New]winmm.dll[/font] replaces it: same file name, same job. The old [font=Courier New]Binaries/FastBoot.ini[/font] and [font=Courier New]Binaries/FastBoot.log[/font] are no longer used and can be deleted.\n<br />[line]\n<br />[size=4][b][color=#BE3455]UNINSTALL[/color][/b][/size]\n<br />[b]Vortex:[/b] remove Fast Boot.\n<br />[b]Manual:[/b] delete [font=Courier New]GAMEDATA/MODS/FastBoot[/font].\n<br />GhaziAO Core is a separate mod; keep it if another of my mods uses it.\n<br />",
     "state": "normal",
     "warningMessage": "",
     "files": [
@@ -722960,7 +722960,7 @@
     "author": "GhaziAO",
     "updated_timestamp": 1796459007,
     "created_timestamp": 1796459007,
-    "description": "[size=4][b]WHAT IT DOES[/b][/size]\n<br />Every slot holds up to 2,000,000 of one item: raw materials and products, in the exosuit, starship, freighter, exocraft, storage containers, base storage and refiners.\n<br />Items that never stack in vanilla stack too: Portable Refiners, Save Beacons, base parts, curiosities and quest items. \n<br />Creature eggs stay single.\n<br />Works with every Inventory Stack Limits setting. Everything else stays vanilla.\n<br />\n<br />Settings: the commented values in the three .EXML files in [font=Courier New]GAMEDATA/MODS/InfiniteStacks[/font] (vanilla values listed next to each).\n<br />\n<br />✅ Works on No Man's Sky 7.16 (Steam).\n<br />\n<br />[line]\n<br />[size=4][b]REQUIREMENTS[/b][/size]\n<br />None.\n<br />\n<br />[line]\n<br />[size=4][b]INSTALL[/b][/size]\n<br />[b]Vortex:[/b] install.\n<br />[b]Manual:[/b] extract InfiniteStacks into [font=Courier New]GAMEDATA/MODS[/font].\n<br />Use one stack-size mod only: others change the same values.\n<br />\n<br />[line]\n<br />[size=4][b]UNINSTALL[/b][/size]\n<br />Stacks above the vanilla limit are cut back to it when a save loads without this mod, and the rest is lost. The same happens if a game update stops the mod from loading. Split big stacks to vanilla sizes before you remove it.\n<br />[b]Vortex:[/b] remove InfiniteStacks.\n<br />[b]Manual:[/b] delete [font=Courier New]GAMEDATA/MODS/InfiniteStacks[/font].",
+    "description": "[center][size=6][b]Infinite Stacks[/b][/size]\n<br />[color=#b9a2a8]Every slot holds up to 2,000,000 of one item.[/color]\n<br />✅ No Man's Sky 7.16 (Steam)  ·  Needs nothing else[/center]\n<br />[line]\n<br />[size=4][b][color=#BE3455]WHAT IT DOES[/color][/b][/size]\n<br />[list]\n<br />[*][b]Huge stacks everywhere.[/b] Raw materials and products, in the exosuit, starship, freighter, exocraft, storage containers, base storage and refiners.\n<br />[*][b]Things that never stacked now stack:[/b] Portable Refiners, Save Beacons, base parts, curiosities and quest items. Creature eggs stay single.\n<br />[*][b]Works with every Inventory Stack Limits setting.[/b] Everything else stays vanilla.\n<br />[/list][b]Settings:[/b] the commented values in the three .EXML files in [font=Courier New]GAMEDATA/MODS/InfiniteStacks[/font] (vanilla values listed next to each).\n<br />[line]\n<br />[size=4][b][color=#BE3455]INSTALL[/color][/b][/size]\n<br />[b]Vortex:[/b] install.\n<br />[b]Manual:[/b] extract InfiniteStacks into [font=Courier New]GAMEDATA/MODS[/font].\n<br />Use one stack-size mod only: others change the same values.\n<br />[line]\n<br />[size=4][b][color=#BE3455]UNINSTALL[/color][/b][/size]\n<br />Stacks above the vanilla limit are cut back to it when a save loads without this mod, and the rest is lost. The same happens if a game update stops the mod from loading. Split big stacks to vanilla sizes before you remove it.\n<br />[b]Vortex:[/b] remove InfiniteStacks.\n<br />[b]Manual:[/b] delete [font=Courier New]GAMEDATA/MODS/InfiniteStacks[/font].",
     "state": "normal",
     "warningMessage": "",
     "files": [
@@ -723041,12 +723041,12 @@
     "mod_id": 4874,
     "name": "GhaziAO Core",
     "summary": "GhaziAO Core: the shared native part of GhaziAO's No Man's Sky mods. Does nothing on its own; each mod that needs it switches its own part on.",
-    "version": "1.2.0",
+    "version": "1.4.0",
     "picture_url": "https://staticdelivery.nexusmods.com/mods/1634/images/4874/4874-1796468474-1159951235.png",
     "author": "GhaziAO",
-    "updated_timestamp": 1796748481,
+    "updated_timestamp": 1796941481,
     "created_timestamp": 1796468551,
-    "description": "[size=4][b]WHAT IT DOES[/b][/size]\n<br />On its own it changes nothing. A mod's part only runs when that mod is installed.\n<br />If a game update changes the code a part needs, that part switches itself off and the game runs vanilla. What it did is written to [font=Courier New]Binaries/GhaziAO.log[/font].\n<br />\n<br />✅ Works on No Man's Sky 7.16 (Steam).\n<br />\n<br />[line]\n<br />[size=4][b]REQUIREMENTS[/b][/size]\n<br />None. Don't combine it with other mods that install a [font=Courier New]winmm.dll[/font].\n<br />\n<br />[line]\n<br />[size=4][b]INSTALL[/b][/size]\n<br />[b]Vortex:[/b] install.\n<br />[b]Manual:[/b] extract [font=Courier New]winmm.dll[/font] into [font=Courier New]Binaries[/font].\n<br />\n<br />[line]\n<br />[size=4][b]UNINSTALL[/b][/size]\n<br />[b]Vortex:[/b] remove GhaziAO Core.\n<br />[b]Manual:[/b] delete [font=Courier New]Binaries/winmm.dll[/font] and [font=Courier New]Binaries/GhaziAO.log[/font].",
+    "description": "[center][size=6][b]GhaziAO Core[/b][/size]\n<br />[color=#b9a2a8]The shared native part of GhaziAO's mods. It does nothing on its own.[/color]\n<br />✅ No Man's Sky 7.16 (Steam)  ·  Needs nothing else. Don't combine it with other mods that install a winmm.dll.[/center]\n<br />[line]\n<br />[size=4][b][color=#BE3455]WHAT IT DOES[/color][/b][/size]\n<br />[list]\n<br />[*][b]On its own it changes nothing.[/b] A mod's part only runs when that mod is installed.[/*]\n<br />[*][b]Fails safe.[/b] If a game update changes the code a part needs, that part switches itself off and the game runs vanilla. What it did is written to [font=Courier New]Binaries/GhaziAO.log[/font].[/*]\n<br />[/list][line]\n<br />[size=4][b][color=#BE3455]INSTALL[/color][/b][/size]\n<br />[b]Vortex:[/b] install.\n<br />[b]Manual:[/b] extract [font=Courier New]winmm.dll[/font] into [font=Courier New]Binaries[/font].\n<br />[line]\n<br />[size=4][b][color=#BE3455]UNINSTALL[/color][/b][/size]\n<br />[b]Vortex:[/b] remove GhaziAO Core.\n<br />[b]Manual:[/b] delete [font=Courier New]Binaries/winmm.dll[/font] and [font=Courier New]Binaries/GhaziAO.log[/font].\n<br />",
     "state": "normal",
     "warningMessage": "",
     "files": [
@@ -723109,9 +723109,9 @@
         "file_id": 51027,
         "name": "GhaziAOCore",
         "version": "1.2.0",
-        "category_id": 1,
-        "category_name": "MAIN",
-        "is_primary": true,
+        "category_id": 7,
+        "category_name": "ARCHIVED",
+        "is_primary": false,
         "size": 54,
         "file_name": "GhaziAOCore 4874 1.2.0 2026-12-08T16-48Z DcGFLK6kA.zip",
         "detected_file_extension": "zip",
@@ -723124,6 +723124,31 @@
         "size_in_bytes": 56251,
         "changelog_html": "Adds the Quick Feet module. Fast Boot, Better Refiners and Dialogue Skip work as before.",
         "content_preview_link": "https://mod-file-manifests.nexusmods.com/8a/1c/c6/8a1cc675-a457-4aab-b54c-530e6ee50d7d"
+      },
+      {
+        "id": [
+          51036,
+          1634
+        ],
+        "uid": 7017976612700,
+        "file_id": 51036,
+        "name": "GhaziAOCore",
+        "version": "1.4.0",
+        "category_id": 1,
+        "category_name": "MAIN",
+        "is_primary": true,
+        "size": 62,
+        "file_name": "GhaziAOCore 4874 1.4.0 2026-12-10T22-24Z QR3q07r1v.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1796941481,
+        "uploaded_time": "2026-12-10T22:24:41.000+00:00",
+        "mod_version": "1.4.0",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/0b86cd7671574ef85f9273bcfa38fee669bb70f9439d3c2729fc55aae211ac99",
+        "description": "Shared native part. Goes in Binaries.",
+        "size_kb": 62,
+        "size_in_bytes": 63986,
+        "changelog_html": "Adds the Visor in Ship module for Scanner &amp; Visor (open the visor while flying the starship). Other modules work as before.",
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/d7/12/0a/d7120af6-0778-45cd-80a9-5fde8734d533"
       }
     ],
     "changelogs": {
@@ -723132,6 +723157,9 @@
       ],
       "1.2.0": [
         "Adds the Quick Feet module. Fast Boot, Better Refiners and Dialogue Skip work as before."
+      ],
+      "1.4.0": [
+        "Adds the Visor in Ship module for Scanner &amp; Visor (open the visor while flying the starship). Other modules work as before."
       ]
     }
   },
@@ -723144,7 +723172,7 @@
     "author": "GhaziAO",
     "updated_timestamp": 1796894488,
     "created_timestamp": 1796468834,
-    "description": "[size=4][b]WHAT IT DOES[/b][/size]\n<br />Every refiner and the nutrient processor works instantly.\n<br />One run refines the whole input stack instead of stopping at 4,095: it keeps going until the input is used up or the output slot is full. The refiner window shows the real total.\n<br />A full fuel tank in the Portable Refiner lasts 10× longer.\n<br />Everything else stays vanilla.\n<br />\n<br />Settings in [font=Courier New]GAMEDATA/MODS/BetterRefiners[/font]: speed in [font=Courier New]GLOBALS/GCGAMEPLAYGLOBALS.GLOBAL.EXML[/font] (vanilla and \"fast\" values listed), whole-stack refining in [font=Courier New]BetterRefiners.ini[/font].\n<br />\n<br />✅ Works on No Man's Sky 7.16 (Steam).\n<br />\n<br />[line]\n<br />[size=4][b]REQUIREMENTS[/b][/size]\n<br />[url=https://www.nexusmods.com/nomanssky/mods/CORE_ID][/url][url=https://www.nexusmods.com/nomanssky/mods/4874?tab=description][/url][url=https://www.nexusmods.com/nomanssky/mods/4874]GhaziAO Core[/url]\n<br />\n<br />[line]\n<br />[size=4][b]INSTALL[/b][/size]\n<br />[b]Vortex:[/b] install Better Refiners and GhaziAO Core.\n<br />[b]Manual:[/b] extract BetterRefiners into [font=Courier New]GAMEDATA/MODS[/font], and GhaziAO Core's [font=Courier New]winmm.dll[/font] into [font=Courier New]Binaries[/font].\n<br />\n<br />[line]\n<br />[size=4][b]UNINSTALL[/b][/size]\n<br />Let running refiners finish first.\n<br />[b]Vortex:[/b] remove Better Refiners.\n<br />[b]Manual:[/b] delete [font=Courier New]GAMEDATA/MODS/BetterRefiners[/font].",
+    "description": "[center][size=6][b]Better Refiners[/b][/size]\n<br />[color=#b9a2a8]Instant refiners that refine a whole stack in one run.[/color]\n<br />✅ No Man's Sky 7.16 (Steam)  ·  Requires [url=https://www.nexusmods.com/nomanssky/mods/4874]GhaziAO Core[/url][/center]\n<br />[line]\n<br />[size=4][b][color=#BE3455]WHAT IT DOES[/color][/b][/size]\n<br />[list]\n<br />[*][b]Instant.[/b] Every refiner and the nutrient processor works instantly.[/*]\n<br />[*][b]Whole stack in one run.[/b] It refines the whole input stack instead of stopping at 4,095, and keeps going until the input is used up or the output slot is full. The refiner window shows the real total.[/*]\n<br />[*][b]Longer fuel.[/b] A full fuel tank in the Portable Refiner lasts 10x longer.[/*]\n<br />[*][b]Everything else stays vanilla.[/b][/*]\n<br />[/list][b]Settings:[/b] in [font=Courier New]GAMEDATA/MODS/BetterRefiners[/font]: speed in [font=Courier New]GLOBALS/GCGAMEPLAYGLOBALS.GLOBAL.EXML[/font] (vanilla and \"fast\" values listed), whole-stack refining in [font=Courier New]BetterRefiners.ini[/font].\n<br />[line]\n<br />[size=4][b][color=#BE3455]INSTALL[/color][/b][/size]\n<br />[b]Vortex:[/b] install Better Refiners and GhaziAO Core.\n<br />[b]Manual:[/b] extract BetterRefiners into [font=Courier New]GAMEDATA/MODS[/font], and GhaziAO Core's [font=Courier New]winmm.dll[/font] into [font=Courier New]Binaries[/font].\n<br />[line]\n<br />[size=4][b][color=#BE3455]UNINSTALL[/color][/b][/size]\n<br />Let running refiners finish first.\n<br />[b]Vortex:[/b] remove Better Refiners.\n<br />[b]Manual:[/b] delete [font=Courier New]GAMEDATA/MODS/BetterRefiners[/font].\n<br />",
     "state": "normal",
     "warningMessage": "",
     "files": [
@@ -723214,7 +723242,7 @@
     "author": "GhaziAO",
     "updated_timestamp": 1796493272,
     "created_timestamp": 1796493272,
-    "description": "[size=4][b]WHAT IT DOES[/b][/size]\n<br />Dialogue text appears instantly, for every race, terminal and story scene.\n<br />\"Continue\" pages and reply text move on by themselves, and the buttons appear right away.\n<br />A page whose only button is a free \"Leave\" (or one the game picks anyway when you walk away) is pressed for you.\n<br />Every real choice stays yours, and nothing that costs something is ever pressed.\n<br />Everything else stays vanilla.\n<br />\n<br />Settings in [font=Courier New]GAMEDATA/MODS/DialogueSkip/DialogueSkip.ini[/font]\n<br />\n<br />✅ Works on No Man's Sky 7.16 (Steam).\n<br />\n<br />[line]\n<br />[size=4][b]REQUIREMENTS[/b][/size]\n<br />[url=https://www.nexusmods.com/nomanssky/mods/4874]GhaziAO Core[/url]\n<br />\n<br />[line]\n<br />[size=4][b]INSTALL[/b][/size]\n<br />[b]Vortex:[/b] install Dialogue Skip and GhaziAO Core.\n<br />[b]Manual:[/b] extract DialogueSkip into [font=Courier New]GAMEDATA/MODS[/font], and GhaziAO Core's [font=Courier New]winmm.dll[/font] into [font=Courier New]Binaries[/font].\n<br />\n<br />[line]\n<br />[size=4][b]UNINSTALL[/b][/size]\n<br />[b]Vortex:[/b] remove Dialogue Skip.\n<br />[b]Manual:[/b] delete [font=Courier New]GAMEDATA/MODS/DialogueSkip[/font]",
+    "description": "[center][size=6][b]Dialogue Skip[/b][/size]\n<br />[color=#b9a2a8]Instant dialogue. Every real choice stays yours.[/color]\n<br />✅ No Man's Sky 7.16 (Steam)  ·  Requires [url=https://www.nexusmods.com/nomanssky/mods/4874]GhaziAO Core[/url][/center]\n<br />[line]\n<br />[size=4][b][color=#BE3455]WHAT IT DOES[/color][/b][/size]\n<br />[list]\n<br />[*][b]Instant text,[/b] for every race, terminal and story scene.[/*]\n<br />[*][b]Continue pages move on by themselves.[/b] \"Continue\" pages and reply text advance on their own, and the buttons appear right away.[/*]\n<br />[*][b]Lone Leave buttons are pressed for you.[/b] That means a page whose only button is a free \"Leave\", or one the game picks anyway when you walk away.[/*]\n<br />[*][b]Real choices stay yours.[/b] Nothing that costs something is ever pressed. Everything else stays vanilla.[/*]\n<br />[/list][b]Settings:[/b] [font=Courier New]GAMEDATA/MODS/DialogueSkip/DialogueSkip.ini[/font]\n<br />[line]\n<br />[size=4][b][color=#BE3455]INSTALL[/color][/b][/size]\n<br />[b]Vortex:[/b] install Dialogue Skip and GhaziAO Core.\n<br />[b]Manual:[/b] extract DialogueSkip into [font=Courier New]GAMEDATA/MODS[/font], and GhaziAO Core's [font=Courier New]winmm.dll[/font] into [font=Courier New]Binaries[/font].\n<br />[line]\n<br />[size=4][b][color=#BE3455]UNINSTALL[/color][/b][/size]\n<br />[b]Vortex:[/b] remove Dialogue Skip.\n<br />[b]Manual:[/b] delete [font=Courier New]GAMEDATA/MODS/DialogueSkip[/font]\n<br />",
     "state": "normal",
     "warningMessage": "",
     "files": [
