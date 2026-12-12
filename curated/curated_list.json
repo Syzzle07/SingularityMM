@@ -721687,7 +721687,7 @@
     "author": "kat6",
     "updated_timestamp": 1796692875,
     "created_timestamp": 1795721438,
-    "description": "[heading][u][color=#ff7700]Features[/color][/u][/heading]\n<br />[list]\n<br />[*][b]25 unique scanning functions[/b] accessible directly from your starship's Economy Scanner through the X quick menu.[/*]\n<br />[*][b]Deep Range Planetary Scanner[/b] – Locate specific planetary biomes across nearby star systems.[/*]\n<br />[*][b]Points Of Interest Scanner[/b] – Locate structures, landmarks, and other points of interest within your current star system.[/*]\n<br />[*]Unlimited scans without resource consumption.[/*]\n<br />[*]Integrated into the native game interface.[/*]\n<br />[*]No additional mod dependencies.[/*]\n<br />[/list][color=#ffff00][u]Planetary Searches[/u][/color]\n<br />[list]\n<br />[*]Living Worlds – Lush and paradise planets[/*]\n<br />[*]Desert Worlds[/*]\n<br />[*]Ocean Worlds[/*]\n<br />[*]Volcanic Worlds[/*]\n<br />[*]Gas Giants[/*]\n<br />[*]Frozen Worlds[/*]\n<br />[*]Extreme Worlds – Planets with extreme weather[/*]\n<br />[/list][color=#ffff00][u]Points Of Interest[/u][/color]\n<br />[list]\n<br />[*]Portals[/*]\n<br />[*]Planetary Archives[/*]\n<br />[*]Ancient Ruins[/*]\n<br />[*]Dig Sites[/*]\n<br />[*]Alien Monoliths[/*]\n<br />[*]Ancient Plaques[/*]\n<br />[*]Trading Posts[/*]\n<br />[*]Minor Settlements[/*]\n<br />[*]Observatories[/*]\n<br />[*]Transmission Towers[/*]\n<br />[*]Manufacturing Facilities[/*]\n<br />[*]Abandoned Buildings[/*]\n<br />[*]Crashed Starships[/*]\n<br />[*]Crashed Freighters[/*]\n<br />[*]Sentinel Interceptors[/*]\n<br />[*]Harmonic Camps[/*]\n<br />[*]Underwater Ruins[/*]\n<br />[*]Sunken Freighters[/*]\n<br />[/list][heading][b][u][color=#ff7700]Deep Range Scanner II – v1.0[/color][/u][/b][/heading]\n<br />[b]Deep Range Scanner II greatly expands planetary discovery with 27 live search options. Each planetary category now includes options to specifically locate planets with orbiting moons or planetary rings.\n<br />The new Earth Like category allows players to search for lush planets with green grass, blue daytime skies, and blue oceans, with optional moon or ring requirements.\n<br />All searches are performed dynamically, with automatic galaxy map navigation.\n<br />Simple drag-and-drop installation. No additional software required.\n<br />[/b]\n<br />[heading][b][u][color=#ffff00]Realistic Star Systems – Compatibility Patch[/color][/u][/b][/heading]\n<br />[b]This optional compatibility patch allows Deep Range Scanner II and Realistic Star Systems to operate together without DLL conflicts.\n<br />It preserves advanced planetary searches alongside expanded star systems, increased moon distances, enlarged moons, and existing pulse drive adjustments.\n<br />Both mods must be installed before applying this patch. Simply extract it into your main No Man's Sky installation directory.\n<br />Compatibility with both mods running simultaneously is currently experimental.[/b]\n<br />\n<br />[b][color=#ffff00][u]Explore with purpose. Spend less time searching and more time discovering the universe.[/u][/color][/b]\n<br />\n<br />[b][youtube]GBtZ7Kb3TbQ[/youtube][/b]",
+    "description": "[heading][u][color=#ff7700]Features[/color][/u][/heading]\n<br />[list]\n<br />[*][b]25 unique scanning functions[/b] accessible directly from your starship's Economy Scanner through the X quick menu.[/*]\n<br />[*][b]Deep Range Planetary Scanner[/b] – Locate specific planetary biomes across nearby star systems.[/*]\n<br />[*][b]Points Of Interest Scanner[/b] – Locate structures, landmarks, and other points of interest within your current star system.[/*]\n<br />[*]Unlimited scans without resource consumption.[/*]\n<br />[*]Integrated into the native game interface.[/*]\n<br />[*]No additional mod dependencies.[/*]\n<br />[/list][color=#ffff00][u]Planetary Searches[/u][/color]\n<br />[list]\n<br />[*]Living Worlds – Lush and paradise planets[/*]\n<br />[*]Desert Worlds[/*]\n<br />[*]Ocean Worlds[/*]\n<br />[*]Volcanic Worlds[/*]\n<br />[*]Gas Giants[/*]\n<br />[*]Frozen Worlds[/*]\n<br />[*]Extreme Worlds – Planets with extreme weather[/*]\n<br />[/list][color=#ffff00][u]Points Of Interest[/u][/color]\n<br />[list]\n<br />[*]Portals[/*]\n<br />[*]Planetary Archives[/*]\n<br />[*]Ancient Ruins[/*]\n<br />[*]Dig Sites[/*]\n<br />[*]Alien Monoliths[/*]\n<br />[*]Ancient Plaques[/*]\n<br />[*]Trading Posts[/*]\n<br />[*]Minor Settlements[/*]\n<br />[*]Observatories[/*]\n<br />[*]Transmission Towers[/*]\n<br />[*]Manufacturing Facilities[/*]\n<br />[*]Abandoned Buildings[/*]\n<br />[*]Crashed Starships[/*]\n<br />[*]Crashed Freighters[/*]\n<br />[*]Sentinel Interceptors[/*]\n<br />[*]Harmonic Camps[/*]\n<br />[*]Underwater Ruins[/*]\n<br />[*]Sunken Freighters[/*]\n<br />[/list][heading][b][u][color=#ff7700]Deep Range Scanner II – v1.0[/color][/u][/b][/heading]\n<br />[b]Deep Range Scanner II greatly expands planetary discovery with 27 live search options. Each planetary category now includes options to specifically locate planets with orbiting moons or planetary rings.\n<br />The new Earth Like category allows players to search for lush planets with green grass, blue daytime skies, and blue oceans, with optional moon or ring requirements.\n<br />All searches are performed dynamically, with automatic galaxy map navigation.\n<br />Simple drag-and-drop installation. No additional software required.[/b]\n<br />\n<br />[b][u][color=#ffff00]ATTENTION![/color][/u]\n<br />[/b]Thank you to everyone who has reported the antivirus detections.\n<br />The expanded scanner uses a native DLL to access planetary generation data and extend the game's existing search functionality. This involves runtime memory modification, which can sometimes trigger heuristic antivirus detections.\n<br />However, I take these reports seriously and am investigating the affected files. I will not ask anyone to disable their antivirus or ignore a security warning.\n<br />If you encounter a detection, please provide the antivirus software, exact detection name, and affected filename so I can investigate and submit the files for independent security analysis.\n<br />[heading][b][u][color=#ffff00]Realistic Star Systems – Compatibility Patch[/color][/u][/b][/heading]\n<br />[b]This optional compatibility patch allows Deep Range Scanner II and Realistic Star Systems to operate together without DLL conflicts.\n<br />It preserves advanced planetary searches alongside expanded star systems, increased moon distances, enlarged moons, and existing pulse drive adjustments.\n<br />Both mods must be installed before applying this patch. Simply extract it into your main No Man's Sky installation directory.\n<br />Compatibility with both mods running simultaneously is currently experimental.[/b]\n<br />\n<br />[b][color=#ffff00][u]Explore with purpose. Spend less time searching and more time discovering the universe.[/u][/color][/b]\n<br />\n<br />[b][youtube]GBtZ7Kb3TbQ[/youtube][/b]",
     "state": "normal",
     "warningMessage": "",
     "files": [
@@ -722424,12 +722424,12 @@
     "mod_id": 4866,
     "name": "Star Wars Music Overhaul (Custom Songs)",
     "summary": "A galactic space-opera soundtrack overhaul for No Man's Sky. inspired by classic Star Wars-style orchestral scores, 100% royalty-free and copyright-safe.",
-    "version": "2.6.0",
+    "version": "2.6.5",
     "picture_url": "https://staticdelivery.nexusmods.com/mods/1634/images/4866/4866-1796293185-139337362.png",
     "author": "OrionNMS",
-    "updated_timestamp": 1796780051,
+    "updated_timestamp": 1797029630,
     "created_timestamp": 1796294761,
-    "description": "[center]\n<br />[size=6][color=#FFE81F][b][img width=422]https://staticdelivery.nexusmods.com/mods/1634/images/4866/4866-1796293055-1413346598.png[/img][/b][/color][/size][/center]\n<br />[center][size=6][color=#FFE81F][b]MUSIC OVERHAUL[/b][/color][/size]\n<br />[color=#66B2FF][i]A Galactic Space-Opera Soundtrack for No Man's Sky[/i][/color]\n<br />[size=2]81 Orchestral, Sci-Fi &amp; Ambient Tracks • 18 Dynamic Contexts • 100% Royalty-Free[/size]\n<br />[/center]\n<br />\n<br />[quote][color=#FFE81F][b]NMS Music Overhaul[/b][/color] replaces the vanilla soundtrack with inspired classic [b][i]Star Wars[/i]-style[/b] space musics without any copyrighted OSTs.[/quote][size=4][color=#FFE81F][b]▌ KEY FEATURES[/b][/color][/size]\n<br />[list]\n<br />[*][color=#66B2FF][b]18 Dynamic Musical Contexts[/b][/color] — Reacts in real time to Main Menu, Planetary Biomes (Normal, Toxic, Radioactive, Hot, Cold, Storms), Caves, Underwater, Deep Space, Space Stations, Space Anomaly, Freighters, Derelict Freighters, Settlements, Cantina, Ground Combat, and Space Battles.[/*]\n<br />[*][color=#66B2FF][b]Interactive F9 Music Manager[/b][/color] — Enable/disable individual tracks (ON/OFF), play/preview any track on demand, or live-rescan newly added/removed external tracks without restarting the game.[/*]\n<br />[*][color=#66B2FF][b]Seamless Crossfading &amp; Volume Sync[/b][/color] — Automatically follows your in-game Music Volume slider, mutes vanilla music cleanly, and applies gradual distant/muffled acoustics inside the main menu, space stations, bases, freighters, anomaly, and underwater.[/*]\n<br />[*][color=#66B2FF][b]Smart Pacing &amp; Context Memory[/b][/color] — Natural 1–2 min atmospheric silence breaks, smooth underwater planet-track continuity, and automatic crossfade resume back to the previous track when returning to a context.[/*]\n<br />[*][color=#66B2FF][b]Balanced &amp; Weighted Rotation[/b][/color] — Consistent volume across all 81 tracks with smart weighting so calm ambient themes breathe in space/planets while signature space-opera themes shine.[/*]\n<br />[/list][line]\n<br />[size=4][color=#FFE81F][b]▌ UPDATE LOG[/b][/color][/size]\n<br />[color=#66B2FF][b]v2.5.4 — External Tracks, Interactive F9 Manager &amp; Immersion Overhaul[/b][/color]\n<br />[list]\n<br />[*][b]External Music Folder:[/b] All 81 tracks now live in\n<br />[code]GAMEDATA&#92;MODS&#92;nms_music_overhaul_assets&#92;tracks&#92;[/code][/*]\n<br />[*][b]Interactive F9 Music Manager:[/b] Toggle any track ON/OFF (saved automatically), play/preview tracks on demand, live [b]RESCAN[/b] external folders in-game, and quick [b]F8 / F9 / F10 / F11[/b] reference.[/*]\n<br />[*][b]F11 Vanilla Toggle:[/b] Press [b]F11[/b] anytime to switch back to Vanilla NMS music (automatically mutes the mod and restores clarity).[/*]\n<br />[*][b]Underwater Continuity &amp; Context Resume:[/b] Keeps the planet track muffled underwater until the next song, and crossfades back to your previous track when returning to a context.[/*]\n<br />[*][b]Track Weighting &amp; Sensor Fixes:[/b] Calmer Space/Planet rotation (with boosted [i]Deep Space Array[/i], [i]Space Documentary[/i], and [i]Space Cantina[/i] in Stations/Anomaly).[/*]\n<br />[/list][line]\n<br />[size=4][color=#FFE81F][b]▌ HOTKEYS[/b][/color][/size]\n<br />[list]\n<br />[*][color=#FFE81F][b]F8[/b][/color] — Skip to another track in the current context[/*]\n<br />[*][color=#FFE81F][b]F9[/b][/color] — Open / close the interactive Music Manager (toggle tracks ON/OFF, play, rescan)[/*]\n<br />[*][color=#FFE81F][b]F10[/b][/color] — Mute / unmute NMS Music Overhaul[/*]\n<br />[*][color=#FFE81F][b]F11[/b][/color] — Toggle Vanilla NMS music (unmutes vanilla &amp; mutes mod)[/*]\n<br />[/list][line]\n<br />[size=4][color=#FFE81F][b]▌ INSTALLATION (1 STEP — STANDALONE)[/b][/color][/size]\n<br />[list=1]\n<br />[*]Extract the ZIP directly into your [b]No Man's Sky[/b] root folder:\n<br />[code]C:&#92;Program Files (x86)&#92;Steam&#92;steamapps&#92;common&#92;No Man's Sky&#92;[/code][/*]\n<br />[*]Launch the game! Verify these files and folder are in place:\n<br />[code]Binaries&#92;winmm.dll\n<br />Binaries&#92;OrionCore.dll\n<br />GAMEDATA&#92;MODS&#92;nms_music_overhaul.orionmod\n<br />GAMEDATA&#92;MODS&#92;nms_music_overhaul_assets&#92;tracks&#92;[/code][/*]\n<br />[/list][line]\n<br />[size=4][color=#FFE81F][b]▌ POWERED BY ORION STUDIO &amp; SDK (OPEN SOURCE / MIT)[/b][/color][/size]\n<br />This mod is built with [url=https://github.com/DobbiyOfc/NMS-Orion-Modding][color=#66B2FF][b]Orion Studio / Orion SDK[/b][/color][/url] an open-source Luau modding framework for [i]No Man's Sky[/i]\n<br />[url=https://github.com/DobbiyOfc/NMS-Orion-Modding][color=#FFE81F][b]Orion Studio on GitHub[/b][/color][/url]!\n<br />[line]\n<br />[size=4][color=#FFE81F][b]▌ MUSIC LICENSES &amp; CREDITS[/b][/color][/size]\n<br />[list]\n<br />[*][color=#66B2FF][b]CC0 1.0 / Public Domain (34 tracks):[/b][/color] [i]Gustav Holst – The Planets, Op. 32[/i] (Internet Archive CC0) &amp; curated tracks from [b]OpenGameArt.org (CC0 1.0)[/b].[/*]\n<br />[*][color=#FFE81F][b]Lead Composer — Luis Humanoide (47 tracks, Pixabay Content License):[/b][/color] Orchestral &amp; sci-fi tracks — [url=https://www.instagram.com/luis_humanoide/][color=#FF77AA][b]Instagram (@luis_humanoide)[/b][/color][/url] • [url=https://pixabay.com/users/luis_humanoide-12661853/][color=#66B2FF]Pixabay Profile[/color][/url].[/*]\n<br />[*]Full per-track manifest is included in [b]LICENSES_AND_CREDITS.md[/b] inside the archive.[/*]\n<br />[/list][line]\n<br />[color=#FFE81F][b]▌ ADDING OR REMOVING MUSIC (OPTIONAL)[/b][/color]\n<br />Drop or delete [b].ogg[/b], [b].mp3[/b], [b].wav[/b], or [b].flac[/b] files directly inside\n<br />[code]GAMEDATA&#92;MODS&#92;nms_music_overhaul_assets&#92;tracks&#92;&lt;context&gt;&#92;[/code]— then press [b]F9[/b] in-game and click [b]RESCAN[/b] (or press [b]R[/b]) to reload immediately! [i](See HOW_TO_ADD_MUSIC.txt inside for [w=] weight and [g=] gain tags.)[/i]\n<br />",
+    "description": "[center]\n<br />[size=6][color=#FFE81F][b][img width=422]https://staticdelivery.nexusmods.com/mods/1634/images/4866/4866-1796293055-1413346598.png[/img][/b][/color][/size][/center]\n<br />[center][size=6][color=#FFE81F][b]MUSIC OVERHAUL[/b][/color][/size]\n<br />[color=#66B2FF][i]A Galactic Space-Opera Soundtrack for No Man's Sky[/i][/color]\n<br />[size=2]81 Orchestral, Sci-Fi &amp; Ambient Tracks • 18 Dynamic Contexts • 100% Royalty-Free[/size]\n<br />[/center]\n<br />\n<br />[quote][color=#FFE81F][b]NMS Music Overhaul[/b][/color] replaces the vanilla soundtrack with inspired classic [b][i]Star Wars[/i]-style[/b] space musics without any copyrighted OSTs.[/quote][size=4][color=#FFE81F][b]▌ KEY FEATURES[/b][/color][/size]\n<br />[list]\n<br />[*][color=#66B2FF][b]18 Dynamic Musical Contexts[/b][/color] — Reacts in real time to Main Menu, Planetary Biomes (Normal, Toxic, Radioactive, Hot, Cold, Storms), Caves, Underwater, Deep Space, Space Stations, Space Anomaly, Freighters, Derelict Freighters, Settlements, Cantina, Ground Combat, and Space Battles.[/*]\n<br />[*][color=#66B2FF][b]Interactive F9 Music Manager[/b][/color] — Enable/disable individual tracks (ON/OFF), play/preview any track on demand, or live-rescan newly added/removed external tracks without restarting the game — now fully controllable via keyboard shortcuts with live ON/OFF feedback.[/*]\n<br />[*][color=#66B2FF][b]Seamless Crossfading &amp; Volume Sync[/b][/color] — Automatically follows your in-game Music Volume slider, mutes vanilla music cleanly, and applies gradual distant/muffled acoustics inside the main menu, space stations, bases, freighters, anomaly, and underwater.[/*]\n<br />[*][color=#66B2FF][b]Smart Pacing &amp; Context Memory[/b][/color] — Natural 1–2 min atmospheric silence breaks, smooth underwater planet-track continuity, and automatic crossfade resume back to the previous track when returning to a context.[/*]\n<br />[*][color=#66B2FF][b]Balanced &amp; Weighted Rotation[/b][/color] — Consistent volume across all 81 tracks with smart weighting so calm ambient themes breathe in space/planets while signature space-opera themes shine.[/*]\n<br />[/list][line]\n<br />[size=4][color=#FFE81F][b]▌ UPDATE LOG[/b][/color][/size]\n<br />[color=#66B2FF][b]v2.6.5 — Native Storm &amp; Settlement Detection, Freeze Fixes &amp; F9 Shortcut Overhaul[/b][/color]\n<br />[list]\n<br />[*][b]Native Storm &amp; All-Language Settlements:[/b] Removed temperature/hazard variation guessing in favor of reading the game's actual storm state directly, and added native settlement proximity detection that works in all supported NMS languages.[/*]\n<br />[*][b]ESC Menu &amp; Save Switching Fixes:[/b] Fixed opening the ESC pause menu falsely switching to Main Menu music, and fixed quitting to the lobby/mode select so switching saves resets context cleanly.[/*]\n<br />[*][b]Heavy Save Freeze Fixes:[/b] Fixed CPU budget freezes on large bases and settlements by removing blocking audio analysis from the frame loop, cutting redundant entity scans, and raising the scheduler budget.[/*]\n<br />[*][b]F9 Keyboard Shortcuts &amp; ON/OFF Feedback:[/b] F9 now opens directly on your active context and playing track, supports full keyboard navigation (Arrows/PgUp/PgDn, Enter/Space, P, C, N/F8, M/F10, V/F11, L, R, Esc), and adds live MOD/VANILLA ON/OFF pills plus HUD notifications for F8 skip and all toggles.[/*]\n<br />[*][b]Safer winmm.dll Startup:[/b] Delayed the Vulkan hook until the game window is ready, added SEH crash protection to the loader thread, and updated [b]README_INSTALL.txt[/b] with Defender/Game Pass/Proton troubleshooting.[/*]\n<br />[/list][line]\n<br />[size=4][color=#FFE81F][b]▌ HOTKEYS[/b][/color][/size]\n<br />[list]\n<br />[*][color=#FFE81F][b]F8[/b][/color] — Skip to another track in the current context (with HUD feedback)[/*]\n<br />[*][color=#FFE81F][b]F9[/b][/color] — Open / close the interactive Music Manager (opens on current context &amp; playing track)[/*]\n<br />[*][color=#FFE81F][b]F10[/b][/color] — Mute / unmute NMS Music Overhaul (Mod ON/OFF)[/*]\n<br />[*][color=#FFE81F][b]F11[/b][/color] — Toggle Vanilla NMS music (Vanilla ON/OFF)[/*]\n<br />[*][color=#66B2FF][b]Inside F9 Menu:[/b][/color] [b]Arrows / PgUp / PgDn / Home / End[/b] (Navigate) • [b]Enter / Space[/b] (Track ON/OFF) • [b]P[/b] (Play) • [b]C[/b] (Jump to Current) • [b]N[/b] (Skip) • [b]M[/b] (Mod ON/OFF) • [b]V[/b] (Vanilla ON/OFF) • [b]L[/b] (Logs) • [b]R[/b] (Rescan) • [b]Esc[/b] (Close)[/*]\n<br />[/list][line]\n<br />[size=4][color=#FFE81F][b]▌ INSTALLATION (1 STEP — STANDALONE)[/b][/color][/size]\n<br />[list=1]\n<br />[*]Right-click the downloaded ZIP → [b]Properties[/b] → check [b]Unblock[/b] (if shown), then extract directly into your [b]No Man's Sky[/b] root folder:\n<br />[code]C:&#92;Program Files (x86)&#92;Steam&#92;steamapps&#92;common&#92;No Man's Sky&#92;[/code][/*]\n<br />[*]Launch the game! Verify these files and folder are in place:\n<br />[code]Binaries&#92;winmm.dll\n<br />Binaries&#92;OrionCore.dll\n<br />GAMEDATA&#92;MODS&#92;nms_music_overhaul.orionmod\n<br />GAMEDATA&#92;MODS&#92;nms_music_overhaul_assets&#92;tracks&#92;[/code][/*]\n<br />[/list][i]Notes: Supports Steam &amp; GOG (Xbox Game Pass / Microsoft Store blocks unsigned[/i]\n<br />[code]winmm.dll[/code][i]sideloading). On Linux/Steam Deck (Proton), add[/i]\n<br />[code]WINEDLLOVERRIDES=\"winmm=n,b\" %command%[/code][i]to Launch Options. If Windows Defender/Antivirus blocks startup, add an exclusion for[/i]\n<br />[code]No Man's Sky&#92;Binaries&#92;[/code][i].[/i]\n<br />[line]\n<br />[size=4][color=#FFE81F][b]▌ POWERED BY ORION STUDIO &amp; SDK (OPEN SOURCE / MIT)[/b][/color][/size]\n<br />This mod is built with [url=https://github.com/DobbiyOfc/NMS-Orion-Modding][color=#66B2FF][b]Orion Studio / Orion SDK[/b][/color][/url] an open-source Luau modding framework for [i]No Man's Sky[/i]\n<br />[url=https://github.com/DobbiyOfc/NMS-Orion-Modding][color=#FFE81F][b]Orion Studio on GitHub[/b][/color][/url]!\n<br />[line]\n<br />[size=4][color=#FFE81F][b]▌ MUSIC LICENSES &amp; CREDITS[/b][/color][/size]\n<br />[list]\n<br />[*][color=#66B2FF][b]CC0 1.0 / Public Domain (34 tracks):[/b][/color] [i]Gustav Holst – The Planets, Op. 32[/i] (Internet Archive CC0) &amp; curated tracks from [b]OpenGameArt.org (CC0 1.0)[/b].[/*]\n<br />[*][color=#FFE81F][b]Lead Composer — Luis Humanoide (47 tracks, Pixabay Content License):[/b][/color] Orchestral &amp; sci-fi tracks — [url=https://www.instagram.com/luis_humanoide/][color=#FF77AA][b]Instagram (@luis_humanoide)[/b][/color][/url] • [url=https://pixabay.com/users/luis_humanoide-12661853/][color=#66B2FF]Pixabay Profile[/color][/url].[/*]\n<br />[*]Full per-track manifest is included in [b]LICENSES_AND_CREDITS.md[/b] inside the archive.[/*]\n<br />[/list][line]\n<br />[color=#FFE81F][b]▌ ADDING OR REMOVING MUSIC (OPTIONAL)[/b][/color]\n<br />Drop or delete [b].ogg[/b], [b].mp3[/b], [b].wav[/b], or [b].flac[/b] files directly inside\n<br />[code]GAMEDATA&#92;MODS&#92;nms_music_overhaul_assets&#92;tracks&#92;&lt;context&gt;&#92;[/code]— then press [b]F9[/b] in-game and click [b]RESCAN[/b] (or press [b]R[/b]) to reload immediately! [i](See HOW_TO_ADD_MUSIC.txt inside for [w=] weight and [g=] gain tags.)[/i]",
     "state": "normal",
     "warningMessage": "",
     "files": [
@@ -722555,7 +722555,7 @@
         "description": "Fixed a bug that prevented music from “Space” from playing in “Space” (it continued from the previous context)",
         "size_kb": 138332,
         "size_in_bytes": 141652230,
-        "changelog_html": null,
+        "changelog_html": "Fixed a bug that prevented music from “Space” from playing in “Space” (it continued from the previous context)",
         "content_preview_link": "https://mod-file-manifests.nexusmods.com/60/e5/8a/60e58a5b-16f1-4fa3-a200-b4c02ee0525b"
       },
       {
@@ -722692,9 +722692,9 @@
         "file_id": 51029,
         "name": "NMS Music Overhaul V2.6.0",
         "version": "10",
-        "category_id": 1,
-        "category_name": "MAIN",
-        "is_primary": true,
+        "category_id": 4,
+        "category_name": "OLD_VERSION",
+        "is_primary": false,
         "size": 227314,
         "file_name": "NMS Music Overhaul V2.6.0 4866 10 2026-12-09T01-34Z 58qnW1yTJ.zip",
         "detected_file_extension": "zip",
@@ -722707,6 +722707,31 @@
         "size_in_bytes": 232770273,
         "changelog_html": null,
         "content_preview_link": "https://mod-file-manifests.nexusmods.com/94/29/80/94298096-097b-479a-820c-403a7ea56629"
+      },
+      {
+        "id": [
+          51047,
+          1634
+        ],
+        "uid": 7017976612711,
+        "file_id": 51047,
+        "name": "NMS Music Overhaul V2.6.5",
+        "version": "11",
+        "category_id": 1,
+        "category_name": "MAIN",
+        "is_primary": true,
+        "size": 354119,
+        "file_name": "NMS Music Overhaul V2.6.5 4866 11 2026-12-11T22-53Z Z3ytCvNIU.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1797029630,
+        "uploaded_time": "2026-12-11T22:53:50.000+00:00",
+        "mod_version": "11",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/94e4d4d6589d5dfdbad9204acc8c4a9d8fbbf740cff66d93893e35ac09ac2cef",
+        "description": " Fixed freezes on busy saves, ESC menu/lobby music bugs, and made storm &amp; settlement detection work better.",
+        "size_kb": 354119,
+        "size_in_bytes": 362618185,
+        "changelog_html": "v2.6.5\nDetection &amp; Context Fixes\n- Real storm detection: Removed the old temperature/hazard delta guessing. The mod now reads the game's actual storm state directly, so extreme planets won't falsely trigger storm music anymore.\n- Settlements in all languages: Added native proximity detection for settlements directly from the game, so it works regardless of which language you play NMS in.\n- ESC menu &amp; save switching: Fixed a bug where opening the ESC pause menu would switch to the Main Menu theme, and fixed quitting to the lobby/mode select so switching saves resets everything cleanly.\nStability &amp; Performance\n- Fixed freezes on heavy saves: Tracked down a CPU budget issue where large bases and settlements (plus background audio scanning) could freeze the music director mid-session. Removed the blocking scan, cut redundant entity checks, and gave the scheduler proper breathing room.\n- Safer winmm.dll startup: Delayed the Vulkan hook until the game window is actually ready and added crash protection to the loader thread. Also added a quick troubleshooting section in README_INSTALL.txt (Defender/SmartScreen, Game Pass, and Proton).\nF9 Menu &amp; Shortcuts\n- Opens on what's playing: Pressing F9 now jumps straight to your active context and highlights the current track.\n- Full keyboard support: You can now do everything with shortcuts — navigate with Arrows / PgUp / PgDn / Home / End, toggle tracks with Enter or Space, Play (P), Jump to Current (C), Skip (F8 or N), Mod ON/OFF (F10 or M), Vanilla ON/OFF (F11 or V), Logs (L), Rescan (R), and Esc to close.\n- Better ON/OFF feedback: Added live MOD/VANILLA ON/OFF indicators in the F9 header, an inline status bar at the bottom, and HUD notifications for F8 skip and all toggles.",
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/af/9b/aa/af9baaf3-2a66-40d1-b219-8fe5ee4eeda2"
       }
     ],
     "changelogs": {
@@ -722734,6 +722759,20 @@
         "- Fixed OrionCore.dll external track loading and increased the startup boot budget so nms_music_overhaul_assets always initializes instead of falling back to vanilla music.",
         "New Features",
         "- Zero-Byte .repeat Track Sharing: Reuse tracks across multiple context."
+      ],
+      "11": [
+        "v2.6.5",
+        "Detection &amp; Context Fixes",
+        "- Real storm detection: Removed the old temperature/hazard delta guessing. The mod now reads the game's actual storm state directly, so extreme planets won't falsely trigger storm music anymore.",
+        "- Settlements in all languages: Added native proximity detection for settlements directly from the game, so it works regardless of which language you play NMS in.",
+        "- ESC menu &amp; save switching: Fixed a bug where opening the ESC pause menu would switch to the Main Menu theme, and fixed quitting to the lobby/mode select so switching saves resets everything cleanly.",
+        "Stability &amp; Performance",
+        "- Fixed freezes on heavy saves: Tracked down a CPU budget issue where large bases and settlements (plus background audio scanning) could freeze the music director mid-session. Removed the blocking scan, cut redundant entity checks, and gave the scheduler proper breathing room.",
+        "- Safer winmm.dll startup: Delayed the Vulkan hook until the game window is actually ready and added crash protection to the loader thread. Also added a quick troubleshooting section in README_INSTALL.txt (Defender/SmartScreen, Game Pass, and Proton).",
+        "F9 Menu &amp; Shortcuts",
+        "- Opens on what's playing: Pressing F9 now jumps straight to your active context and highlights the current track.",
+        "- Full keyboard support: You can now do everything with shortcuts — navigate with Arrows / PgUp / PgDn / Home / End, toggle tracks with Enter or Space, Play (P), Jump to Current (C), Skip (F8 or N), Mod ON/OFF (F10 or M), Vanilla ON/OFF (F11 or V), Logs (L), Rescan (R), and Esc to close.",
+        "- Better ON/OFF feedback: Added live MOD/VANILLA ON/OFF indicators in the F9 header, an inline status bar at the bottom, and HUD notifications for F8 skip and all toggles."
       ]
     }
   },
@@ -723041,10 +723080,10 @@
     "mod_id": 4874,
     "name": "GhaziAO Core",
     "summary": "GhaziAO Core: the shared native part of GhaziAO's No Man's Sky mods. Does nothing on its own; each mod that needs it switches its own part on.",
-    "version": "1.4.0",
+    "version": "1.4.1",
     "picture_url": "https://staticdelivery.nexusmods.com/mods/1634/images/4874/4874-1796468474-1159951235.png",
     "author": "GhaziAO",
-    "updated_timestamp": 1796941481,
+    "updated_timestamp": 1796999204,
     "created_timestamp": 1796468551,
     "description": "[center][size=6][b]GhaziAO Core[/b][/size]\n<br />[color=#b9a2a8]The shared native part of GhaziAO's mods. It does nothing on its own.[/color]\n<br />✅ No Man's Sky 7.16 (Steam)  ·  Needs nothing else. Don't combine it with other mods that install a winmm.dll.[/center]\n<br />[line]\n<br />[size=4][b][color=#BE3455]WHAT IT DOES[/color][/b][/size]\n<br />[list]\n<br />[*][b]On its own it changes nothing.[/b] A mod's part only runs when that mod is installed.[/*]\n<br />[*][b]Fails safe.[/b] If a game update changes the code a part needs, that part switches itself off and the game runs vanilla. What it did is written to [font=Courier New]Binaries/GhaziAO.log[/font].[/*]\n<br />[/list][line]\n<br />[size=4][b][color=#BE3455]INSTALL[/color][/b][/size]\n<br />[b]Vortex:[/b] install.\n<br />[b]Manual:[/b] extract [font=Courier New]winmm.dll[/font] into [font=Courier New]Binaries[/font].\n<br />[line]\n<br />[size=4][b][color=#BE3455]UNINSTALL[/color][/b][/size]\n<br />[b]Vortex:[/b] remove GhaziAO Core.\n<br />[b]Manual:[/b] delete [font=Courier New]Binaries/winmm.dll[/font] and [font=Courier New]Binaries/GhaziAO.log[/font].\n<br />",
     "state": "normal",
@@ -723134,9 +723173,9 @@
         "file_id": 51036,
         "name": "GhaziAOCore",
         "version": "1.4.0",
-        "category_id": 1,
-        "category_name": "MAIN",
-        "is_primary": true,
+        "category_id": 7,
+        "category_name": "ARCHIVED",
+        "is_primary": false,
         "size": 62,
         "file_name": "GhaziAOCore 4874 1.4.0 2026-12-10T22-24Z QR3q07r1v.zip",
         "detected_file_extension": "zip",
@@ -723149,6 +723188,31 @@
         "size_in_bytes": 63986,
         "changelog_html": "Adds the Visor in Ship module for Scanner &amp; Visor (open the visor while flying the starship). Other modules work as before.",
         "content_preview_link": "https://mod-file-manifests.nexusmods.com/d7/12/0a/d7120af6-0778-45cd-80a9-5fde8734d533"
+      },
+      {
+        "id": [
+          51038,
+          1634
+        ],
+        "uid": 7017976612702,
+        "file_id": 51038,
+        "name": "GhaziAOCore",
+        "version": "1.4.1",
+        "category_id": 1,
+        "category_name": "MAIN",
+        "is_primary": true,
+        "size": 63,
+        "file_name": "GhaziAOCore 4874 1.4.1 2026-12-11T14-26Z 8gT07OI4i.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1796999204,
+        "uploaded_time": "2026-12-11T14:26:44.000+00:00",
+        "mod_version": "1.4.1",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/aa2fb47287eed728f5a6259b393ee7928fe50e9678d8af3133267fc99eb5843d",
+        "description": "Shared native part. Goes in Binaries.",
+        "size_kb": 63,
+        "size_in_bytes": 64744,
+        "changelog_html": "Quick Feet fix: sprinting into water no longer leaves sprint stuck on while swimming (terrain manipulator works underwater again); sprint pauses in water and comes back on land, press sprint in water to cancel it.",
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/ef/7a/ef/ef7aef46-4425-4835-b115-61484a473af8"
       }
     ],
     "changelogs": {
@@ -723160,6 +723224,9 @@
       ],
       "1.4.0": [
         "Adds the Visor in Ship module for Scanner &amp; Visor (open the visor while flying the starship). Other modules work as before."
+      ],
+      "1.4.1": [
+        "Quick Feet fix: sprinting into water no longer leaves sprint stuck on while swimming (terrain manipulator works underwater again); sprint pauses in water and comes back on land, press sprint in water to cancel it."
       ]
     }
   },
