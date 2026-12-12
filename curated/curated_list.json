@@ -723464,10 +723464,10 @@
     "mod_id": 4879,
     "name": "Dramnox Outfits - Public Beta",
     "summary": "Customize your Anomaly with clothing and accessories from outfit packs. Three packs are included, with options you can equip at the Appearance Modifier.",
-    "version": "1.1",
+    "version": "1.2",
     "picture_url": "https://staticdelivery.nexusmods.com/mods/1634/images/4879/4879-1796626045-996901381.png",
     "author": "Dramnox",
-    "updated_timestamp": 1796873274,
+    "updated_timestamp": 1797087982,
     "created_timestamp": 1796626284,
     "description": "Dramnox Outfits adds 13 clothing and accessory options for the Anomaly. It includes the Dramnox Starter Pack, Vex Hoodie, and Black Techwear. The Windows app combines outfit packs into one mod built from your own game files.\n<br />\n<br />INSTALLATION\n<br />1. Extract the ZIP to its own folder outside No Man’s Sky. Keep the files together.\n<br />2. Close the game and open Dramnox Outfits.exe. All three packs should appear. Use Browse if the app needs help finding your game.\n<br />3. Click Build &amp; Install. If prompted, install Microsoft .NET Runtime 8 (Windows x64) or newer.\n<br />4. Launch the game and use an Appearance Modifier. Check Head, Torso, Legs, and Boots.\n<br />\n<br />ADDING AND CREATING PACKS\n<br />Put each new pack folder into packs next to Dramnox Outfits.exe, then refresh and rebuild with the game closed. Players can equip the outfits without Blender. The optional Character Studio add-on lets creators export packs from Blender 5.2. It supports fitted hats and glasses and prepared GLBs for the other available clothing slots. Creators supply their own fitting reference.\n<br />\n<br />COMPATIBILITY\n<br />Tested on Windows Steam with No Man’s Sky 7.16 (build 27085133). The app flags mods that overwrite the same player or Appearance Modifier files. Multiplayer appearance is untested. After a game update, open the app again to check whether the mod needs a rebuild.\n<br />\n<br />UNINSTALL AND BUG REPORTS\n<br />Close the game and use Uninstall in the app. The app verifies a save backup before installing or uninstalling. For bug reports, use Copy report in the app. Include the outfit name and a screenshot for visual issues.\n<br />\n<br />CREDITS\n<br />Dramnox Studio. Some models were generated with Meshy and adapted to fit No Man’s Sky. AI tools were also used in development and writing this listing. See the included third-party notices for MBINCompiler, HGPAKtool, and runtime credits.\n<br />\n<br />PUBLIC BETA 1\n<br />Includes Starter Pack 0.4.3, Vex Hoodie 0.1.1, and Black Techwear 0.2.0.",
     "state": "normal",
@@ -723509,7 +723509,7 @@
         "version": "1.1",
         "category_id": 7,
         "category_name": "ARCHIVED",
-        "is_primary": true,
+        "is_primary": false,
         "size": 205139,
         "file_name": "Dramnox Outfits Public Beta 1.1 4879 1.1 2026-12-10T03-27Z s60W14SdS.zip",
         "detected_file_extension": "zip",
@@ -723522,11 +723522,39 @@
         "size_in_bytes": 210063040,
         "changelog_html": "Rebuilt the Dramnox Outfits app and the bundled HGPAKtool with a PyInstaller bootloader compiled from source. The included outfits and generated game mod are unchanged.",
         "content_preview_link": "https://mod-file-manifests.nexusmods.com/f4/10/bf/f410bf9d-fb90-48ad-aaa8-49215263924b"
+      },
+      {
+        "id": [
+          51048,
+          1634
+        ],
+        "uid": 7017976612712,
+        "file_id": 51048,
+        "name": "Dramnox Outfits Public Beta 1.2",
+        "version": "1.2",
+        "category_id": 7,
+        "category_name": "ARCHIVED",
+        "is_primary": true,
+        "size": 207229,
+        "file_name": "Dramnox Outfits Public Beta 1.2 4879 1.2 2026-12-12T15-05Z SxEYBfKwn.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1797087928,
+        "uploaded_time": "2026-12-12T15:05:28.000+00:00",
+        "mod_version": "1.2",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/58727c53ca88aba9a94fbab0b3ab732b5c3fd3f1b2bfc9aadb9a2f92fe4e5760",
+        "description": "",
+        "size_kb": 207229,
+        "size_in_bytes": 212202885,
+        "changelog_html": "Updated the Windows package to ship the Python standard library as loose files and compile the framework into native modules. Includes all 13 outfits and produces the same in-game files.",
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/48/9c/73/489c7392-6e47-4f54-b69e-5391d445fb4c"
       }
     ],
     "changelogs": {
       "1.1": [
         "Rebuilt the Dramnox Outfits app and the bundled HGPAKtool with a PyInstaller bootloader compiled from source. The included outfits and generated game mod are unchanged."
+      ],
+      "1.2": [
+        "Updated the Windows package to ship the Python standard library as loose files and compile the framework into native modules. Includes all 13 outfits and produces the same in-game files."
       ]
     }
   },
