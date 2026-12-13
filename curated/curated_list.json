@@ -704787,7 +704787,7 @@
     "author": "Camij",
     "updated_timestamp": 1792121587,
     "created_timestamp": 1791647605,
-    "description": "[size=4][b]Description[/b][/size]\n<br />[color=#D4D4D8][size=3]Buy the ability to craft the ultimate upgrades. The idea behind this was to combine two S-class modules into one S+ module. Unfortunately, the game is made in such a way that the modules can't act as ingredients. To unlock, go to the Anomaly and talk to some of the people who unlock tech, there should be a new page for S+ modules. The base cost for unlocking the recipes is 15,000 nanites.[/size][/color]\n<br />\n<br />[size=4][b]Installation instructions[/b][/size]\n<br />[color=#D4D4D8][size=3]drop in GAMEDATA/MODS[/size][/color]\n<br />\n<br />[size=4][b]Main features[/b][/size]\n<br />[size=3][color=#D4D4D8]New, stronger upgrades for Multi-tool, backpack, and ships.[/color][/size]\n<br />",
+    "description": "[size=4][b]IMPORTANT[/b][/size]\n<br />[size=4][b]I changed the mod enough that it's now a different mod. New mod + updates are located here: https://www.nexusmods.com/nomanssky/mods/4888[/b][/size]\n<br />\n<br />\n<br />\n<br />[size=4][b]Description[/b][/size]\n<br />[color=#D4D4D8][size=3]Buy the ability to craft the ultimate upgrades. The idea behind this was to combine two S-class modules into one S+ module. Unfortunately, the game is made in such a way that the modules can't act as ingredients. To unlock, go to the Anomaly and talk to some of the people who unlock tech, there should be a new page for S+ modules. The base cost for unlocking the recipes is 15,000 nanites.[/size][/color]\n<br />\n<br />[size=4][b]Installation instructions[/b][/size]\n<br />[color=#D4D4D8][size=3]drop in GAMEDATA/MODS[/size][/color]\n<br />\n<br />[size=4][b]Main features[/b][/size]\n<br />[size=3][color=#D4D4D8]New, stronger upgrades for Multi-tool, backpack, and ships.[/color][/size]\n<br />",
     "state": "normal",
     "warningMessage": "",
     "files": [
@@ -723464,10 +723464,10 @@
     "mod_id": 4879,
     "name": "Dramnox Outfits - Public Beta",
     "summary": "Customize your Anomaly with clothing and accessories from outfit packs. Three packs are included, with options you can equip at the Appearance Modifier.",
-    "version": "1.2",
+    "version": "1.3",
     "picture_url": "https://staticdelivery.nexusmods.com/mods/1634/images/4879/4879-1796626045-996901381.png",
     "author": "Dramnox",
-    "updated_timestamp": 1797087982,
+    "updated_timestamp": 1797104639,
     "created_timestamp": 1796626284,
     "description": "Dramnox Outfits adds 13 clothing and accessory options for the Anomaly. It includes the Dramnox Starter Pack, Vex Hoodie, and Black Techwear. The Windows app combines outfit packs into one mod built from your own game files.\n<br />\n<br />INSTALLATION\n<br />1. Extract the ZIP to its own folder outside No Man’s Sky. Keep the files together.\n<br />2. Close the game and open Dramnox Outfits.exe. All three packs should appear. Use Browse if the app needs help finding your game.\n<br />3. Click Build &amp; Install. If prompted, install Microsoft .NET Runtime 8 (Windows x64) or newer.\n<br />4. Launch the game and use an Appearance Modifier. Check Head, Torso, Legs, and Boots.\n<br />\n<br />ADDING AND CREATING PACKS\n<br />Put each new pack folder into packs next to Dramnox Outfits.exe, then refresh and rebuild with the game closed. Players can equip the outfits without Blender. The optional Character Studio add-on lets creators export packs from Blender 5.2. It supports fitted hats and glasses and prepared GLBs for the other available clothing slots. Creators supply their own fitting reference.\n<br />\n<br />COMPATIBILITY\n<br />Tested on Windows Steam with No Man’s Sky 7.16 (build 27085133). The app flags mods that overwrite the same player or Appearance Modifier files. Multiplayer appearance is untested. After a game update, open the app again to check whether the mod needs a rebuild.\n<br />\n<br />UNINSTALL AND BUG REPORTS\n<br />Close the game and use Uninstall in the app. The app verifies a save backup before installing or uninstalling. For bug reports, use Copy report in the app. Include the outfit name and a screenshot for visual issues.\n<br />\n<br />CREDITS\n<br />Dramnox Studio. Some models were generated with Meshy and adapted to fit No Man’s Sky. AI tools were also used in development and writing this listing. See the included third-party notices for MBINCompiler, HGPAKtool, and runtime credits.\n<br />\n<br />PUBLIC BETA 1\n<br />Includes Starter Pack 0.4.3, Vex Hoodie 0.1.1, and Black Techwear 0.2.0.",
     "state": "normal",
@@ -723534,7 +723534,7 @@
         "version": "1.2",
         "category_id": 7,
         "category_name": "ARCHIVED",
-        "is_primary": true,
+        "is_primary": false,
         "size": 207229,
         "file_name": "Dramnox Outfits Public Beta 1.2 4879 1.2 2026-12-12T15-05Z SxEYBfKwn.zip",
         "detected_file_extension": "zip",
@@ -723547,6 +723547,31 @@
         "size_in_bytes": 212202885,
         "changelog_html": "Updated the Windows package to ship the Python standard library as loose files and compile the framework into native modules. Includes all 13 outfits and produces the same in-game files.",
         "content_preview_link": "https://mod-file-manifests.nexusmods.com/48/9c/73/489c7392-6e47-4f54-b69e-5391d445fb4c"
+      },
+      {
+        "id": [
+          51051,
+          1634
+        ],
+        "uid": 7017976612715,
+        "file_id": 51051,
+        "name": "Dramnox Outfits Public Beta 1.3",
+        "version": "1.3",
+        "category_id": 7,
+        "category_name": "ARCHIVED",
+        "is_primary": true,
+        "size": 192461,
+        "file_name": "Dramnox Outfits Public Beta 1.3 4879 1.3 2026-12-12T19-43Z hfsARgq6m.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1797104639,
+        "uploaded_time": "2026-12-12T19:43:59.000+00:00",
+        "mod_version": "1.3",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/fd85d5f47c25e0432ffb20bd257a586b21f67d777850cacc86f23028450dcc13",
+        "description": "",
+        "size_kb": 192461,
+        "size_in_bytes": 197080542,
+        "changelog_html": null,
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/7b/dc/0e/7bdc0e94-cb71-4753-b964-5886a3693b76"
       }
     ],
     "changelogs": {
