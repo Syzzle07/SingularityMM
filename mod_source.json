@@ -10588,5 +10588,95 @@
         "id": "4880",
         "state": "normal",
         "warningMessage": ""
+    },
+    {
+        "name": "Quick Feet",
+        "id": "4881",
+        "state": "normal",
+        "warningMessage": ""
+    },
+    {
+        "name": "Cleaner Planets",
+        "id": "4882",
+        "state": "normal",
+        "warningMessage": ""
+    },
+    {
+        "name": "Quick Hands",
+        "id": "4883",
+        "state": "normal",
+        "warningMessage": ""
+    },
+    {
+        "name": "Minotaur",
+        "id": "4884",
+        "state": "normal",
+        "warningMessage": ""
+    },
+    {
+        "name": "Scanner and Visor",
+        "id": "4885",
+        "state": "normal",
+        "warningMessage": ""
+    },
+    {
+        "name": "Clear HUD",
+        "id": "4886",
+        "state": "normal",
+        "warningMessage": ""
+    },
+    {
+        "name": "Camij's S Plus Upgrades",
+        "id": "4888",
+        "state": "normal",
+        "warningMessage": ""
+    },
+    {
+        "name": "Camij's Sprint Booster",
+        "id": "4889",
+        "state": "normal",
+        "warningMessage": ""
+    },
+    {
+        "name": "More Powerful Pirates",
+        "id": "4891",
+        "state": "normal",
+        "warningMessage": ""
+    },
+    {
+        "name": "Rejectshade NMS",
+        "id": "4890",
+        "state": "normal",
+        "warningMessage": ""
+    },
+    {
+        "name": "Aggressive Sentinels",
+        "id": "4892",
+        "state": "normal",
+        "warningMessage": ""
+    },
+    {
+        "name": "Corvette Teleport Cable Collision Fix",
+        "id": "4893",
+        "state": "normal",
+        "warningMessage": ""
+    },
+    {
+        "name": "GA Realistic Cape Physics",
+        "id": "4894",
+        "state": "normal",
+        "warningMessage": ""
+    },
+    {
+        "name": "No Man's Sky VR - Enhanced OpenComposite",
+        "id": "4895",
+        "state": "normal",
+        "warningMessage": ""
+    },
+    {
+        "name": "No Overseer Office Wind",
+        "id": "4896",
+        "state": "normal",
+        "warningMessage": ""
     }
 ]
