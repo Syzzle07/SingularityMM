@@ -720284,13 +720284,13 @@
   {
     "mod_id": 4825,
     "name": "Corvette Planetary Landing Pads",
-    "summary": "Allows Corvette-class starships to land, dock, and be summoned at Base Landing Pads and Minor Settlements (with a zero-jump entry ramp), without orange volume beams or pad mist.",
-    "version": "7.0-v1.4",
+    "summary": "Allows Corvette-class starships to land, dock, and be summoned at Base Landing Pads and Minor Settlements.",
+    "version": "7.0V2.0",
     "picture_url": "https://staticdelivery.nexusmods.com/mods/1634/images/4825/4825-1795291194-1596146873.jpg",
     "author": "cjg67",
-    "updated_timestamp": 1795504182,
+    "updated_timestamp": 1797325814,
     "created_timestamp": 1795291706,
-    "description": "[b][size=5]Corvette Planetary Landing Pads (7.0-v1.4 — No Man's Sky 7.0+)[/size][/b]\n<br />\n<br />Upgrades planetary landing pads across [i]No Man's Sky[/i] 7.0+ so your Corvette can land cleanly on Base Landing Pads, Alternative Landing Zones, Player-Owned Planetary Settlements, Colossal Archives, Trading Posts, and Minor Settlements—while preventing NPC starships from double-parking on top of your ship.\n<br />\n<br />[b][size=4]What's New in 7.0-v1.4[/size][/b]\n<br />[list]\n<br />[*][b]Anti-Double-Parking Pad Clearance:[/b] Enabled [b]CheckLandingAreaClear = \"true\"[/b] across Base Landing Pads, Alternative Landing Zones, Planetary Settlements, Trading Posts, Colossal Archives, and Minor Settlements. NPC starships continue landing normally on open, unoccupied pads, but will no longer land on top of your parked Corvette.[/*]\n<br />[/list]\n<br />[b][size=4]Versions Available (Install ONLY ONE)[/size][/b]\n<br />[list=1]\n<br />[*][b]CorvetteLandingPads[/b] [i](Full Planetary Edition)[/i]: Upgrades [b]Base Landing Pads[/b], [b]Alternative Landing Zones[/b], [b]Planetary Settlement Pads[/b], [b]Colossal Archives[/b], [b]Trading Posts[/b], and [b]Minor Settlements[/b] (with custom Corvette entry ramp alignment at Minor Settlements) plus NPC pad clearance checks.[/*]\n<br />[*][b]CorvetteBasePads[/b] [i](Base Pads Only Edition)[/i]: Upgrades [b]ONLY[/b] player-built [b]Base Landing Pads[/b] and [b]Alternative Landing Zones[/b] with NPC pad clearance checks, leaving NPC buildings untouched.[/*]\n<br />[/list]\n<br />[b][size=4]Key Features[/size][/b]\n<br />[list]\n<br />[*][b]Clean Corvette Docking Alignment:[/b] Adds synchronized [b]BIGGSPLATFORM_DOCK1[/b] docking locators with clean visual geometry (orange volume beams and pad mist removed).[/*]\n<br />[*][b]Lore-Friendly NPC Traffic:[/b] Preserves normal NPC trader landings on all empty pads while blocking NPCs from double-parking on top of your Corvette.[/*]\n<br />[*][b]Open-Source Lua Included:[/b] Both archives include their full AMUMSS [b].lua[/b] scripts for easy inspection or merging.[/*]\n<br />[/list]\n<br />[b][size=4]Installation[/size][/b]\n<br />[list=1]\n<br />[*]Extract [b]ONLY ONE[/b] folder ([b]CorvetteLandingPads[/b] or [b]CorvetteBasePads[/b]) into [b]...&#92;No Man's Sky&#92;GAMEDATA&#92;MODS&#92;[/b].[/*]\n<br />[*]Ensure [b]\"DisableAllMods\"[/b] is set to [b]\"false\"[/b] in [b]GCMODSETTINGS.MXML[/b].[/*]\n<br />[/list]\n<br />[b][size=4]Translations[/size][/b]\n<br />[i](Please note: I only speak and read English. These translations were AI-generated to help international players—please post any comments or bug reports in English!)[/i]\n<br />\n<br />[spoiler]\n<br />[b]Nouveautés 7.0-v1.4 :[/b] Active la vérification d'espace libre ([b]CheckLandingAreaClear = \"true\"[/b]) sur les pistes de base, colonies planétaires, archives colossales, comptoirs commerciaux et avant-postes mineurs. Les vaisseaux PNJ continuent d'atterrir sur les pistes vides mais ne se posent plus sur votre Corvette garée.\n<br />[b]Installation :[/b] Extrayez [b]UN SEUL[/b] dossier ([b]CorvetteLandingPads[/b] ou [b]CorvetteBasePads[/b]) dans [b]...&#92;No Man's Sky&#92;GAMEDATA&#92;MODS&#92;[/b].[/spoiler]\n<br />\n<br />[spoiler]\n<br />[b]Neu in 7.0-v1.4:[/b] Aktiviert die Landeflächen-Freigabeprüfung ([b]CheckLandingAreaClear = \"true\"[/b]) auf Basis-Landeplattformen, Siedlungen, Kolossalen Archiven, Handelsposten und Kleinen Siedlungen. NPC-Schiffe landen weiterhin auf freien Plattformen, parken aber nicht mehr auf Ihrer Korvette.\n<br />[b]Installation:[/b] Entpacken Sie [b]NUR EINEN[/b] Ordner ([b]CorvetteLandingPads[/b] oder [b]CorvetteBasePads[/b]) nach [b]...&#92;No Man's Sky&#92;GAMEDATA&#92;MODS&#92;[/b].[/spoiler]\n<br />\n<br />[spoiler]\n<br />[b]Novedades en 7.0-v1.4:[/b] Activa la comprobación de pista despejada ([b]CheckLandingAreaClear = \"true\"[/b]) en plataformas de base, asentamientos planetarios, archivos colosales, puestos comerciales y asentamientos menores. Las naves PNJ siguen aterrizando en pistas libres pero ya no aterrizan encima de tu Corbeta estacionada.\n<br />[b]Instalación:[/b] Extrae [b]SOLO UNA[/b] carpeta ([b]CorvetteLandingPads[/b] o [b]CorvetteBasePads[/b]) en [b]...&#92;No Man's Sky&#92;GAMEDATA&#92;MODS&#92;[/b].[/spoiler]\n<br />[spoiler]\n<br />[b]Novidades na 7.0-v1.4:[/b] Ativa a verificação de área livre ([b]CheckLandingAreaClear = \"true\"[/b]) em plataformas de base, assentamentos planetários, arquivos colossais, entrepostos comerciais e assentamentos menores. Naves NPC continuam pousando em plataformas vazias, mas não pousam mais em cima da sua Corveta estacionada.\n<br />[b]Instalação:[/b] Extraia [b]APENAS UMA[/b] pasta ([b]CorvetteLandingPads[/b] ou [b]CorvetteBasePads[/b]) em [b]...&#92;No Man's Sky&#92;GAMEDATA&#92;MODS&#92;[/b].[/spoiler]\n<br />\n<br />[spoiler]\n<br />[b]Новое в 7.0-v1.4:[/b] Включена проверка свободной площадки ([b]CheckLandingAreaClear = \"true\"[/b]) на посадочных площадках баз, поселений, колоссальных архивов, торговых постов и малых поселений. Корабли NPC продолжают садиться на пустые площадки, но больше не паркуются поверх вашего корвета.\n<br />[b]Установка:[/b] Распакуйте [b]ТОЛЬКО ОДНУ[/b] папку ([b]CorvetteLandingPads[/b] или [b]CorvetteBasePads[/b]) в [b]...&#92;No Man's Sky&#92;GAMEDATA&#92;MODS&#92;[/b].[/spoiler]\n<br />\n<br />[spoiler]\n<br />[b]7.0-v1.4 の新機能：[/b] 基地ランディングパッド、開拓地、巨大アーカイブ、交易所、小規模開拓地で着陸エリアの空き確認（[b]CheckLandingAreaClear = \"true\"[/b]）を有効化しました。NPC宇宙船は引き続き空いているパッドに着陸しますが、駐機中のコルベットの上に二重駐車しなくなります。\n<br />[b]インストール：[/b] どちらか[b]1つだけ[/b]（[b]CorvetteLandingPads[/b] または [b]CorvetteBasePads[/b]）を [b]...&#92;No Man's Sky&#92;GAMEDATA&#92;MODS&#92;[/b] に解凍してください。[/spoiler]\n<br />\n<br />[spoiler]\n<br />[b]7.0-v1.4 更新内容：[/b] 在基地停机坪、行星聚居地、巨型档案馆、交易站和小型聚居地启用了停机坪净空检测（[b]CheckLandingAreaClear = \"true\"[/b]）。NPC 飞船仍会正常降落在空停机坪上，但不再重叠停靠在您已停放的护卫舰上方。\n<br />[b]安装方法：[/b] 仅将其中一个文件夹（[b]CorvetteLandingPads[/b] 或 [b]CorvetteBasePads[/b]）解压至 [b]...&#92;No Man's Sky&#92;GAMEDATA&#92;MODS&#92;[/b]。[/spoiler]\n<br />",
+    "description": "[size=5][b]Corvette Planetary Landing Pads (7.0-v2.0 — No Man's Sky 7.0+)[/b][/size]\n<br />\n<br />Upgrades planetary landing pads and call beacons across No Man's Sky 7.0+ so your Corvette can land and be summoned cleanly at Player Bases, Minor Settlements (Korvax, Gek, and Vy'keen), Manufacturing Facilities, Observatories, Transmission Towers, Holo-Terminals, and Crashed Freighters—without clipping into outpost walls or interfering with regular NPC starship pads.\n<br />\n<br />[size=4][b]What's New in 7.0-v2.0[/b][/size]\n<br />[list]\n<br />[*][b]Full 85m Minor Settlement Corvette Pads (All 3 Factions):[/b] Adds a dedicated, full-size 85m Corvette landing pad connected via a railed side walkway and 3 walkable perimeter terrain ramps to Korvax, Gek, and Vy'keen Minor Settlements—keeping your Corvette completely clear of building roofs and walls while leaving the main starship pad open for NPC traffic.[/*]\n<br />[*][b]Deterministic 100% Minor Settlement Spawning:[/b] Isolated per-race L-System rules ([b]CUSTOM_KORVAX_BASE[/b], [b]CUSTOM_GEK_BASE[/b], [b]CUSTOM_VYKEEN_BASE[/b]) ensure 100% of Minor Settlement planetary seeds spawn the side doorway, railed walkway, and Corvette pad cleanly without modifying shared vanilla building files.[/*]\n<br />[*][b]Custom Faction Doorway Geometry:[/b] Replaced Korvax's baked-in doorway ramp with a custom ramp-free doorway mesh and removed detachable vanilla ramps on Gek and Vy'keen side doorways for seamless walkway alignment.[/*]\n<br />[*][b]Planetary POI Call Beacons &amp; Crashed Freighters:[/b] Enables Corvette summoning at ground call beacons across Manufacturing Facilities, Observatories, Transmission Towers, Holo-Terminals, and Crashed Freighters without spawning extra pad geometry.[/*]\n<br />[*][b]Centered Player Base Landing Pad Alignment:[/b] Tuned [b]BASE_DOCK1[/b] ([b]TransX = -2.5, TransY = 1.85, TransZ = -2.5[/b]) on standard Player Base Landing Pads so Corvette landing struts sit squarely inside the orange perimeter border with full walk-off clearance.[/*]\n<br />[*][b]User-Configurable Corvette Length Offsets:[/b] Open-source [b].lua[/b] configuration at the top of [b]CorvettePlanetaryLandingPads_AllInOne.lua[/b] lets players dial in exact centering for Compact (18m), Standard (24m), Heavy (30m), or Capital (36m) Corvette builds.[/*]\n<br />[/list]\n<br />[size=4][b]Installation (No Man's Sky 5.5+ / 7.0+ Folder Format)[/b][/size]\n<br />[list=1]\n<br />[*]Remove any older version folder ([b]CorvetteLandingPads[/b], [b]CorvetteBasePads[/b], or [b]CorvettePlanetaryLandingPads_AllInOne[/b]) from [b]...&#92;No Man's Sky&#92;GAMEDATA&#92;MODS&#92;[/b].[/*]\n<br />[*]Extract [b]CorvettePlanetaryLandingPads_AllInOne[/b] into [b]...&#92;No Man's Sky&#92;GAMEDATA&#92;MODS&#92;[/b].[/*]\n<br />[*]Ensure [b]\"DisableAllMods\"[/b] is set to [b]\"false\"[/b] in [b]...&#92;No Man's Sky&#92;Binaries&#92;SETTINGS&#92;GCMODSETTINGS.MXML[/b].[/*]\n<br />[/list]\n<br />[size=4][b]User Customization Guide (CorvettePadCentering in .lua)[/b][/size]\n<br />[spoiler]\n<br />The included [b]CorvettePlanetaryLandingPads_AllInOne.lua[/b] script exposes 5 user-adjustable variables at the top of the file so you can recompile via AMUMSS to center any modular Corvette build over the Minor Settlement pad crosshair:\n<br />\n<br />[list]\n<br />[*][b]DEFAULT_DOCK_OFFSET_X = -2.850000[/b] — Default left/right width centering offset across the pad crosshair.[/*]\n<br />[*][b]DEFAULT_DOCK_OFFSET_Z = -1.500000[/b] — Default fore/aft length centering offset (calibrated for average 24m modular Corvettes).[/*]\n<br />[*][b]CORVETTE_LENGTH_METERS = nil[/b] — Optional: set to your Corvette's total length in meters (Corvette modules use a 6.0m grid: 1x1 Hab = 6m, 1x2 Hab/Cockpit = 12m). Reference presets:\n<br />\n<br />  [/*]\n<br />[*][b]nil[/b] — Default average offset ([b]-1.50m[/b])\n<br />  [/*]\n<br />[*][b]18.0[/b] — Compact Build (3 cells / 18m)\n<br />  [/*]\n<br />[*][b]24.0[/b] — Standard Build (4 cells / 24m)\n<br />  [/*]\n<br />[*][b]30.0[/b] — Heavy Build (5 cells / 30m)\n<br />  [/*]\n<br />[*][b]36.0[/b] — Capital Build (6 cells / 36m)\n<br />  [/*]\n<br />[*][b]CUSTOM_DOCK_OFFSET_X = nil[/b] — Optional: direct [b]TransX[/b] override in meters (e.g., [b]-2.5[/b]) if you want manual sideways fine-tuning.[/*]\n<br />[*][b]CUSTOM_DOCK_OFFSET_Z = nil[/b] — Optional: direct [b]TransZ[/b] override in meters (e.g., [b]-2.75[/b]); overrides [b]CORVETTE_LENGTH_METERS[/b] when set.[/*]\n<br />[/list][/spoiler]\n<br />\n<br />[size=4][b]Exact Modified Vanilla Files &amp; Custom Assets (Compatibility Reference)[/b][/size]\n<br />[spoiler]\n<br />[b]Modified Vanilla Files (7 files total):[/b]\n<br />[list]\n<br />[*][b]MODELS&#92;PLANETS&#92;BIOMES&#92;COMMON&#92;BUILDINGS&#92;PARTS&#92;BUILDABLEPARTS&#92;TECH&#92;LANDINGPAD.SCENE.MBIN[/b] (Player Base Standard Landing Pad)[/*]\n<br />[*][b]MODELS&#92;PLANETS&#92;BIOMES&#92;COMMON&#92;BUILDINGS&#92;PARTS&#92;BUILDABLEPARTS&#92;TECH&#92;LANDINGZONE.SCENE.MBIN[/b] (Player Base Alternative Landing Zone / Ring)[/*]\n<br />[*][b]MODELS&#92;PLANETS&#92;BIOMES&#92;COMMON&#92;BUILDINGS&#92;PARTS&#92;COMMONPARTS&#92;LANDINGZONE&#92;LANDINGZONE.SCENE.MBIN[/b] (Planetary POI Call Beacons: Manufacturing, Observatory, Transmission Tower, Holo-Terminal)[/*]\n<br />[*][b]MODELS&#92;PLANETS&#92;BIOMES&#92;COMMON&#92;BUILDINGS&#92;LANDINGZONE&#92;LANDINGZONE.SCENE.MBIN[/b] (Crashed Freighter &amp; Legacy Ground Call Beacons)[/*]\n<br />[*][b]MODELS&#92;PLANETS&#92;BIOMES&#92;COMMON&#92;BUILDINGS&#92;SHOP&#92;SHOPSCIENTIFIC.LSYSTEM.MBIN[/b] (Korvax Minor Settlement — isolated to [b]CUSTOM_KORVAX_BASE.LSYSTEM.MBIN[/b])[/*]\n<br />[*][b]MODELS&#92;PLANETS&#92;BIOMES&#92;COMMON&#92;BUILDINGS&#92;SHOP&#92;SHOPTRADER.LSYSTEM.MBIN[/b] (Gek Minor Settlement — isolated to [b]CUSTOM_GEK_BASE.LSYSTEM.MBIN[/b])[/*]\n<br />[*][b]MODELS&#92;PLANETS&#92;BIOMES&#92;COMMON&#92;BUILDINGS&#92;SHOP&#92;SHOPWARRIOR.LSYSTEM.MBIN[/b] (Vy'keen Minor Settlement — isolated to [b]CUSTOM_VYKEEN_BASE.LSYSTEM.MBIN[/b])[/*]\n<br />[/list]\n<br />[b]Cloned / Custom Mod Files (Zero Shared Vanilla Overwrites):[/b]\n<br />[list]\n<br />[*][b]MODELS&#92;PLANETS&#92;BIOMES&#92;COMMON&#92;BUILDINGS&#92;PARTS&#92;SCIENTIFICPARTS&#92;MODULES&#92;DOORMODULE_MINORSIDE.SCENE.MBIN[/b][/*]\n<br />[*][b]MODELS&#92;PLANETS&#92;BIOMES&#92;COMMON&#92;BUILDINGS&#92;PARTS&#92;TRADERPARTS&#92;MODULES&#92;DOORMODULE_MINORSIDE.SCENE.MBIN[/b][/*]\n<br />[*][b]MODELS&#92;PLANETS&#92;BIOMES&#92;COMMON&#92;BUILDINGS&#92;PARTS&#92;WARRIORPARTS&#92;MODULES&#92;DOORMODULE_MINORSIDE.SCENE.MBIN[/b][/*]\n<br />[*][b]MODELS&#92;CUSTOM&#92;KORVAX&#92;CUSTOM_KORVAX_BASE.LSYSTEM.MBIN[/b][/*]\n<br />[*][b]MODELS&#92;CUSTOM&#92;GEK&#92;CUSTOM_GEK_BASE.LSYSTEM.MBIN[/b][/*]\n<br />[*][b]MODELS&#92;CUSTOM&#92;VYKEEN&#92;CUSTOM_VYKEEN_BASE.LSYSTEM.MBIN[/b], [b]CUSTOM_VYKEEN_SMALLPAD.SCENE.MBIN[/b], [b]CUSTOM_VYKEEN_FRONTPAD.SCENE.MBIN[/b][/*]\n<br />[*][b]MODELS&#92;CUSTOM&#92;KORVAX_RAMP&#92;[/b] (Custom 85m Corvette pad, railed side walkway, Korvax ramp-free doorway, 3 perimeter terrain ramps, and summon terminal entity)[/*]\n<br />[/list]\n<br />[b]Note on Colossal Archives &amp; Trading Posts:[/b] Trading Posts already include native Corvette pads in NMS 7.0+, while Colossal Archives currently have a vanilla game engine limitation ([b]LARGEBUILDING_PROC[/b] lacks a top-level dock entity/teleporter link). Both are left untouched for 100% stability.[/spoiler]\n<br />[size=4][b]Translations[/b][/size]\n<br />[i](Please note: I only speak and read English. These translations were AI-generated to help international players—please post any comments or bug reports in English!)[/i]\n<br />\n<br />[spoiler]\n<br />[b]Français :[/b]\n<br />Nouveautés 7.0-v2.0 : Ajoute une véritable piste d'atterrissage de 85 m pour Corvette avec passerelle latérale à garde-corps et 3 rampes périmétriques sur 100 % des avant-postes mineurs (Korvax, Gek et Vy'keen), ainsi que l'appel de Corvette sur les balises planétaires (usines, observatoires, tours de transmission, holo-terminaux, cargos écrasés) et un centrage amélioré sur les pistes de base.\n<br />Installation : Supprimez l'ancien dossier du mod puis extrayez [b]CorvettePlanetaryLandingPads_AllInOne[/b] dans [b]...&#92;No Man's Sky&#92;GAMEDATA&#92;MODS&#92;[/b].\n<br />\n<br />[b]Deutsch :[/b]\n<br />Neu in 7.0-v2.0: Fügt allen Kleinen Siedlungen (Korvax, Gek und Vy'keen) eine 85 m große Korvetten-Landeplattform mit Geländer-Steg und 3 begehbaren Rampen hinzu, aktiviert den Korvetten-Ruf an planetaren Signalfeuern (Fabriken, Observatorien, Funktürme, Holo-Terminals, abgestürzte Frachter) und verbessert die Zentrierung auf Basis-Landeplattformen.\n<br />Installation: Entfernen Sie alte Mod-Ordner und entpacken Sie [b]CorvettePlanetaryLandingPads_AllInOne[/b] nach [b]...&#92;No Man's Sky&#92;GAMEDATA&#92;MODS&#92;[/b].\n<br />\n<br />[b]Español :[/b]\n<br />Novedades en 7.0-v2.0: Añade una plataforma de aterrizaje de 85 m para Corbetas con pasarela lateral con barandilla y 3 rampas perimetrales en el 100 % de los asentamientos menores (Korvax, Gek y Vy'keen), además de llamada de Corbeta en balizas planetarias (fábricas, observatorios, torres de transmisión, holoterminales, cargueros estrellados) y centrado mejorado en plataformas de base.\n<br />Instalación: Elimina cualquier carpeta anterior del mod y extrae [b]CorvettePlanetaryLandingPads_AllInOne[/b] en [b]...&#92;No Man's Sky&#92;GAMEDATA&#92;MODS&#92;[/b].\n<br />\n<br />[b]Português :[/b]\n<br />Novidades na 7.0-v2.0: Adiciona uma plataforma de pouso de 85 m para Corvetas com passarela lateral com corrimão e 3 rampas perimetrais em 100% dos assentamentos menores (Korvax, Gek e Vy'keen), além de chamada de Corveta em sinalizadores planetários (fábricas, observatórios, torres de transmissão, holoterminais, cargueiros acidentados) e centralização aprimorada nas plataformas de base.\n<br />Instalação: Remova qualquer pasta antiga do mod e extraia [b]CorvettePlanetaryLandingPads_AllInOne[/b] em [b]...&#92;No Man's Sky&#92;GAMEDATA&#92;MODS&#92;[/b].\n<br />\n<br />[b]Русский :[/b]\n<br />Новое в 7.0-v2.0: Добавляет полноценную посадочную площадку 85 м для корветов с боковым переходом с перилами и 3 пандусами во всех малых поселениях (корваксы, геки и вай'кины), включает вызов корвета у планетарных маяков (заводы, обсерватории, вышки связи, голотерминалы, разбитые грузовые корабли) и улучшает центровку на посадочных площадках баз.\n<br />Установка: Удалите старую папку мода и распакуйте [b]CorvettePlanetaryLandingPads_AllInOne[/b] в [b]...&#92;No Man's Sky&#92;GAMEDATA&#92;MODS&#92;[/b].\n<br />\n<br />[b]日本語 :[/b]\n<br />7.0-v2.0 の新機能： すべての小規模開拓地（コルバックス、ゲック、ヴァイキーン）に手すり付き連絡通路と3方向スロープを備えた85mコルベット専用ランディングパッドを追加し、惑星ビーコン（製造施設、観測所、送信塔、ホロターミナル、墜落貨物船）でのコルベット呼び出しおよび基地パッドでの中央配置を最適化しました。\n<br />インストール： 古いフォルダを削除し、[b]CorvettePlanetaryLandingPads_AllInOne[/b] を [b]...&#92;No Man's Sky&#92;GAMEDATA&#92;MODS&#92;[/b] に解凍してください。\n<br />\n<br />[b]简体中文：[/b]\n<br />7.0-v2.0 更新内容： 为所有小型聚居地（科尔瓦克斯、吉克、维吉恩）新增带护栏侧通道与三向斜坡的 85 米护卫舰专用停机坪，支持在行星信标（制造工厂、天文台、通讯塔、全息终端、坠毁货船）召唤护卫舰，并优化了基地停机坪的居中对齐。\n<br />安装方法： 删除旧版本文件夹后，将 [b]CorvettePlanetaryLandingPads_AllInOne[/b] 解压至 [b]...&#92;No Man's Sky&#92;GAMEDATA&#92;MODS&#92;[/b]。[/spoiler]\n<br />",
     "state": "normal",
     "warningMessage": "",
     "files": [
@@ -720503,8 +720503,8 @@
         "file_id": 50836,
         "name": "CorvetteBasePads",
         "version": "7.0-v1.4",
-        "category_id": 1,
-        "category_name": "MAIN",
+        "category_id": 7,
+        "category_name": "ARCHIVED",
         "is_primary": false,
         "size": 34,
         "file_name": "CorvetteBasePads 4825 7.0-v1.4 2026-11-24T07-06Z YjQ5seMAQ.zip",
@@ -720543,6 +720543,31 @@
         "size_in_bytes": 63478,
         "changelog_html": "Version 7.0-v1.4\n- Enabled pad clearance validation (CheckLandingAreaClear = \"true\") across Open Landing Zones, Base Landing Pads, Alternative Landing Zones, Planetary Settlements, Trading Posts, Colossal Archives, and Minor Settlements.\n- Prevents NPC starships from double-parking on top of your parked Corvette while preserving normal NPC trader traffic on all clear, unoccupied pads.\n- Included updated Lua source scripts in both archives.\n- Changed mod versioning to represent the version of NMS mod was built against as well as mod version number.\nVersion 7.0-v1.4\n- Enabled pad clearance validation (CheckLandingAreaClear = \"true\") across Open Landing Zones, Base Landing Pads, Alternative Landing Zones, Planetary Settlements, Trading Posts, Colossal Archives, and Minor Settlements.\n- Prevents NPC starships from double-parking on top of your parked Corvette while preserving normal NPC trader traffic on all clear, unoccupied pads.\n- Included updated Lua source scripts in both archives.\n- Changed mod versioning to represent the NMS code the mod was built against along with the mod's version number.",
         "content_preview_link": "https://mod-file-manifests.nexusmods.com/ba/41/f0/ba41f08e-93eb-47bc-baf9-78b5646076ef"
+      },
+      {
+        "id": [
+          51068,
+          1634
+        ],
+        "uid": 7017976612732,
+        "file_id": 51068,
+        "name": "CorvetteBasePads",
+        "version": "7.0V2.0",
+        "category_id": 1,
+        "category_name": "MAIN",
+        "is_primary": false,
+        "size": 74714,
+        "file_name": "CorvetteBasePads 4825 7.0V2.0 2026-12-15T09-10Z OyPDz292y.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1797325814,
+        "uploaded_time": "2026-12-15T09:10:14.000+00:00",
+        "mod_version": "7.0V2.0",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/bf43709932c4b5e45573f01141eecd803440a6d25293dede196c6f56b9813a37",
+        "description": "",
+        "size_kb": 74714,
+        "size_in_bytes": 76507472,
+        "changelog_html": null,
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/a0/8a/c6/a08ac60e-9cc9-429e-aa66-a6fcc6787a3c"
       }
     ],
     "changelogs": {
@@ -722386,7 +722411,7 @@
     "version": "1",
     "picture_url": "https://staticdelivery.nexusmods.com/mods/1634/images/4864/4864-1796086292-1626904605.png",
     "author": "yourdreamgirl94",
-    "updated_timestamp": 1796086429,
+    "updated_timestamp": 1797311008,
     "created_timestamp": 1796086429,
     "description": "[size=4][b]Description[/b][/size]\n<br />[size=3][color=#D4D4D8]Replaces Peeping Fauna with C&amp;C decal image[/color][/size]\n<br />\n<br />[size=4][b]Installation instructions[/b][/size]\n<br />[size=3][color=#D4D4D8]install folder into MOD folder. or use whatever MOD manager tool you may have[/color][/size]\n<br />\n<br />[size=4][b]Main features[/b][/size]\n<br />[size=3][color=#D4D4D8]high def image of C&amp;C Decal [/color][/size]\n<br />\n<br />[size=4][b]Requirements[/b][/size]\n<br />[size=3][color=#D4D4D8]current updates 7.15.01[/color][/size]\n<br />\n<br />[size=4][b]Shout outs[/b][/size]\n<br />To MaverickNMS and all of the C&amp;C Community",
     "state": "normal",
@@ -722401,9 +722426,9 @@
         "file_id": 50953,
         "name": "CandC Decal",
         "version": "1",
-        "category_id": 1,
-        "category_name": "MAIN",
-        "is_primary": true,
+        "category_id": 7,
+        "category_name": "ARCHIVED",
+        "is_primary": false,
         "size": 519,
         "file_name": "CandC Decal 4864 1 2026-12-01T00-53Z eV714amO3.zip",
         "detected_file_extension": "zip",
@@ -722416,9 +722441,38 @@
         "size_in_bytes": 532398,
         "changelog_html": null,
         "content_preview_link": "https://mod-file-manifests.nexusmods.com/e9/31/7c/e9317c3e-14e6-49d8-8dec-e874f16945cc"
+      },
+      {
+        "id": [
+          51067,
+          1634
+        ],
+        "uid": 7017976612731,
+        "file_id": 51067,
+        "name": "CandC Decal",
+        "version": "2",
+        "category_id": 1,
+        "category_name": "MAIN",
+        "is_primary": true,
+        "size": 522,
+        "file_name": "CandC Decal 4864 2 2026-12-15T05-03Z uhKkQ8b8E.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1797311008,
+        "uploaded_time": "2026-12-15T05:03:28.000+00:00",
+        "mod_version": "2",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/6a5ac223b2ef00b92cedfe5a8bb60b65030649b5184563a290477c2062352d3e",
+        "description": "",
+        "size_kb": 522,
+        "size_in_bytes": 535238,
+        "changelog_html": "Fixed a bug where colors would change to orangeish color and not return to normal. All good now. apologies to anyone who encountered this bug &#128027;",
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/a7/19/3d/a7193d42-5aac-4feb-bc9c-0de714030375"
       }
     ],
-    "changelogs": {}
+    "changelogs": {
+      "2": [
+        "Fixed a bug where colors would change to orangeish color and not return to normal. All good now. apologies to anyone who encountered this bug &#128027;"
+      ]
+    }
   },
   {
     "mod_id": 4866,
@@ -723650,6 +723704,695 @@
     "changelogs": {
       "7.16": [
         "Initial Upload"
+      ]
+    }
+  },
+  {
+    "mod_id": 4881,
+    "name": "Quick Feet",
+    "summary": "Quick Feet: walk, run, swim and climb ladders twice as fast, with endless stamina, softer falls and a sprint that stays on until you turn it off.",
+    "version": "1.0.1",
+    "picture_url": "https://staticdelivery.nexusmods.com/mods/1634/images/4881/4881-1796748345-891677200.png",
+    "author": "GhaziAO",
+    "updated_timestamp": 1796999230,
+    "created_timestamp": 1796748528,
+    "description": "[center][size=6][b]Quick Feet[/b][/size]\n<br />[color=#b9a2a8]Twice as fast on foot, with endless stamina and softer falls.[/color]\n<br />✅ No Man's Sky 7.16 (Steam)  ·  Requires [url=https://www.nexusmods.com/nomanssky/mods/4874]GhaziAO Core[/url][/center]\n<br />[line]\n<br />[size=4][b][color=#BE3455]WHAT IT DOES[/color][/b][/size]\n<br />[list]\n<br />[*][b]Twice as fast.[/b] You walk, run and swim twice as fast, and stamina never runs out.[/*]\n<br />[*][b]Sprint stays on.[/b] Through jumps, the jetpack, bumps, water and stops. It only ends when you press sprint again.[/*]\n<br />[*][b]Ladders are twice as fast,[/b] up and down.[/*]\n<br />[*][b]Softer falls.[/b] Falls do half damage, and small drops don't hurt.[/*]\n<br />[*][b]Hills don't slow you down.[/b] Steeper slopes are walkable, and slides are faster.[/*]\n<br />[*][b]Derelict freighters keep their slower feel,[/b] at twice their normal speed.[/*]\n<br />[*][b]Everything else stays vanilla.[/b][/*]\n<br />[/list][b]Settings:[/b] [font=Courier New]GAMEDATA/MODS/QuickFeet[/font]\n<br />[line]\n<br />[size=4][b][color=#BE3455]INSTALL[/color][/b][/size]\n<br />[b]Vortex:[/b] install QuickFeet and GhaziAO Core.\n<br />[b]Manual:[/b] extract QuickFeet into [font=Courier New]GAMEDATA/MODS[/font] and GhaziAO Core into [font=Courier New]Binaries[/font].\n<br />[line]\n<br />[size=4][b][color=#BE3455]UNINSTALL[/color][/b][/size]\n<br />Delete this folder: [font=Courier New]GAMEDATA/MODS/QuickFeet[/font]\n<br />Keep GhaziAO Core if another GhaziAO mod uses it.\n<br />",
+    "state": "normal",
+    "warningMessage": "",
+    "files": [
+      {
+        "id": [
+          51028,
+          1634
+        ],
+        "uid": 7017976612692,
+        "file_id": 51028,
+        "name": "QuickFeet",
+        "version": "1.0.0",
+        "category_id": 7,
+        "category_name": "ARCHIVED",
+        "is_primary": false,
+        "size": 2,
+        "file_name": "QuickFeet 4881 1.0.0 2026-12-08T16-48Z mijBfGAFk.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1796748509,
+        "uploaded_time": "2026-12-08T16:48:29.000+00:00",
+        "mod_version": "1.0.0",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/eebe6ae1b7eacc995175c2c17afffd6a3adcc940ebf8653889260be989c9eebc",
+        "description": "Faster movement, endless stamina, softer falls. Goes in GAMEDATA/MODS.",
+        "size_kb": 2,
+        "size_in_bytes": 2803,
+        "changelog_html": null,
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/b5/f9/8d/b5f98d8e-cdd0-4fa3-9b9c-2467e6a02657"
+      },
+      {
+        "id": [
+          51039,
+          1634
+        ],
+        "uid": 7017976612703,
+        "file_id": 51039,
+        "name": "QuickFeet",
+        "version": "1.0.1",
+        "category_id": 1,
+        "category_name": "MAIN",
+        "is_primary": true,
+        "size": 2,
+        "file_name": "QuickFeet 4881 1.0.1 2026-12-11T14-27Z oPfwFL8UX.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1796999229,
+        "uploaded_time": "2026-12-11T14:27:09.000+00:00",
+        "mod_version": "1.0.1",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/d1e859f8c9e0ceea81e358e65bcdc6b3d5da0809896556d22ac442c284ee9204",
+        "description": "Faster movement, endless stamina, softer falls. Goes in GAMEDATA/MODS.",
+        "size_kb": 2,
+        "size_in_bytes": 2803,
+        "changelog_html": "Fixed sprint getting stuck when you swim while sprinting (terrain manipulator works underwater again). The fix is in GhaziAO Core: update it to 1.4.1 or newer.",
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/21/64/fa/2164fa41-9ebe-488d-9721-9146906a6683"
+      }
+    ],
+    "changelogs": {
+      "1.0.0": [
+        "First release: twice the walking, running, swimming and ladder speed, endless stamina, softer falls, and a sprint that stays on until you press it again. Built for No Man's Sky 7.16 (Steam)."
+      ],
+      "1.0.1": [
+        "Fixed sprint getting stuck when you swim while sprinting (terrain manipulator works underwater again). The fix is in GhaziAO Core: update it to 1.4.1 or newer."
+      ]
+    }
+  },
+  {
+    "mod_id": 4882,
+    "name": "Cleaner Planets",
+    "summary": "Cleaner Planets strips clutter from planet surfaces: all crystals and shards, sodium / oxygen / deuterium plants, the 6 planet specialties, 10 edible plants, hazardous flora and cave steam are gone. Grass, trees, coral, kelp, rocks and rare crystals stay untouched.",
+    "version": "v1.0",
+    "picture_url": "https://staticdelivery.nexusmods.com/mods/1634/images/4882/4882-1796802350-1085113567.png",
+    "author": "YURICAMERA",
+    "updated_timestamp": 1796803861,
+    "created_timestamp": 1796803861,
+    "description": "更干净的星球 · Cleaner Planets  v1.0\n<br />==================================================\n<br />\n<br />【删除内容】\n<br />\n<br />水晶（全部）\n<br />  - 大型、中型水晶簇\n<br />  - 地面上散落的小碎晶\n<br />  - 山岩上、山洞里、水下的水晶变体\n<br />  - 沙滩与草地上的水晶碎片\n<br />  - 气态巨行星地表的 GROUNDCRYSTAL 系列\n<br />  - 水下 CRYSTALSSHAPE 造型\n<br />\n<br />资源植物（3 种）\n<br />  - 钠植物 COMMODITYPLANT\n<br />  - 氧气植物 FUELPLANT\n<br />  - 富氘植物 TECHPLANT\n<br />\n<br />星球特产（6 种）\n<br />  - 星辰朵 STAR BULB\n<br />  - 伽马根 GAMMA ROOT\n<br />  - 真菌团 FUNGAL MOULD\n<br />  - 霜晶 FROST CRYSTAL\n<br />  - 仙人掌肉 CACTUS FLESH\n<br />  - 溶胶 SOLANIUM\n<br />\n<br />可食用植物（10 种）\n<br />  - 六角莓 HEXABERRY\n<br />  - 甜根 SWEETROOT\n<br />  - 七穗麦 HEPTAWHEAT\n<br />  - 多汁根 PULPYROOTS\n<br />  - 芦荟肉 ALOEFLESH\n<br />  - 冰冻块茎 FROZENTUBERS\n<br />  - 脉冲豆 IMPULSEBEANS\n<br />  - 格拉果 GRAHFRUIT\n<br />  - 炎浆果 FIREBERRY\n<br />  - 翡翠豆 JADEPEAS\n<br />\n<br />危险植物\n<br />  - 捕蝇草\n<br />  - 尖刺植物\n<br />  - 孢子爆发\n<br />  - 触手植物\n<br />  - 洞穴高温蒸汽\n<br />\n<br />\n<br />==================================================\n<br />[color=#ff0000]【提醒】[/color]\n<br />==================================================\n<br />\n<br />[color=#ff0000]装了本模组后，以下资源无法再从星球上直接获取：\n<br />\n<br />- 二氢、钠、钴、副产物等水晶类资源\n<br />- 钠植物、氧气植物、富氘植物能采到的资源\n<br />- 星球特产（星辰朵、伽马根、真菌团、霜晶、仙人掌肉、溶胶）\n<br />- 烹饪食材（10 种可食用植物）\n<br />- 危险植物的掉落物[/color]\n<br />\n<br />另外：已生成的星球需要重新加载才会生效（离开大气层再降落一次，或重进存档）；\n<br />想恢复原样，把 CleanerPlanets 文件夹从 GAMEDATA&#92;MODS 删掉即可，存档不受影响。\n<br />\n<br />\n<br />==================================================\n<br />REMOVED\n<br />==================================================\n<br />\n<br />All crystals\n<br />  - Large and medium crystal clusters\n<br />  - The small shards scattered on the ground\n<br />  - Mountain, cave and underwater variants\n<br />  - Crystal fragments on beaches and grass\n<br />  - Gas-giant surface GROUNDCRYSTAL clusters\n<br />  - Underwater CRYSTALSSHAPE props\n<br />\n<br />All harvestable plants\n<br />  - Sodium plants (COMMODITYPLANT)\n<br />  - Oxygen plants (FUELPLANT)\n<br />  - Deuterium plants (TECHPLANT)\n<br />\n<br />Planet specialties (6)\n<br />  - STAR BULB\n<br />  - GAMMA ROOT\n<br />  - FUNGAL MOULD\n<br />  - FROST CRYSTAL\n<br />  - CACTUS FLESH\n<br />  - SOLANIUM\n<br />\n<br />Edible plants (10)\n<br />  - HEXABERRY\n<br />  - SWEETROOT\n<br />  - HEPTAWHEAT\n<br />  - PULPYROOTS\n<br />  - ALOEFLESH\n<br />  - FROZENTUBERS\n<br />  - IMPULSEBEANS\n<br />  - GRAHFRUIT\n<br />  - FIREBERRY\n<br />  - JADEPEAS\n<br />\n<br />Hazardous flora\n<br />  - Venus flytrap\n<br />  - Spikey hazard plant\n<br />  - Spore vent\n<br />  - Tentacle plant\n<br />  - Cave hazard steam\n<br />\n<br />\n<br />==================================================\n<br />[color=#ff0000]NOTES[/color]\n<br />==================================================\n<br />\n<br />[color=#ff0000]With this mod installed, the following can no longer be obtained directly on planets:\n<br />\n<br />- Crystal resources: di-hydrogen, sodium, cobalt, paraffinium and other by-products\n<br />- What sodium, oxygen and deuterium plants give\n<br />- Planet specialties (star bulb, gamma root, fungal mould, frost crystal,\n<br />  cactus flesh, solanium)\n<br />- Cooking ingredients (the ten edible plants)\n<br />- Drops from hazardous flora\n<br />[/color]\n<br />Also: already-generated planets only refresh after the area reloads (leave the\n<br />atmosphere and land again, or reload the save). To revert, delete the CleanerPlanets\n<br />folder from GAMEDATA&#92;MODS - saves are unaffected.\n<br />[size=4][b]Description[/b][/size]\n<br />[color=#D4D4D8]Describe the main purpose of your mod[/color]\n<br />\n<br />[size=4][b]Installation instructions[/b][/size]\n<br />[color=#D4D4D8]Lay out any steps users must follow to install your mod[/color]\n<br />\n<br />[size=4][b]Main features[/b][/size]\n<br />[color=#D4D4D8]Describe the core features of your mod[/color]\n<br />\n<br />[size=4][b]Requirements[/b][/size]\n<br />[color=#D4D4D8]Provide info on additional required steps, resources, or mods[/color]\n<br />\n<br />[size=4][b]Shout outs[/b][/size]\n<br />[color=#D4D4D8]Say thanks to anyone who inspired or helped you.[/color]",
+    "state": "normal",
+    "warningMessage": "",
+    "files": [
+      {
+        "id": [
+          51030,
+          1634
+        ],
+        "uid": 7017976612694,
+        "file_id": 51030,
+        "name": "Cleaner Planets",
+        "version": "v1.0",
+        "category_id": 1,
+        "category_name": "MAIN",
+        "is_primary": true,
+        "size": 18,
+        "file_name": "Cleaner Planets 4882 v1.0 2026-12-09T07-57Z MWrySmzvP.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1796803066,
+        "uploaded_time": "2026-12-09T07:57:46.000+00:00",
+        "mod_version": "v1.0",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/fa0b650b6a04d4c492a24c265cf1d5f6c1a254c0548f4ffc3d112442a77d1bbd",
+        "description": "",
+        "size_kb": 18,
+        "size_in_bytes": 18488,
+        "changelog_html": null,
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/cc/1c/fe/cc1cfe89-210f-43ab-a5bd-d3e84650d3dd"
+      }
+    ],
+    "changelogs": {}
+  },
+  {
+    "mod_id": 4883,
+    "name": "Quick Hands",
+    "summary": "Quick Hands: shorter holds, ladders that wait for you, no junk in crates and machinery, no portal charging, and fish release without closing the inventory.",
+    "version": "1.0.0",
+    "picture_url": "https://staticdelivery.nexusmods.com/mods/1634/images/4883/4883-1796895107-486078545.png",
+    "author": "GhaziAO",
+    "updated_timestamp": 1796895205,
+    "created_timestamp": 1796895205,
+    "description": "[center][size=6][b]Quick Hands[/b][/size]\n<br />[color=#b9a2a8]Shorter holds. Fewer interruptions. Everything else stays vanilla.[/color]\n<br />✅ No Man's Sky 7.16 (Steam)  ·  Needs nothing else  ·  Mouse, keyboard and controller[/center]\n<br />[line]\n<br />[size=4][b][color=#BE3455]WHAT IT DOES[/color][/b][/size]\n<br />[list]\n<br />[*][b]Shorter holds.[/b] Picking up, menus, deleting and buying all confirm faster.[/*]\n<br />[*][b]Refiners start almost at once.[/b][/*]\n<br />[*][b]Ladders wait for you.[/b] They no longer grab you as you walk past. Press interact to climb.[/*]\n<br />[*][b]No junk in the loot.[/b] Damaged machinery, green supply crates, cargo pods at crashed freighters and terminals in abandoned buildings go straight to the loot.[/*]\n<br />[*][b]No portal charging.[/b][/*]\n<br />[*][b]Fish release keeps the inventory open,[/b] so you can release several in a row.[/*]\n<br />[/list][line]\n<br />[size=4][b][color=#BE3455]INSTALL[/color][/b][/size]\n<br />[b]Vortex:[/b] install with Vortex.\n<br />[b]Manual:[/b] unzip into [font=Courier New]No Man's Sky/GAMEDATA/MODS[/font]\n<br />[line]\n<br />[size=4][b][color=#BE3455]UNINSTALL[/color][/b][/size]\n<br />[b]Vortex:[/b] uninstall in Vortex.\n<br />[b]Manual:[/b] delete [font=Courier New]No Man's Sky/GAMEDATA/MODS/QuickHands[/font]\n<br />",
+    "state": "normal",
+    "warningMessage": "",
+    "files": [
+      {
+        "id": [
+          51034,
+          1634
+        ],
+        "uid": 7017976612698,
+        "file_id": 51034,
+        "name": "QuickHands",
+        "version": "1.0.0",
+        "category_id": 1,
+        "category_name": "MAIN",
+        "is_primary": true,
+        "size": 5,
+        "file_name": "QuickHands 4883 1.0.0 2026-12-10T09-33Z 8gT07OI4m.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1796895191,
+        "uploaded_time": "2026-12-10T09:33:11.000+00:00",
+        "mod_version": "1.0.0",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/da6263142931c3e1ebe9f452d19795e4292d08ea3adb1793b21e2f8ecff561e9",
+        "description": "Quick Hands data mod. Goes in GAMEDATA/MODS.",
+        "size_kb": 5,
+        "size_in_bytes": 5802,
+        "changelog_html": "First release.",
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/4c/d2/00/4cd200ac-ec4a-461d-880c-1a14a8d23301"
+      }
+    ],
+    "changelogs": {
+      "1.0.0": [
+        "First release."
+      ]
+    }
+  },
+  {
+    "mod_id": 4884,
+    "name": "Minotaur",
+    "summary": "Minotaur: an infinite, stronger jetpack, faster turning, walking and weapons, an AI pilot that keeps up, more look-down, and ground pickups from inside the mech.",
+    "version": "1.0.0",
+    "picture_url": "https://staticdelivery.nexusmods.com/mods/1634/images/4884/4884-1796931502-91164485.png",
+    "author": "GhaziAO",
+    "updated_timestamp": 1796931549,
+    "created_timestamp": 1796931549,
+    "description": "[center][size=6][b]Minotaur[/b][/size]\n<br />[color=#b9a2a8]A stronger, faster exo-mech with an infinite jetpack.[/color]\n<br />✅ No Man's Sky 7.16 (Steam)  ·  Needs nothing else[/center]\n<br />[line]\n<br />[size=4][b][color=#BE3455]WHAT IT DOES[/color][/b][/size]\n<br />[list]\n<br />[*][b]Infinite jetpack.[/b] It also climbs and flies faster, takes off harder and lands quicker.[/*]\n<br />[*][b]Turning and aiming are twice as fast.[/b][/*]\n<br />[*][b]Walking is a bit faster (1.5x),[/b] with the walk animation sped up to match.[/*]\n<br />[*][b]More look-down[/b] from the cockpit.[/*]\n<br />[*][b]Stronger weapons.[/b] The mech's weapons fire twice as fast and take twice as long to overheat.[/*]\n<br />[*][b]An AI pilot that keeps up.[/b] It follows you up to 250 m away before it teleports, uses its jetpack to catch up, and fights harder.[/*]\n<br />[*][b]Pickups from inside the mech.[/b] Plants, crystals, salvaged data, crates and other ground pickups can be collected without leaving the mech.[/*]\n<br />[*][b]Sentinel walkers share some of these values.[/b] Everything else stays vanilla.[/*]\n<br />[/list][line]\n<br />[size=4][b][color=#BE3455]INSTALL[/color][/b][/size]\n<br />[b]Vortex:[/b] install with Vortex.\n<br />[b]Manual:[/b] unzip into [font=Courier New]No Man's Sky/GAMEDATA/MODS[/font]\n<br />[line]\n<br />[size=4][b][color=#BE3455]UNINSTALL[/color][/b][/size]\n<br />[b]Vortex:[/b] uninstall in Vortex.\n<br />[b]Manual:[/b] delete [font=Courier New]No Man's Sky/GAMEDATA/MODS/Minotaur[/font]\n<br />",
+    "state": "normal",
+    "warningMessage": "",
+    "files": [
+      {
+        "id": [
+          51035,
+          1634
+        ],
+        "uid": 7017976612699,
+        "file_id": 51035,
+        "name": "Minotaur",
+        "version": "1.0.0",
+        "category_id": 1,
+        "category_name": "MAIN",
+        "is_primary": true,
+        "size": 55,
+        "file_name": "Minotaur 4884 1.0.0 2026-12-10T19-38Z aCzNuEGYp.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1796931482,
+        "uploaded_time": "2026-12-10T19:38:02.000+00:00",
+        "mod_version": "1.0.0",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/af6a9f90399f05fe04c9c80f3d29d264ed2b94565660e2cce5794847e990780e",
+        "description": "Minotaur exomech data mod. Goes in GAMEDATA/MODS.",
+        "size_kb": 55,
+        "size_in_bytes": 56662,
+        "changelog_html": null,
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/b2/31/97/b23197be-2d1a-4d23-87db-a72bd6ffebe8"
+      }
+    ],
+    "changelogs": {}
+  },
+  {
+    "mod_id": 4885,
+    "name": "Scanner and Visor",
+    "summary": "Scanner &amp; Visor: instant visor scans, a longer and faster scanner pulse, a clear visor that sees further, exact mission spots, and the Analysis Visor while flying your starship.",
+    "version": "1.0.0",
+    "picture_url": "https://staticdelivery.nexusmods.com/mods/1634/images/4885/4885-1796977638-1788214167.png",
+    "author": "GhaziAO",
+    "updated_timestamp": 1796977751,
+    "created_timestamp": 1796977751,
+    "description": "[center][size=6][b]Scanner and Visor[/b][/size]\n<br />[color=#b9a2a8]Instant visor scans, a longer scanner, and the Analysis Visor in your starship.[/color]\n<br />✅ No Man's Sky 7.16 (Steam)  ·  Requires [url=https://www.nexusmods.com/nomanssky/mods/4874]GhaziAO Core[/url][/center]\n<br />[line]\n<br />[size=4][b][color=#BE3455]WHAT IT DOES[/color][/b][/size]\n<br />[list]\n<br />[*][b]Instant visor scans[/b] of plants, animals and minerals.[/*]\n<br />[*][b]A clearer visor that sees further:[/b] 3 km on planets, 30 km in space. It opens without the flash and has no colour filter or hazard overlay. You walk at normal speed while zoomed in.[/*]\n<br />[*][b]Easier markers.[/b] Far icons are easier to see, unknown animals get markers, and every marker shows its distance. Scanned targets glow bright green, unknown ones orange-red.[/*]\n<br />[*][b]Spots things much further away.[/b] Unknown buildings and icons show up from far off, and starship scans show more buildings.[/*]\n<br />[*][b]Multi-tool scanner:[/b] reaches 1 km and recharges in 5 seconds (was 200 m and 30 seconds). Starship and exocraft scanners also reach further and recharge faster.[/*]\n<br />[*][b]Markers stay longer:[/b] 5 minutes instead of 2.[/*]\n<br />[*][b]Exact mission spots.[/b] Mission scans point to the exact spot, and survey scans reach further and run three times faster.[/*]\n<br />[*][b]Exocraft scanner[/b] finds every target type with the basic scanner and points to the closest one.[/*]\n<br />[*][b]A quick look.[/b] When a signal booster or beacon finds something, the camera takes a half-second look at it.[/*]\n<br />[*][b]The pet hologram effect is hidden.[/b][/*]\n<br />[*][b]Analysis Visor in the starship.[/b] Hold F while flying, on a planet or in space, to see markers (corvette parts, buildings, points of interest). Keyboard only; the key can be changed in [font=Courier New]ScannerVisor.ini[/font]. Scanning from the cockpit doesn't work, only looking. Needs GhaziAO Core.[/*]\n<br />[*][b]Everything else stays vanilla.[/b][/*]\n<br />[/list][line]\n<br />[size=4][b][color=#BE3455]INSTALL[/color][/b][/size]\n<br />[b]Vortex:[/b] install with Vortex.\n<br />[b]Manual:[/b] unzip into [font=Courier New]No Man's Sky/GAMEDATA/MODS[/font]\n<br />[line]\n<br />[size=4][b][color=#BE3455]UNINSTALL[/color][/b][/size]\n<br />[b]Vortex:[/b] uninstall in Vortex.\n<br />[b]Manual:[/b] delete [font=Courier New]No Man's Sky/GAMEDATA/MODS/ScannerVisor[/font]\n<br />",
+    "state": "normal",
+    "warningMessage": "",
+    "files": [
+      {
+        "id": [
+          51037,
+          1634
+        ],
+        "uid": 7017976612701,
+        "file_id": 51037,
+        "name": "ScannerVisor",
+        "version": "1.0.0",
+        "category_id": 1,
+        "category_name": "MAIN",
+        "is_primary": true,
+        "size": 19,
+        "file_name": "ScannerVisor 4885 1.0.0 2026-12-11T08-27Z QR3q07r1m.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1796977626,
+        "uploaded_time": "2026-12-11T08:27:06.000+00:00",
+        "mod_version": "1.0.0",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/bca146fee2385f8ba20c1dad216afe89eb16744a3ab0623c7a9fbb2551ad4030",
+        "description": "Instant scans, longer scanner, clear visor, visor in the starship. Goes in GAMEDATA/MODS.",
+        "size_kb": 19,
+        "size_in_bytes": 20338,
+        "changelog_html": null,
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/23/80/88/2380882f-f1ca-4c80-aadd-20a49b4a0e75"
+      }
+    ],
+    "changelogs": {}
+  },
+  {
+    "mod_id": 4886,
+    "name": "Clear HUD",
+    "summary": "Clear HUD: full stack and wallet numbers, clearer slots, a smaller cursor, no menu or helmet wobble and no red damage screen.",
+    "version": "1.0.0",
+    "picture_url": "https://staticdelivery.nexusmods.com/mods/1634/images/4886/4886-1797012582-336822182.png",
+    "author": "GhaziAO",
+    "updated_timestamp": 1797013642,
+    "created_timestamp": 1797013642,
+    "description": "[center][size=6][b]Clear HUD[/b][/size]\n<br />[color=#b9a2a8]Full numbers, clearer slots, a smaller cursor and a HUD that holds still.[/color]\n<br />✅ No Man's Sky 7.16 (Steam)  ·  Needs nothing else[/center]\n<br />[line]\n<br />[size=4][b][color=#BE3455]WHAT IT DOES[/color][/b][/size]\n<br />[list]\n<br />[*][b]Full stack counts.[/b] Slots show big counts in full, up to 2,000,000 and beyond, instead of cutting them off. Short counts look as before.[/*]\n<br />[*][b]Room for big wallets.[/b] Units, nanites and quicksilver have room for billions.[/*]\n<br />[*][b]Clearer slots.[/b] Empty slots keep their vanilla colour but stand out more from locked ones, supercharged slots glow red-orange, and the slot shine is a little livelier.[/*]\n<br />[*][b]A smaller cursor,[/b] a bit over half the size, that no longer slows down over buttons.[/*]\n<br />[*][b]No wobble.[/b] Menus no longer slide with the mouse, and the helmet HUD no longer lags, bobs or sways when you move or use the jetpack.[/*]\n<br />[*][b]Smaller item panels.[/b] Item info panels are about a fifth smaller.[/*]\n<br />[*][b]A faster amount picker[/b] for big stacks.[/*]\n<br />[*][b]Bigger item icons[/b] that fill more of their slot, with the thin frame line kept.[/*]\n<br />[*][b]No red damage screen.[/b] No red screen edges, grey-out, hit flash or damage arc when you are hurt or low on health. The health bar and its warning stay.[/*]\n<br />[*][b]Activated metals get their own labels[/b] (Cu+, Cd+, Em+, In+, Qu+).[/*]\n<br />[*][b]Everything else stays vanilla.[/b][/*]\n<br />[/list][b]Settings:[/b] the commented values in the .EXML files in [font=Courier New]GAMEDATA/MODS/ClearHUD/GLOBALS[/font] (vanilla values listed next to each).\n<br />[line]\n<br />[size=4][b][color=#BE3455]INSTALL[/color][/b][/size]\n<br />[b]Vortex:[/b] install with Vortex.\n<br />[b]Manual:[/b] unzip into [font=Courier New]No Man's Sky/GAMEDATA/MODS[/font]\n<br />Other mods that change the same menus or slot images (wallet, panel, cursor or slot mods) replace each other: use one.\n<br />[line]\n<br />[size=4][b][color=#BE3455]UNINSTALL[/color][/b][/size]\n<br />[b]Vortex:[/b] uninstall in Vortex.\n<br />[b]Manual:[/b] delete [font=Courier New]No Man's Sky/GAMEDATA/MODS/ClearHUD[/font]\n<br />",
+    "state": "normal",
+    "warningMessage": "",
+    "files": [
+      {
+        "id": [
+          51044,
+          1634
+        ],
+        "uid": 7017976612708,
+        "file_id": 51044,
+        "name": "ClearHUD",
+        "version": "1.0.0",
+        "category_id": 1,
+        "category_name": "MAIN",
+        "is_primary": true,
+        "size": 52,
+        "file_name": "ClearHUD 4886 1.0.0 2026-12-11T18-12Z N2LUkQH51.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1797012732,
+        "uploaded_time": "2026-12-11T18:12:12.000+00:00",
+        "mod_version": "1.0.0",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/51936d2572aa48856085a0703ca229a884ce76f864cec2c66104745085bb4f2f",
+        "description": "Full numbers, clearer slots, a calm HUD. Goes in GAMEDATA/MODS.",
+        "size_kb": 52,
+        "size_in_bytes": 54218,
+        "changelog_html": null,
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/6d/a0/50/6da0502b-7570-4ed0-b5d9-933145378825"
+      }
+    ],
+    "changelogs": {}
+  },
+  {
+    "mod_id": 4888,
+    "name": "Camij's S Plus Upgrades",
+    "summary": "Improve your gear even more by crafting special S+ upgrades.",
+    "version": "1",
+    "picture_url": "https://staticdelivery.nexusmods.com/mods/1634/images/4888/4888-1797101839-2051327597.png",
+    "author": "Camij",
+    "updated_timestamp": 1797102544,
+    "created_timestamp": 1797102544,
+    "description": "[size=4][b]Description[/b][/size]\n<br />[color=#D4D4D8][size=3]Improve your equipment and ships even more with upgrades beyond S class. These are powerful upgrades, they can be overpowered especially if combined with a mod that removes tech limits.[/size][/color]\n<br />\n<br />[color=#D4D4D8][size=3]Improve your:[/size][/color]\n<br />[color=#D4D4D8][size=3]- Ships [/size][/color]\n<br />[color=#D4D4D8][size=3]- Multi-tool[/size][/color]\n<br />[color=#D4D4D8][size=3]- Exocraft[/size][/color]\n<br />[color=#D4D4D8][size=3]- Freighters [/size][/color]\n<br />[color=#D4D4D8][size=3]- Suit [/size][/color]\n<br />\n<br />[size=4][b]Installation instructions[/b][/size]\n<br />[color=#D4D4D8]Extract the zip into your \"No Man's Sky\" game folder (the one that holds GAMEDATA and Binaries). You get:\n<br />    GAMEDATA/MODS/Camij-SPlus-Upgrades/      the modules (data mod)\n<br />    Binaries/xinput9_1_0.dll                small loader for native mods (next to NMS.exe)\n<br />    Binaries/NMSMods/TechStats.dll + .ini    draws the S+ class badge[/color]\n<br />\n<br />Linux / Steam Deck (Proton) only: in Steam, No Man's Sky &gt; Properties &gt; Launch Options, set\n<br />    WINEDLLOVERRIDES=\"xinput9_1_0=n,b\" %command%\n<br />Without it Proton uses its own xinput9_1_0.dll and TechStats.dll is not loaded. Windows needs nothing extra.\n<br />\n<br />[size=4][b]Requirements[/b][/size]\n<br />",
+    "state": "normal",
+    "warningMessage": "",
+    "files": [
+      {
+        "id": [
+          51049,
+          1634
+        ],
+        "uid": 7017976612713,
+        "file_id": 51049,
+        "name": "Camij SPlus Upgrades",
+        "version": "1",
+        "category_id": 1,
+        "category_name": "MAIN",
+        "is_primary": true,
+        "size": 1958,
+        "file_name": "Camij SPlus Upgrades 4888 1 2026-12-12T19-07Z L5bXM3OqN.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1797102420,
+        "uploaded_time": "2026-12-12T19:07:00.000+00:00",
+        "mod_version": "1",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/d21f822affb4ecf15e74673fbe6be362069ff0de570d2339294f3ddc0e8ce87c",
+        "description": "",
+        "size_kb": 1958,
+        "size_in_bytes": 2005208,
+        "changelog_html": null,
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/70/ff/e2/70ffe224-bf24-4228-a420-d9922e6c9694"
+      }
+    ],
+    "changelogs": {}
+  },
+  {
+    "mod_id": 4889,
+    "name": "Camij's Sprint Booster",
+    "summary": "Created a new tech that increases running speed",
+    "version": "1",
+    "picture_url": "https://staticdelivery.nexusmods.com/mods/1634/images/4889/4889-1797103019-251019634.png",
+    "author": "Camij",
+    "updated_timestamp": 1797103111,
+    "created_timestamp": 1797103111,
+    "description": "[size=4][b]Description[/b][/size]\n<br />[size=3][color=#D4D4D8]This mod adds a new technology which increases running speed. This has classes from C all the way to S+ tier. I recommend building up until you reach the speed you want, if you have a different mod which allows you infinite tech boosts, this mod could obviously be overpowered or just plain crazy. Good luck, have fun.[/color][/size]\n<br />\n<br />[size=4][b]Installation instructions[/b][/size]\n<br />[color=#D4D4D8]Extract the zip into your \"No Man's Sky\" game folder (the one that holds GAMEDATA and Binaries). You get:\n<br />    GAMEDATA/MODS/Camij-Sprint-Booster/      the tech, modules and blueprints (data mod)\n<br />    Binaries/xinput9_1_0.dll                small loader for native mods (next to NMS.exe)\n<br />    Binaries/NMSMods/TechStats.dll + .ini    applies the sprint speed, draws the S+ class badge\n<br />\n<br />[b]Linux / Steam Deck (Proton) only[/b]: in Steam, No Man's Sky &gt; Properties &gt; Launch Options, set\n<br />    WINEDLLOVERRIDES=\"xinput9_1_0=n,b\" %command%\n<br />Without it Proton uses its own xinput9_1_0.dll and TechStats.dll is not loaded. Windows needs nothing extra.[/color]\n<br />\n<br />[size=4][b]Main features[/b][/size]\n<br />[color=#D4D4D8]- Multiplies your on-foot run speed by your total sprint-speed stat, up to max_multiplier (default 3.0).\n<br />- Shows the S+ class badge for the items listed in GAMEDATA/MODS/*/SPLUSBADGE.TXT.\n<br />- If the game updates and the DLL no longer recognises the code it hooks, it hooks nothing and the game runs\n<br />  as if it weren't there. It writes Binaries/NMSMods/TechStats.log at every start.\n<br />- Settings: Binaries/NMSMods/TechStats.ini (scale, max_multiplier, debug_log).[/color]\n<br />\n<br />WITH CAMIJ'S S+ UPGRADES\n<br />Works with or without it. Both mods ship the same TechStats.dll and the same S+ badge files, so if the\n<br />extractor asks, overwriting is fine.\n<br />\n<br />",
+    "state": "normal",
+    "warningMessage": "",
+    "files": [
+      {
+        "id": [
+          51050,
+          1634
+        ],
+        "uid": 7017976612714,
+        "file_id": 51050,
+        "name": "Camij Sprint Booster 1.0",
+        "version": "1",
+        "category_id": 1,
+        "category_name": "MAIN",
+        "is_primary": true,
+        "size": 585,
+        "file_name": "Camij Sprint Booster 1.0 4889 1 2026-12-12T19-17Z KsnM3Tt02.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1797103076,
+        "uploaded_time": "2026-12-12T19:17:56.000+00:00",
+        "mod_version": "1",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/606bbe554ddb77225a0176ea5c908445e19d906fef8efaeea5c99ba7480f58ad",
+        "description": "",
+        "size_kb": 585,
+        "size_in_bytes": 599073,
+        "changelog_html": null,
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/c0/7e/dd/c07edd10-0be5-41c8-bb31-7a39d37d5d36"
+      }
+    ],
+    "changelogs": {}
+  },
+  {
+    "mod_id": 4890,
+    "name": "Rejectshade NMS",
+    "summary": "New Visuals",
+    "version": "1",
+    "picture_url": "https://staticdelivery.nexusmods.com/mods/1634/images/4890/4890-1797123730-770873555.png",
+    "author": "Quaduce",
+    "updated_timestamp": 1797130131,
+    "created_timestamp": 1797130131,
+    "description": "\n<br />[center][/center]\n<br />[center][b]A Cinematic look with color grading. Enhanced water/shadows/nights/general clarity. [/b]\n<br />\n<br />\n<br />\n<br />\n<br />[/center]\n<br />[center][/center]\n<br />[center]Simply drop the RejectshadeNMS file into your NMS folder, run Reshade and select the RejectshadeNMS ini.  Enjoy \n<br />\n<br />[img width=179]https://staticdelivery.nexusmods.com/mods/1634/images/4890/4890-1797126753-1916759390.png[/img]\n<br />I aint reading all that :][/center]\n<br />",
+    "state": "normal",
+    "warningMessage": "",
+    "files": [
+      {
+        "id": [
+          51052,
+          1634
+        ],
+        "uid": 7017976612716,
+        "file_id": 51052,
+        "name": "RejectShadeNMSv1",
+        "version": "1",
+        "category_id": 1,
+        "category_name": "MAIN",
+        "is_primary": true,
+        "size": 2,
+        "file_name": "RejectShadeNMSv1 4890 1 2026-12-13T01-49Z IohEj95fT.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1797126548,
+        "uploaded_time": "2026-12-13T01:49:08.000+00:00",
+        "mod_version": "1",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/780eae03214fc6f71a69d281dfca19811799c94ba670597cf7858b3e890766a0",
+        "description": "",
+        "size_kb": 2,
+        "size_in_bytes": 2932,
+        "changelog_html": null,
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/50/b1/0a/50b10a4b-fec2-4a3a-a6a4-b1db43f8597c"
+      }
+    ],
+    "changelogs": {}
+  },
+  {
+    "mod_id": 4891,
+    "name": "More Powerful Pirates",
+    "summary": "Makes pirate ships more threatening adversaries.",
+    "version": "7.16",
+    "picture_url": "https://staticdelivery.nexusmods.com/mods/1634/images/4891/4891-1797129288-1650665256.jpg",
+    "author": "Babscoole",
+    "updated_timestamp": 1797129589,
+    "created_timestamp": 1797129589,
+    "description": "Strengthens the power of pirate ships.  20x damage, 10x health, 4x shields.\n<br />\n<br />By request of Keylor.Gonzalez\n<br />\n<br />Install:  Extract to GAMEDATA&#92;MODS\n<br />\n<br />Files Modified:\n<br />METADATA&#92;SIMULATION&#92;SPACE&#92;AISPACESHIPATTACKDATATABLE.MBIN\n<br />METADATA&#92;REALITY&#92;TABLES&#92;DAMAGETABLE.MBIN\n<br />METADATA&#92;PROJECTILES&#92;PROJECTILETABLE.MBIN\n<br />\n<br />If you want to change the values, can do so in the mod EXML files or can change the variable values at the top of the included Lua script, then process the script through AMUMSS to generate the customized version of the mod.\n<br />\n<br />To use the Lua to combine with other mods that make changes to the same files or modify the mod to change parameters for personal use, please see [url=https://www.nexusmods.com/nomanssky/mods/2626]How to use AMUMSS at No Man's Sky Nexus - Mods and Community (nexusmods.com)[/url]",
+    "state": "normal",
+    "warningMessage": "",
+    "files": [
+      {
+        "id": [
+          51053,
+          1634
+        ],
+        "uid": 7017976612717,
+        "file_id": 51053,
+        "name": "More Powerful Pirates",
+        "version": "7.16",
+        "category_id": 1,
+        "category_name": "MAIN",
+        "is_primary": true,
+        "size": 3,
+        "file_name": "More Powerful Pirates 4891 7.16 2026-12-13T02-36Z KsnM3Tt0h.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1797129409,
+        "uploaded_time": "2026-12-13T02:36:49.000+00:00",
+        "mod_version": "7.16",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/7d36f30a92c0b9827694ff673aa88ad143b08c49771fc1dc7885984e85862b73",
+        "description": "Lua script included",
+        "size_kb": 3,
+        "size_in_bytes": 3982,
+        "changelog_html": "Initial upload",
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/ca/62/fc/ca62fce1-3a29-47be-b3f3-5b1fbe4951ea"
+      }
+    ],
+    "changelogs": {
+      "7.16": [
+        "Initial upload"
+      ]
+    }
+  },
+  {
+    "mod_id": 4892,
+    "name": "Aggressive Sentinels",
+    "summary": "Greatly increases the frequency of aggressive sentinels",
+    "version": "7.16",
+    "picture_url": "https://staticdelivery.nexusmods.com/mods/1634/images/4892/4892-1797141273-1099084019.jpg",
+    "author": "Babscoole",
+    "updated_timestamp": 1797141473,
+    "created_timestamp": 1797141473,
+    "description": "Sentinels out to get you on most planets.  :)\n<br />\n<br />By request of Keylor.Gonzalez\n<br />\n<br />Install:  Extract to GAMEDATA&#92;MODS\n<br />\n<br />Files Modified:\n<br />GCGAMEPLAYGLOBALS.GLOBAL.MBIN\n<br />\n<br />If you want to change the values, can do so in the mod EXML files or can change the variable values at the top of the included Lua script, then process the script through AMUMSS to generate the customized version of the mod.\n<br />\n<br />To use the Lua to combine with other mods that make changes to the same files or modify the mod to change parameters for personal use, please see [url=https://www.nexusmods.com/nomanssky/mods/2626]How to use AMUMSS at No Man's Sky Nexus - Mods and Community (nexusmods.com)[/url]",
+    "state": "normal",
+    "warningMessage": "",
+    "files": [
+      {
+        "id": [
+          51054,
+          1634
+        ],
+        "uid": 7017976612718,
+        "file_id": 51054,
+        "name": "Aggressive Sentinels",
+        "version": "7.16",
+        "category_id": 1,
+        "category_name": "MAIN",
+        "is_primary": true,
+        "size": 1,
+        "file_name": "Aggressive Sentinels 4892 7.16 2026-12-13T05-57Z izF9Ukept.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1797141422,
+        "uploaded_time": "2026-12-13T05:57:02.000+00:00",
+        "mod_version": "7.16",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/e1abe67cf0907cfe3f7367b8bb2ab374a72890f7e7eab714c8e0328827bc701b",
+        "description": "Lua script included",
+        "size_kb": 1,
+        "size_in_bytes": 1572,
+        "changelog_html": "Initial upload",
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/28/d6/9c/28d69c32-0135-4b53-a9a2-2a9a4a632c14"
+      }
+    ],
+    "changelogs": {
+      "7.16": [
+        "Initial upload"
+      ]
+    }
+  },
+  {
+    "mod_id": 4893,
+    "name": "Corvette Teleport Cable Collision Fix",
+    "summary": "Fixes unwanted Corvette flight collisions caused by long or diagonally routed Short-Range Teleporter cables. Preserves normal ship collision. Tested on No Man's Sky 7.16 in desktop PC and PC VR.",
+    "version": "1.0.0",
+    "picture_url": "https://staticdelivery.nexusmods.com/mods/1634/images/4893/4893-1797219676-499430540.png",
+    "author": "k4zhal",
+    "updated_timestamp": 1797219715,
+    "created_timestamp": 1797219715,
+    "description": "DESCRIPTION\n<br />If your Corvette has functional base Short-Range Teleporters aboard, you may experience repeated collisions when approaching space stations or flying close to a planet, even if the equipment is completely contained within the hull. In my tests, the teleport cable itself was the source of the problem, not the teleporters.\n<br />\n<br />This small mod removes the collision box and physics attachment from the base teleport cable model. Its visual mesh and connection data are unchanged. Normal ship-to-terrain collision is preserved. No executable patch or DLL is required.\n<br />\n<br />TESTED IN 7.16\n<br />- Desktop PC and PC VR: successful flight tests.\n<br />- Desktop: space station entry, Atlas station entry, and low-altitude planetary flight showed significant improvement.\n<br />- Desktop: deliberate terrain contact still produced normal collision.\n<br />\n<br />INSTALLATION\n<br />1. Back up your saves and close No Man's Sky.\n<br />2. Extract the included Corvette_Teleport_Cable_Collision_Fix folder into No Man's Sky/GAMEDATA/MODS/.\n<br />3. Launch the game with mod support enabled. For Vortex, ensure the folder is deployed to GAMEDATA/MODS/.\n<br />\n<br />UNINSTALLATION\n<br />Close the game and remove the Corvette_Teleport_Cable_Collision_Fix folder.\n<br />\n<br />COMPATIBILITY AND LIMITATIONS\n<br />Only one scene MBIN is overridden: CONDUIT_PORTALWIRE.SCENE.MBIN. Mods modifying this same file may conflict. Ordinary power cables and the ship's own collision data are not modified. The change applies to the base teleport cable model globally, not just to individual Corvettes. Other game versions, multiplayer, and every possible cable-editing scenario have not been exhaustively tested. If you use two PCs, install the mod on both; Steam Cloud does not transfer the mod itself.\n<br />\n<br />CREDITS\n<br />Thanks to TAZmd for the build notes that helped identify the cause: https://www.tazmd.nl/build-notes\n<br />Created using MBINCompiler and AI-assisted development, with hands-on desktop and VR testing by the author.",
+    "state": "normal",
+    "warningMessage": "",
+    "files": [
+      {
+        "id": [
+          51062,
+          1634
+        ],
+        "uid": 7017976612726,
+        "file_id": 51062,
+        "name": "Corvette Teleport Cable Collision Fix V1.0.0",
+        "version": "1.0.0",
+        "category_id": 1,
+        "category_name": "MAIN",
+        "is_primary": true,
+        "size": 2,
+        "file_name": "Corvette Teleport Cable Collision Fix V1.0.0 4893 1.0.0 2026-12-14T03-41Z bqtarIPSH.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1797219661,
+        "uploaded_time": "2026-12-14T03:41:01.000+00:00",
+        "mod_version": "1.0.0",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/25ab128aea8b138349b4b2f87fe18a3c875f3e5bd4d5302730ebb120c92fac24",
+        "description": "",
+        "size_kb": 2,
+        "size_in_bytes": 2057,
+        "changelog_html": null,
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/66/b5/ef/66b5ef79-00d1-45a9-b796-a2b4e6609cbc"
+      }
+    ],
+    "changelogs": {}
+  },
+  {
+    "mod_id": 4894,
+    "name": "GA Realistic Cape Physics",
+    "summary": "Brings back real-time cape physics inspired by older versions of No Man’s Sky. Capes now move and fold naturally as you play",
+    "version": "1.0",
+    "picture_url": "https://staticdelivery.nexusmods.com/mods/1634/images/4894/4894-1797280694-1711258288.png",
+    "author": "Gassem Alkier",
+    "updated_timestamp": 1797281415,
+    "created_timestamp": 1797281415,
+    "description": "\n<br />[heading][left][color=#ffffff][youtube]9ERHSKLJN10[/youtube][youtube]aKbmaT5YRl0[/youtube]\n<br />About the mod[/color][/left]\n<br />[/heading]\n<br />[left][color=#ffffff]If you've been playing No Man's Sky for a while, you might remember how capes used to move back when they were first introduced. I always loved how the fabric reacted to the character's movement, and I really missed those old physics.\n<br />So I decided to try and bring them back.\n<br />This mod brings back real-time cloth simulation for capes. I've spent quite a bit of time comparing the movement with footage from older versions of the game, adjusting the weight, stiffness, folds and collisions to get as close to that original feel as possible.[/color][/left]\n<br />[heading][color=#ffffff]Installation[/color][/heading]\n<br />[list=1]\n<br />[*][color=#ffffff]Download and extract the ZIP file.[/color][/*]\n<br />[*][color=#ffffff]Copy the [b]GA_Realistic_Cape_Physics[/b] folder into your game's MODS directory.[/color][/*]\n<br />[/list][code]No Man's Sky&#92;GAMEDATA&#92;MODS&#92;[/code][heading][color=#ffffff]Compatibility[/color][/heading]\n<br />[color=#ffffff]This mod makes changes to the player character, cloth simulation, cape materials and shaders. Other mods that modify the same files may cause compatibility issues.[/color]\n<br />[heading][color=#ff0000]Known issues and beta information[/color][/heading]\n<br />[color=#ff0000][b]Please keep in mind that this is the first public [/b][/color][color=#00ff00][b]beta.[/b][/color]\n<br />[color=#e06666]I'm happy with how it's turning out so far, but there's still room for improvement. You may notice some clipping during certain movements, occasional unusual folds or differences in how the cape behaves depending on your character's body type.\n<br />I'm still working on improving the simulation, particularly during running and more extreme movements.\n<br />If you come across any issues, please let me know in the comments. Screenshots and videos are especially helpful, along with which cape and character you're using.[/color]\n<br />",
+    "state": "normal",
+    "warningMessage": "",
+    "files": [
+      {
+        "id": [
+          51063,
+          1634
+        ],
+        "uid": 7017976612727,
+        "file_id": 51063,
+        "name": "GA Realistic Cape Physics",
+        "version": "1.0",
+        "category_id": 1,
+        "category_name": "MAIN",
+        "is_primary": true,
+        "size": 21680,
+        "file_name": "GA Realistic Cape Physics 4894 1.0 2026-12-14T20-41Z UKXVZq4nF.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1797280899,
+        "uploaded_time": "2026-12-14T20:41:39.000+00:00",
+        "mod_version": "1.0",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/a5bd207f881fe654ca1e64474b96496b1fccfcc054f9c17ccb1bea47ed5098f2",
+        "description": "",
+        "size_kb": 21680,
+        "size_in_bytes": 22201303,
+        "changelog_html": null,
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/9b/29/31/9b293106-76ee-4d43-9544-c7dea6ffb31f"
+      }
+    ],
+    "changelogs": {}
+  },
+  {
+    "mod_id": 4895,
+    "name": "No Man's Sky VR - Enhanced OpenComposite",
+    "summary": "Play No Man’s Sky VR through OpenXR with restored D-pad and spacewalk controls, plus eye-tracked foveated rendering on supported headsets. Tested on Pimax Dream Air and Quest 3.",
+    "version": "1.1.0",
+    "picture_url": "https://staticdelivery.nexusmods.com/mods/1634/images/4895/4895-1797296207-1297889248.png",
+    "author": "RedPandaXR",
+    "updated_timestamp": 1797296744,
+    "created_timestamp": 1797296744,
+    "description": "No Man's Sky VR — Enhanced OpenComposite\n<br />\n<br />Eye Tracking, Dynamic Foveated Rendering &amp; Controller Fixes\n<br />\n<br />Play the Steam version of No Man’s Sky VR through OpenXR without SteamVR. This Windows x64 build restores controller actions and lets the game move its high-detail region with your gaze on supported headsets.\n<br />\n<br />[b]WHAT CHANGES[/b]\n<br />[list]\n<br />[*]Restores D-pad functionality for galaxy map filters, inventory navigation and teleportation.[/*]\n<br />[*]Fixes D-pad activation on foot and during spacewalks, removing the need to point at wrist-mounted widgets.[/*]\n<br />[*]Restores original spacewalk controls. Use the left stick to move and hold R3 while moving the left stick horizontally to rotate.[/*]\n<br />[*]Enables native eye-tracked dynamic foveated rendering on supported headsets.[/*]\n<br />[*]Preserves the original game bindings by default. No additional controller configuration or foveated rendering layers are required.[/*]\n<br />[/list][b]OPTIONAL CONTROLLER CUSTOMIZATION[/b]\n<br />Players who wish to customize their controller bindings can use the [url=https://github.com/j0ta4p3265-droid/no-mans-sky-vr-controller-tool]original controller configuration tool[/url].\n<br />Controller customization is entirely optional. All fixes in this modification work with the default game bindings.\n<br />\n<br />MANUAL INSTALLATION\n<br />1. Close the game. In Steam, browse the installed files for No Man’s Sky.\n<br />2. Open Binaries and back up openvr_api.dll somewhere outside the game folder.\n<br />3. Extract the download and copy only openvr_api.dll into Binaries, next to NMS.exe. This is a runtime replacement. Leave GAMEDATA and the MODS folder alone.\n<br />4. Select the correct OpenXR runtime, connect the headset and controllers, then launch in VR.\n<br />5. To uninstall, close the game and restore your original DLL. A game update or Steam file verification may also replace the modded DLL.\n<br />\n<br />TESTED SETUPS\n<br />Pimax Dream Air with Pimax OpenXR and Pimax controllers — calibrate gaze in Pimax Play, then enable foveated rendering and eye tracking in the game. The sharp region should follow your gaze as you look around with your head still.\n<br />Meta Quest 3 with Virtual Desktop, VDXR and Touch Plus — fixed foveation and controller fixes work. Eye tracking is unavailable on this headset.\n<br />Other configurations are unverified. Eye tracking requires XR_EXT_eye_gaze_interaction and a headset reporting gaze support. The game sets the size of the sharp region.\n<br />\n<br />PERFORMANCE NOTES\n<br />One player’s observations at 90 Hz with an RTX 5070 Ti and Ryzen 7 7800X3D. Dream Air with eye tracking held at least 72 FPS at a complex base, about 77–85 FPS on the planet and 90 FPS in space. Quest 3 on Godlike with fixed foveation dipped to 62 FPS at the base, ran around 70 FPS on the planet and reached 90 FPS in open space. Render resolutions differed. These are informal observations, not a controlled comparison or a performance guarantee.\n<br />\n<br />TROUBLESHOOTING\n<br />If startup fails after switching headsets, close the game and check the active OpenXR runtime. For Quest 3, select VDXR in Virtual Desktop Streamer. For Dream Air, select Pimax OpenXR in Pimax Play.\n<br />The v1.1.0-rc1 label in opencomposite.log is expected. This is the exact tested binary. Report issues with your headset, runtime, controllers, game version and relevant log excerpts. Remove personal details before posting.\n<br />https://github.com/tikhonchuksergei-max/NO-Man-s-Sky-VR-Opencomposite-Fix/issues\n<br />\n<br />CREDITS AND SOURCE\n<br />OpenComposite upstream — https://gitlab.com/znixian/OpenOVR\n<br />Original NMS fork — https://github.com/j0ta4p3265-droid/no-mans-sky-vr-controller-tool\n<br />Enhanced OpenComposite — https://github.com/tikhonchuksergei-max/NO-Man-s-Sky-VR-Opencomposite-Fix\n<br />Corresponding source — https://github.com/tikhonchuksergei-max/NO-Man-s-Sky-VR-Opencomposite-Fix/archive/59526d9dc1f6025b95385c073b46ce75f18327fc.zip\n<br />GPL-3.0. Third-party components retain their respective licenses. Unofficial community project.\n<br />AI assistance was used for development and the illustrated cover. The cover is artwork, not a gameplay screenshot.",
+    "state": "normal",
+    "warningMessage": "",
+    "files": [
+      {
+        "id": [
+          51064,
+          1634
+        ],
+        "uid": 7017976612728,
+        "file_id": 51064,
+        "name": "Enhanced OpenComposite NMS V1.1.0 X64",
+        "version": "V1.1.0",
+        "category_id": 1,
+        "category_name": "MAIN",
+        "is_primary": true,
+        "size": 811,
+        "file_name": "Enhanced OpenComposite NMS V1.1.0 X64 4895 V1.1.0 2026-12-15T01-02Z gb4dJyot6.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1797296547,
+        "uploaded_time": "2026-12-15T01:02:27.000+00:00",
+        "mod_version": "V1.1.0",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/3058027362df3ee2478e7896e5df89611d4479aafd399028523bfd2696158218",
+        "description": "The included opencomposite.ini contains the controller settings used during testing on both Pimax Dream Air and Meta Quest 3.<br /><br />The configuration file is optional. If you already have a customized opencomposite.ini, you can keep your existing settings.",
+        "size_kb": 811,
+        "size_in_bytes": 830931,
+        "changelog_html": null,
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/68/61/f3/6861f36d-9ec8-4fef-a63a-36bc8e70e9b4"
+      }
+    ],
+    "changelogs": {}
+  },
+  {
+    "mod_id": 4896,
+    "name": "No Overseer Office Wind",
+    "summary": "Removes the howling wind sound in the overseers office in settlements",
+    "version": "7.16",
+    "picture_url": "https://staticdelivery.nexusmods.com/mods/1634/images/4896/4896-1797297340-48634308.jpg",
+    "author": "Babscoole",
+    "updated_timestamp": 1797298477,
+    "created_timestamp": 1797298477,
+    "description": "The wind sound in settlement overseers office was bothering  [url=https://forums.nexusmods.com/profile/194793557-d9el34be/]d9el34be[/url] , so I was asked if I could remove it.  Done.  :)\n<br />\n<br />Install:  Extract to GAMEDATA&#92;MODS\n<br />\n<br />Files Modified:\n<br />MODELS&#92;PLANETS&#92;BIOMES&#92;COMMON&#92;BUILDINGS&#92;SETTLEMENT&#92;MAYOR_TERMINAL&#92;ENTITIES&#92;MAYORTERMINAL.ENTITY.MBIN\n<br />\n<br />If you want to change the values, can do so in the mod EXML files or can change the variable values at the top of the included Lua script, then process the script through AMUMSS to generate the customized version of the mod.\n<br />\n<br />To use the Lua to rebuild the mod, please see [url=https://www.nexusmods.com/nomanssky/mods/2626]How to use AMUMSS at No Man's Sky Nexus - Mods and Community (nexusmods.com)[/url]",
+    "state": "normal",
+    "warningMessage": "",
+    "files": [
+      {
+        "id": [
+          51065,
+          1634
+        ],
+        "uid": 7017976612729,
+        "file_id": 51065,
+        "name": "No Overseer Office Wind",
+        "version": "7.16",
+        "category_id": 7,
+        "category_name": "ARCHIVED",
+        "is_primary": false,
+        "size": 3,
+        "file_name": "No Overseer Office Wind 4896 7.16 2026-12-15T01-16Z EwAQ86neE.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1797297408,
+        "uploaded_time": "2026-12-15T01:16:48.000+00:00",
+        "mod_version": "7.16",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/819d8997f4517ab5e40f0fdc868126a7d154f62d4651f223e0786ac9b7b9b0d3",
+        "description": "Lua script included",
+        "size_kb": 3,
+        "size_in_bytes": 3835,
+        "changelog_html": "Initial upload\nInitial upload",
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/ed/65/98/ed659876-12f6-490d-8b8b-19ca8f75adef"
+      },
+      {
+        "id": [
+          51066,
+          1634
+        ],
+        "uid": 7017976612730,
+        "file_id": 51066,
+        "name": "No Overseer Office Wind",
+        "version": "7.16",
+        "category_id": 1,
+        "category_name": "MAIN",
+        "is_primary": true,
+        "size": 3,
+        "file_name": "No Overseer Office Wind 4896 7.16 2026-12-15T01-31Z VMJOtCiCb.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1797298266,
+        "uploaded_time": "2026-12-15T01:31:06.000+00:00",
+        "mod_version": "7.16",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/e4e234a4b2a91b750133b593cd4442c9458a274f86c656b076a71c35c3f3231e",
+        "description": "Lua script included",
+        "size_kb": 3,
+        "size_in_bytes": 3459,
+        "changelog_html": "Initial upload\nInitial upload",
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/d9/32/5d/d9325dbf-7d10-4f42-bb92-a6a38b44eb99"
+      }
+    ],
+    "changelogs": {
+      "7.16": [
+        "Initial upload",
+        "Initial upload"
       ]
     }
   }
