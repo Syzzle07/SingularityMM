@@ -604002,10 +604002,10 @@
     "mod_id": 3572,
     "name": "Ultimate Production II",
     "summary": "Ultimate production is the Ultimate time saver for players who don't like to spend a lot of time on cooking, farming or refining minerals.",
-    "version": "7.01",
+    "version": "7.16",
     "picture_url": "https://staticdelivery.nexusmods.com/mods/1634/images/3572/3572-1750469886-1312110517.jpg",
     "author": "Pyronox Omega and Babscoole",
-    "updated_timestamp": 1789238924,
+    "updated_timestamp": 1797421857,
     "created_timestamp": 1750470089,
     "description": "Mod Enhancements:\n<br />\n<br />[list]\n<br />[*]Instant Food replication[/*]\n<br />[*]Increased Food production output  (Stacks of 200).[/*]\n<br />[*]Almost instant farm plants re-generation (Plants will regrow within 2 minutes).[/*]\n<br />[*]Harvest all  option on freighter will literally harvest all plants in your farm with few limitations (please refer to the video for more information).[/*]\n<br />[*]Refiners  will take much less time to produce the items.[/*]\n<br />[/list]\n<br />Important notes:-\n<br />\n<br />[list]\n<br />[*]Refiners and food replicators on ground bases or portable use same global files  as their counterparts om the freighter base hence the  mod will affect their performance as-well and can't be separated.[/*]\n<br />[*]Any other mod affecting refiners, food replicator or freighter base  will mostly conflict with this one.[/*]\n<br />[/list]\n<br />Update for https://www.nexusmods.com/nomanssky/mods/2465.  With permission from Pyro, who does not have availability to update for now.\n<br />\n<br />Install:\n<br />Extract archive contents to GAMEDATA&#92;MODS\n<br />\n<br />Files modified:\n<br />METADATA/REALITY/TABLES/NMS_REALITY_GCRECIPETABLE.MBIN\n<br />MODELS/PLANETS/BIOMES/COMMON/INTERACTIVEFLORA/FARMALBUMEN/ENTITIES/PLANTINTERACTION.ENTITY.MBIN\n<br />MODELS/PLANETS/BIOMES/COMMON/INTERACTIVEFLORA/FARMGRAVITINO/ENTITIES/PLANTINTERACTION.ENTITY.MBIN\n<br />MODELS/PLANETS/BIOMES/COMMON/INTERACTIVEFLORA/FARMBARREN/ENTITIES/PLANTINTERACTION.ENTITY.MBIN\n<br />MODELS/PLANETS/BIOMES/COMMON/INTERACTIVEFLORA/FARMDEADCREATURE/ENTITIES/PLANTINTERACTION.ENTITY.MBIN\n<br />MODELS/PLANETS/BIOMES/COMMON/INTERACTIVEFLORA/FARMLUSH/ENTITIES/PLANTINTERACTION.ENTITY.MBIN\n<br />MODELS/PLANETS/BIOMES/COMMON/INTERACTIVEFLORA/FARMNIP/ENTITIES/PLANTINTERACTION.ENTITY.MBIN\n<br />MODELS/PLANETS/BIOMES/COMMON/INTERACTIVEFLORA/FARMPOOP/ENTITIES/PLANTINTERACTION.ENTITY.MBIN\n<br />MODELS/PLANETS/BIOMES/COMMON/INTERACTIVEFLORA/FARMRADIOACTIVE/ENTITIES/PLANTINTERACTION.ENTITY.MBIN\n<br />MODELS/PLANETS/BIOMES/COMMON/INTERACTIVEFLORA/FARMSCORCHED/ENTITIES/PLANTINTERACTION.ENTITY.MBIN\n<br />MODELS/PLANETS/BIOMES/COMMON/INTERACTIVEFLORA/FARMSNOW/ENTITIES/PLANTINTERACTION.ENTITY.MBIN\n<br />MODELS/PLANETS/BIOMES/COMMON/INTERACTIVEFLORA/FARMTOXIC/ENTITIES/PLANTINTERACTION.ENTITY.MBIN\n<br />MODELS/PLANETS/BIOMES/COMMON/INTERACTIVEFLORA/FARMVENOMSAC/ENTITIES/PLANTINTERACTION.ENTITY.MBIN\n<br />MODELS/PLANETS/BIOMES/COMMON/BUILDINGS/PARTS/BUILDABLEPARTS/FREIGHTERBASE/ROOMS/PLANTROOM/PARTS/FLOOR0/ENTITIES/INTERACTION.ENTITY.MBIN\n<br />\n<br />For install and usage of AMUMSS to self update the mod or combine with other mods using the included Lua script please see [url=https://www.nexusmods.com/nomanssky/mods/2626]AMUMSS How To[/url]",
     "state": "normal",
@@ -604034,7 +604034,7 @@
         "size_kb": 27,
         "size_in_bytes": 27486,
         "changelog_html": "Initial upload",
-        "content_preview_link": "https://file-metadata.nexusmods.com/file/nexus-files-s3-meta/1634/3572/Ultimate_Production-3572-5-72-1750470002.zip.json"
+        "content_preview_link": "https://file-metadata.nexusmods.com/file/production-nexus-files-s3-meta/1634/3572/Ultimate_Production-3572-5-72-1750470002.zip.json"
       },
       {
         "id": [
@@ -604059,7 +604059,7 @@
         "size_kb": 6,
         "size_in_bytes": 5698,
         "changelog_html": "Initial upload",
-        "content_preview_link": "https://file-metadata.nexusmods.com/file/nexus-files-s3-meta/1634/3572/Ultimate_Production_harvest_All-3572-5-72-1750470054.zip.json"
+        "content_preview_link": "https://file-metadata.nexusmods.com/file/production-nexus-files-s3-meta/1634/3572/Ultimate_Production_harvest_All-3572-5-72-1750470054.zip.json"
       },
       {
         "id": [
@@ -604084,7 +604084,7 @@
         "size_kb": 26,
         "size_in_bytes": 26465,
         "changelog_html": "Initial upload",
-        "content_preview_link": "https://file-metadata.nexusmods.com/file/nexus-files-s3-meta/1634/3572/Ultimate_Production-3572-5-72-1750470231.zip.json"
+        "content_preview_link": "https://file-metadata.nexusmods.com/file/production-nexus-files-s3-meta/1634/3572/Ultimate_Production-3572-5-72-1750470231.zip.json"
       },
       {
         "id": [
@@ -604109,7 +604109,7 @@
         "size_kb": 5,
         "size_in_bytes": 5617,
         "changelog_html": "Initial upload",
-        "content_preview_link": "https://file-metadata.nexusmods.com/file/nexus-files-s3-meta/1634/3572/Ultimate_Production_harvest_All-3572-5-72-1750470253.zip.json"
+        "content_preview_link": "https://file-metadata.nexusmods.com/file/production-nexus-files-s3-meta/1634/3572/Ultimate_Production_harvest_All-3572-5-72-1750470253.zip.json"
       },
       {
         "id": [
@@ -604134,7 +604134,7 @@
         "size_kb": 27,
         "size_in_bytes": 27408,
         "changelog_html": "Update for NMS 6.06",
-        "content_preview_link": "https://file-metadata.nexusmods.com/file/nexus-files-s3-meta/1634/3572/Ultimate_Production-3572-6-06-1759360578.zip.json"
+        "content_preview_link": "https://file-metadata.nexusmods.com/file/production-nexus-files-s3-meta/1634/3572/Ultimate_Production-3572-6-06-1759360578.zip.json"
       },
       {
         "id": [
@@ -604159,7 +604159,7 @@
         "size_kb": 6,
         "size_in_bytes": 5682,
         "changelog_html": "Update for NMS 6.06",
-        "content_preview_link": "https://file-metadata.nexusmods.com/file/nexus-files-s3-meta/1634/3572/Ultimate_Production_harvest_All-3572-6-06-1759360595.zip.json"
+        "content_preview_link": "https://file-metadata.nexusmods.com/file/production-nexus-files-s3-meta/1634/3572/Ultimate_Production_harvest_All-3572-6-06-1759360595.zip.json"
       },
       {
         "id": [
@@ -604184,7 +604184,7 @@
         "size_kb": 27,
         "size_in_bytes": 27439,
         "changelog_html": "Update for Swarm",
-        "content_preview_link": "https://file-metadata.nexusmods.com/file/nexus-files-s3-meta/1634/3572/Ultimate_Production-3572-6-42-1780020395.zip.json"
+        "content_preview_link": "https://file-metadata.nexusmods.com/file/production-nexus-files-s3-meta/1634/3572/Ultimate_Production-3572-6-42-1780020395.zip.json"
       },
       {
         "id": [
@@ -604209,7 +604209,7 @@
         "size_kb": 6,
         "size_in_bytes": 5685,
         "changelog_html": "Update for Swarm",
-        "content_preview_link": "https://file-metadata.nexusmods.com/file/nexus-files-s3-meta/1634/3572/Ultimate_Production_harvest_All-3572-6-42-1780020418.zip.json"
+        "content_preview_link": "https://file-metadata.nexusmods.com/file/production-nexus-files-s3-meta/1634/3572/Ultimate_Production_harvest_All-3572-6-42-1780020418.zip.json"
       },
       {
         "id": [
@@ -604234,7 +604234,7 @@
         "size_kb": 26,
         "size_in_bytes": null,
         "changelog_html": "Fix for NMS 6.44.  FYI, name change for the mod folder, so be certain to manually remove old version from MODS.",
-        "content_preview_link": "https://file-metadata.nexusmods.com/file/nexus-files-s3-meta/1634/3572/fe/f2/c9/fef2c913-375e-4ccc-b08c-9a8156afc4ec.json"
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/fe/f2/c9/fef2c913-375e-4ccc-b08c-9a8156afc4ec"
       },
       {
         "id": [
@@ -604259,7 +604259,7 @@
         "size_kb": 5,
         "size_in_bytes": null,
         "changelog_html": "Fix for NMS 6.44.  FYI, name change for the mod folder, so be certain to manually remove old version from MODS.",
-        "content_preview_link": "https://file-metadata.nexusmods.com/file/nexus-files-s3-meta/1634/3572/40/53/68/405368a9-f79d-467b-8f11-829605d63704.json"
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/40/53/68/405368a9-f79d-467b-8f11-829605d63704"
       },
       {
         "id": [
@@ -604270,8 +604270,8 @@
         "file_id": 48417,
         "name": "Ultimate_Production",
         "version": "7.01",
-        "category_id": 1,
-        "category_name": "MAIN",
+        "category_id": 4,
+        "category_name": "OLD_VERSION",
         "is_primary": false,
         "size": 26,
         "file_name": "Ultimate_Production 3572 7.01 2026-09-12T18-48Z CmY2hwp6e.zip",
@@ -604284,7 +604284,7 @@
         "size_kb": 26,
         "size_in_bytes": 27334,
         "changelog_html": "Cosmos update",
-        "content_preview_link": "https://file-metadata.nexusmods.com/file/nexus-files-s3-meta/1634/3572/01/f0/9c/01f09c66-2f51-40fa-a1fd-684f89451f49.json"
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/01/f0/9c/01f09c66-2f51-40fa-a1fd-684f89451f49"
       },
       {
         "id": [
@@ -604295,9 +604295,9 @@
         "file_id": 48418,
         "name": "Ultimate_Production_harvest_All",
         "version": "7.01",
-        "category_id": 1,
-        "category_name": "MAIN",
-        "is_primary": true,
+        "category_id": 7,
+        "category_name": "ARCHIVED",
+        "is_primary": false,
         "size": 5,
         "file_name": "Ultimate_Production_harvest_All 3572 7.01 2026-09-12T18-48Z YjQ5seZdd.zip",
         "detected_file_extension": "zip",
@@ -604309,7 +604309,57 @@
         "size_kb": 5,
         "size_in_bytes": 5685,
         "changelog_html": "Cosmos update",
-        "content_preview_link": "https://file-metadata.nexusmods.com/file/nexus-files-s3-meta/1634/3572/ee/9f/c8/ee9fc8b3-3e38-438d-8670-ca8f8112b176.json"
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/ee/9f/c8/ee9fc8b3-3e38-438d-8670-ca8f8112b176"
+      },
+      {
+        "id": [
+          51071,
+          1634
+        ],
+        "uid": 7017976612735,
+        "file_id": 51071,
+        "name": "Ultimate_Production_harvest_All",
+        "version": "7.16",
+        "category_id": 1,
+        "category_name": "MAIN",
+        "is_primary": true,
+        "size": 5,
+        "file_name": "Ultimate_Production_harvest_All 3572 7.16 2026-12-16T11-50Z n0CrIxcx7.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1797421838,
+        "uploaded_time": "2026-12-16T11:50:38.000+00:00",
+        "mod_version": "7.16",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/4c0be1e318751054a75685a88b3ba923d144d066187f44e8f5db473c39c94ead",
+        "description": "Harvest all only.  Lua script included",
+        "size_kb": 5,
+        "size_in_bytes": 5704,
+        "changelog_html": null,
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/70/7d/1d/707d1d30-0a1e-43d6-871f-c69484ad5d66"
+      },
+      {
+        "id": [
+          51072,
+          1634
+        ],
+        "uid": 7017976612736,
+        "file_id": 51072,
+        "name": "Ultimate_Production",
+        "version": "7.16",
+        "category_id": 1,
+        "category_name": "MAIN",
+        "is_primary": false,
+        "size": 26,
+        "file_name": "Ultimate_Production 3572 7.16 2026-12-16T11-50Z 9Lg6VZ1Z5.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1797421857,
+        "uploaded_time": "2026-12-16T11:50:57.000+00:00",
+        "mod_version": "7.16",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/d1e5cfb3d98cb5da9711a7c1ff7e204a36f33cef2d5ae62dcb7e98da11be69dd",
+        "description": "Full mod.  Lua script included",
+        "size_kb": 26,
+        "size_in_bytes": 27364,
+        "changelog_html": null,
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/55/8e/dd/558eddf5-8242-42f2-ae03-adb5118103c6"
       }
     ],
     "changelogs": {
