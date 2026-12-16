@@ -658289,9 +658289,9 @@
     "version": "1.2",
     "picture_url": "https://staticdelivery.nexusmods.com/mods/1634/images/4091/4091-1795682690-476987087.png",
     "author": "JeanLucPicardNMS",
-    "updated_timestamp": 1795679882,
+    "updated_timestamp": 1797335606,
     "created_timestamp": 1771693186,
-    "description": "This mod changes the humid weather on lush planets, turning the superheated storms into nice, rainy ones with safe temperatures. \n<br />It also brings some adjustments to the fog levels for more visibility, especially on \"prime\" terrain lush planets and lush planets in purple systems.\n<br />Extreme lush worlds will stay extreme, with no changes to temperature. They'll have a bit less fog however as well. (Extreme fog and storm fog is controlled by the same modifier for some reason)\n<br />\n<br />Note that some lush planets have swampy, dusty or bubble weather. This mod does not change them. At least not now.\n<br />\n<br />- Safe temperatures during storms\n<br />- No dust and less fog during storms\n<br />- New, more dense rain texture\n<br />- Sky color adjustments during storms\n<br />- Fixed excessive lighting on trees\n<br />- Minor tweaks to lightning bolts\n<br />- Removed electrical anomalies from lush worlds\n<br />- Less fog on every lush planet with humid weather (includes prime terrain and purple lush planets)\n<br />- Extreme lush worlds more bearable visually\n<br />- Single rain particle emitter instead of 3. Storms are still quite heavy on performance. Consider lowering AO or shadow quality.\n<br />\n<br />WARNING: This is an MBIN replacement mod and will most likely conflict with any mods that change the following file:\n<br /> METADATA&#92;SIMULATION&#92;SOLARSYSTEM&#92;WEATHER&#92;HUMIDWEATHER.MBIN\n<br />\n<br />There are two EXML patch files as well, but they only add some stuff, so it should be ok.\n<br />\n<br />INSTALLATION:\n<br />Unpack the zip file into GAMEDATA&#92;MODS&#92;\n<br />\n<br />And as always, much thanks to the modding community for their insight and patience :]",
+    "description": "This mod changes the humid weather on lush planets, turning the superheated storms into nice, rainy ones with safe temperatures. \n<br />It also brings some adjustments to the fog levels for more visibility, especially on \"prime\" terrain lush planets and lush planets in purple systems.\n<br />Extreme lush worlds will stay extreme, with no changes to temperature. They'll have a bit less fog however as well. (Extreme fog and storm fog is controlled by the same modifier for some reason)\n<br />\n<br />Note that some lush planets have swampy, dusty or bubble weather. This mod does not change them. At least not now.\n<br />\n<br />- Safe temperatures during storms\n<br />- No dust and less fog during storms\n<br />- New, more dense rain texture\n<br />- Sky color adjustments during storms\n<br />- Fixed excessive lighting on trees\n<br />- Minor tweaks to lightning bolts\n<br />- Removed electrical anomalies from lush worlds\n<br />- Less fog on every lush planet with humid weather (includes prime terrain and purple lush planets)\n<br />- Extreme lush worlds more bearable visually\n<br />- No mist on floating island planets (This does not include swamp and dust weather particles)\n<br />\n<br />WARNING: This is an MBIN replacement mod and will most likely conflict with any mods that change the following file:\n<br /> METADATA&#92;SIMULATION&#92;SOLARSYSTEM&#92;WEATHER&#92;HUMIDWEATHER.MBIN\n<br />\n<br />There are two EXML patch files as well, but they only add some stuff, so it should be ok.\n<br />\n<br />INSTALLATION:\n<br />Unpack the zip file into GAMEDATA&#92;MODS&#92;\n<br />\n<br />And as always, much thanks to the modding community for their insight and patience :]\n<br />\n<br />\n<br />\n<br />\n<br />\n<br />",
     "state": "normal",
     "warningMessage": "",
     "files": [
@@ -658329,9 +658329,9 @@
         "file_id": 50883,
         "name": "Lush Fix",
         "version": "1.2",
-        "category_id": 1,
-        "category_name": "MAIN",
-        "is_primary": true,
+        "category_id": 7,
+        "category_name": "ARCHIVED",
+        "is_primary": false,
         "size": 18,
         "file_name": "Lush Fix 4091 1.2 2026-11-26T07-58Z AeW3TdCT8.zip",
         "detected_file_extension": "zip",
@@ -658344,12 +658344,40 @@
         "size_in_bytes": 18795,
         "changelog_html": "- Updated for the Forsaken patch.\n- New rain texture, minor tweaks to sky during storms, improved rain visibility.",
         "content_preview_link": "https://mod-file-manifests.nexusmods.com/57/9a/3b/579a3b10-a734-459a-941e-7a2746857d3e"
+      },
+      {
+        "id": [
+          51069,
+          1634
+        ],
+        "uid": 7017976612733,
+        "file_id": 51069,
+        "name": "Lush Fix",
+        "version": "1.4",
+        "category_id": 1,
+        "category_name": "MAIN",
+        "is_primary": true,
+        "size": 20,
+        "file_name": "Lush Fix 4091 1.4 2026-12-15T11-53Z AeW3TdCd6.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1797335606,
+        "uploaded_time": "2026-12-15T11:53:26.000+00:00",
+        "mod_version": "1.4",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/7bf44bffe0b9743aba54356fa4c3239736ec22864a38c0e4fa25ffa8df682c8f",
+        "description": "1.4",
+        "size_kb": 20,
+        "size_in_bytes": 21256,
+        "changelog_html": "Lush Fix will now remove the mist from floating island biomes (Humid weather only. Dust and Swamp weather will still have its vfx)",
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/a7/81/29/a78129b0-4960-4bb6-87e3-9541b5bb7754"
       }
     ],
     "changelogs": {
       "1.2": [
         "- Updated for the Forsaken patch.",
         "- New rain texture, minor tweaks to sky during storms, improved rain visibility."
+      ],
+      "1.4": [
+        "Lush Fix will now remove the mist from floating island biomes (Humid weather only. Dust and Swamp weather will still have its vfx)"
       ]
     }
   },
@@ -723998,7 +724026,7 @@
     "author": "Camij",
     "updated_timestamp": 1797102544,
     "created_timestamp": 1797102544,
-    "description": "[size=4][b]Description[/b][/size]\n<br />[color=#D4D4D8][size=3]Improve your equipment and ships even more with upgrades beyond S class. These are powerful upgrades, they can be overpowered especially if combined with a mod that removes tech limits.[/size][/color]\n<br />\n<br />[color=#D4D4D8][size=3]Improve your:[/size][/color]\n<br />[color=#D4D4D8][size=3]- Ships [/size][/color]\n<br />[color=#D4D4D8][size=3]- Multi-tool[/size][/color]\n<br />[color=#D4D4D8][size=3]- Exocraft[/size][/color]\n<br />[color=#D4D4D8][size=3]- Freighters [/size][/color]\n<br />[color=#D4D4D8][size=3]- Suit [/size][/color]\n<br />\n<br />[size=4][b]Installation instructions[/b][/size]\n<br />[color=#D4D4D8]Extract the zip into your \"No Man's Sky\" game folder (the one that holds GAMEDATA and Binaries). You get:\n<br />    GAMEDATA/MODS/Camij-SPlus-Upgrades/      the modules (data mod)\n<br />    Binaries/xinput9_1_0.dll                small loader for native mods (next to NMS.exe)\n<br />    Binaries/NMSMods/TechStats.dll + .ini    draws the S+ class badge[/color]\n<br />\n<br />Linux / Steam Deck (Proton) only: in Steam, No Man's Sky &gt; Properties &gt; Launch Options, set\n<br />    WINEDLLOVERRIDES=\"xinput9_1_0=n,b\" %command%\n<br />Without it Proton uses its own xinput9_1_0.dll and TechStats.dll is not loaded. Windows needs nothing extra.\n<br />\n<br />[size=4][b]Requirements[/b][/size]\n<br />",
+    "description": "[size=4][b]Description[/b][/size]\n<br />[color=#D4D4D8][size=3]Improve your equipment and ships even more with upgrades beyond S class. These are powerful upgrades, they can be overpowered especially if combined with a mod that removes tech limits. The item recipes are in the anomaly and need to be bought from the different tech vendors. Then crafting happens in your inventory.[/size][/color]\n<br />\n<br />[color=#D4D4D8][size=3]Improve your:[/size][/color]\n<br />[color=#D4D4D8][size=3]- Ships [/size][/color]\n<br />[color=#D4D4D8][size=3]- Multi-tool[/size][/color]\n<br />[color=#D4D4D8][size=3]- Exocraft[/size][/color]\n<br />[color=#D4D4D8][size=3]- Freighters [/size][/color]\n<br />[color=#D4D4D8][size=3]- Suit [/size][/color]\n<br />\n<br />[size=4][b]Installation instructions[/b][/size]\n<br />[color=#D4D4D8]Extract the zip into your \"No Man's Sky\" game folder (the one that holds GAMEDATA and Binaries). You get:\n<br />    GAMEDATA/MODS/Camij-SPlus-Upgrades/      the modules (data mod)\n<br />    Binaries/xinput9_1_0.dll                small loader for native mods (next to NMS.exe)\n<br />    Binaries/NMSMods/TechStats.dll + .ini    draws the S+ class badge[/color]\n<br />\n<br />Linux / Steam Deck (Proton) only: in Steam, No Man's Sky &gt; Properties &gt; Launch Options, set\n<br />    WINEDLLOVERRIDES=\"xinput9_1_0=n,b\" %command%\n<br />Without it Proton uses its own xinput9_1_0.dll and TechStats.dll is not loaded. Windows needs nothing extra.\n<br />\n<br />[size=4][b]Requirements[/b][/size]\n<br />",
     "state": "normal",
     "warningMessage": "",
     "files": [
