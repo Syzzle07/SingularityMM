@@ -412940,14 +412940,14 @@
   },
   {
     "mod_id": 2361,
-    "name": "Better Deposit Colors 2.9",
+    "name": "Better Deposit Colors 3.0",
     "summary": "Makes deposit colors more distinct from each other",
-    "version": "2.9",
+    "version": "3.0",
     "picture_url": "https://staticdelivery.nexusmods.com/mods/1634/images/2361/2361-1657206697-2143752999.jpeg",
     "author": "Lo2k",
-    "updated_timestamp": 1789066786,
+    "updated_timestamp": 1797530435,
     "created_timestamp": 1657207092,
-    "description": "That's a long time I seek NMS files to create this mod but it's finaly here.\n<br />\n<br />What it does is basicaly :\n<br />- changing deposit colors to make them closer to the substance they are made of\n<br />- changing flying debris to match deposit colors\n<br />\n<br />Hopefully it will be easier to know you are approching a gold deposit and not a uranium one (for example).\n<br />\n<br />To make things easier, I posted a full list of vanilla and modded colors for both main deposit colors and flying debris ones.\n<br />Note anyway that due to the heavy ambient color used for each planet, these colors might greatly vary from their true color !\n<br />\n<br />Enjoy\n<br />\n<br />\n<br />Optional mods :\n<br />- Improves mining effect with [url=https://www.nexusmods.com/nomanssky/mods/1187][color=#ffd966]Fractured Mining[/color][/url]\n<br />\n<br />\n<br />[color=#ffd966]New : v2.9 has been updated for 7.0 Cosmos game version.[/color]\n<br />\n<br />[size=2]Compatibility :[/size][size=3] [/size]\n<br />[url=https://www.nexusmods.com/nomanssky/mods/880][color=#ffd966]- [u]CHECK IF THIS MOD IS COMPATIBLE WITH LATEST GAME VERSION[/u][/color][/url]\n<br />[url=https://www.nexusmods.com/nomanssky/articles/85][color=#f6b26b]- [u]CHECK IF THIS MOD NEEDS TO BE MERGED WITH ANOTHER OF MY MODS[/u][/color][/url]",
+    "description": "That's a long time I seek NMS files to create this mod but it's finaly here.\n<br />\n<br />What it does is basicaly :\n<br />- changing deposit colors to make them closer to the substance they are made of\n<br />- changing flying debris to match deposit colors\n<br />\n<br />Hopefully it will be easier to know you are approching a gold deposit and not a uranium one (for example).\n<br />\n<br />To make things easier, I posted a full list of vanilla and modded colors for both main deposit colors and flying debris ones.\n<br />Note anyway that due to the heavy ambient color used for each planet, these colors might greatly vary from their true color !\n<br />\n<br />Enjoy\n<br />\n<br />\n<br />Optional mods :\n<br />- Improves mining effect with [url=https://www.nexusmods.com/nomanssky/mods/1187][color=#ffd966]Fractured Mining[/color][/url]\n<br />\n<br />\n<br />[color=#ffd966]New : v3.0 fixes Uranium debris color (thanks Philomelus)[/color]\n<br />\n<br />[size=2]Compatibility :[/size][size=3] [/size]\n<br />[url=https://www.nexusmods.com/nomanssky/mods/880][color=#ffd966]- [u]CHECK IF THIS MOD IS COMPATIBLE WITH LATEST GAME VERSION[/u][/color][/url]\n<br />[url=https://www.nexusmods.com/nomanssky/articles/85][color=#f6b26b]- [u]CHECK IF THIS MOD NEEDS TO BE MERGED WITH ANOTHER OF MY MODS[/u][/color][/url]",
     "state": "normal",
     "warningMessage": "",
     "files": [
@@ -412974,7 +412974,7 @@
         "size_kb": 349,
         "size_in_bytes": 357200,
         "changelog_html": null,
-        "content_preview_link": "https://file-metadata.nexusmods.com/file/nexus-files-s3-meta/1634/2361/Better Deposit Colors-2361-1-0-1657207080.zip.json"
+        "content_preview_link": "https://file-metadata.nexusmods.com/file/production-nexus-files-s3-meta/1634/2361/Better Deposit Colors-2361-1-0-1657207080.zip.json"
       },
       {
         "id": [
@@ -412999,7 +412999,7 @@
         "size_kb": 401,
         "size_in_bytes": 410566,
         "changelog_html": null,
-        "content_preview_link": "https://file-metadata.nexusmods.com/file/nexus-files-s3-meta/1634/2361/Better Deposit Colors 1.1-2361-1-1-1657310798.zip.json"
+        "content_preview_link": "https://file-metadata.nexusmods.com/file/production-nexus-files-s3-meta/1634/2361/Better Deposit Colors 1.1-2361-1-1-1657310798.zip.json"
       },
       {
         "id": [
@@ -413024,7 +413024,7 @@
         "size_kb": 401,
         "size_in_bytes": 410815,
         "changelog_html": null,
-        "content_preview_link": "https://file-metadata.nexusmods.com/file/nexus-files-s3-meta/1634/2361/Better Deposit Colors 1.2-2361-1-2-1665297498.zip.json"
+        "content_preview_link": "https://file-metadata.nexusmods.com/file/production-nexus-files-s3-meta/1634/2361/Better Deposit Colors 1.2-2361-1-2-1665297498.zip.json"
       },
       {
         "id": [
@@ -413049,7 +413049,7 @@
         "size_kb": 194,
         "size_in_bytes": 198903,
         "changelog_html": null,
-        "content_preview_link": "https://file-metadata.nexusmods.com/file/nexus-files-s3-meta/1634/2361/Better Deposit Colors 1.3-2361-1-3-1680809088.zip.json"
+        "content_preview_link": "https://file-metadata.nexusmods.com/file/production-nexus-files-s3-meta/1634/2361/Better Deposit Colors 1.3-2361-1-3-1680809088.zip.json"
       },
       {
         "id": [
@@ -413074,7 +413074,7 @@
         "size_kb": 376,
         "size_in_bytes": 385359,
         "changelog_html": null,
-        "content_preview_link": "https://file-metadata.nexusmods.com/file/nexus-files-s3-meta/1634/2361/Better Deposit Colors 1.3-2361-1-3-1680942605.zip.json"
+        "content_preview_link": "https://file-metadata.nexusmods.com/file/production-nexus-files-s3-meta/1634/2361/Better Deposit Colors 1.3-2361-1-3-1680942605.zip.json"
       },
       {
         "id": [
@@ -413099,7 +413099,7 @@
         "size_kb": 401,
         "size_in_bytes": 411032,
         "changelog_html": null,
-        "content_preview_link": "https://file-metadata.nexusmods.com/file/nexus-files-s3-meta/1634/2361/Better Deposit Colors 1.4-2361-1-4-1685719536.zip.json"
+        "content_preview_link": "https://file-metadata.nexusmods.com/file/production-nexus-files-s3-meta/1634/2361/Better Deposit Colors 1.4-2361-1-4-1685719536.zip.json"
       },
       {
         "id": [
@@ -413124,7 +413124,7 @@
         "size_kb": 403,
         "size_in_bytes": 413025,
         "changelog_html": null,
-        "content_preview_link": "https://file-metadata.nexusmods.com/file/nexus-files-s3-meta/1634/2361/Better Deposit Colors 1.5-2361-1-5-1693036079.zip.json"
+        "content_preview_link": "https://file-metadata.nexusmods.com/file/production-nexus-files-s3-meta/1634/2361/Better Deposit Colors 1.5-2361-1-5-1693036079.zip.json"
       },
       {
         "id": [
@@ -413149,7 +413149,7 @@
         "size_kb": 404,
         "size_in_bytes": 414197,
         "changelog_html": null,
-        "content_preview_link": "https://file-metadata.nexusmods.com/file/nexus-files-s3-meta/1634/2361/Better Deposit Colors 1.5-2361-1-5-1693060018.zip.json"
+        "content_preview_link": "https://file-metadata.nexusmods.com/file/production-nexus-files-s3-meta/1634/2361/Better Deposit Colors 1.5-2361-1-5-1693060018.zip.json"
       },
       {
         "id": [
@@ -413174,7 +413174,7 @@
         "size_kb": 367,
         "size_in_bytes": 375481,
         "changelog_html": null,
-        "content_preview_link": "https://file-metadata.nexusmods.com/file/nexus-files-s3-meta/1634/2361/Better Deposit Colors 1.6-2361-1-6-1708378705.zip.json"
+        "content_preview_link": "https://file-metadata.nexusmods.com/file/production-nexus-files-s3-meta/1634/2361/Better Deposit Colors 1.6-2361-1-6-1708378705.zip.json"
       },
       {
         "id": [
@@ -413199,7 +413199,7 @@
         "size_kb": 367,
         "size_in_bytes": 375660,
         "changelog_html": null,
-        "content_preview_link": "https://file-metadata.nexusmods.com/file/nexus-files-s3-meta/1634/2361/Better Deposit Colors 1.7-2361-1-7-1714668430.zip.json"
+        "content_preview_link": "https://file-metadata.nexusmods.com/file/production-nexus-files-s3-meta/1634/2361/Better Deposit Colors 1.7-2361-1-7-1714668430.zip.json"
       },
       {
         "id": [
@@ -413224,7 +413224,7 @@
         "size_kb": 367,
         "size_in_bytes": 375656,
         "changelog_html": null,
-        "content_preview_link": "https://file-metadata.nexusmods.com/file/nexus-files-s3-meta/1634/2361/Better Deposit Colors 1.8-2361-1-8-1717175076.zip.json"
+        "content_preview_link": "https://file-metadata.nexusmods.com/file/production-nexus-files-s3-meta/1634/2361/Better Deposit Colors 1.8-2361-1-8-1717175076.zip.json"
       },
       {
         "id": [
@@ -413249,7 +413249,7 @@
         "size_kb": 367,
         "size_in_bytes": 376203,
         "changelog_html": null,
-        "content_preview_link": "https://file-metadata.nexusmods.com/file/nexus-files-s3-meta/1634/2361/Better Deposit Colors 1.9-2361-1-9-1721502111.zip.json"
+        "content_preview_link": "https://file-metadata.nexusmods.com/file/production-nexus-files-s3-meta/1634/2361/Better Deposit Colors 1.9-2361-1-9-1721502111.zip.json"
       },
       {
         "id": [
@@ -413274,7 +413274,7 @@
         "size_kb": 367,
         "size_in_bytes": 376197,
         "changelog_html": null,
-        "content_preview_link": "https://file-metadata.nexusmods.com/file/nexus-files-s3-meta/1634/2361/Better Deposit Colors 2.0-2361-2-0-1725801765.zip.json"
+        "content_preview_link": "https://file-metadata.nexusmods.com/file/production-nexus-files-s3-meta/1634/2361/Better Deposit Colors 2.0-2361-2-0-1725801765.zip.json"
       },
       {
         "id": [
@@ -413299,7 +413299,7 @@
         "size_kb": 367,
         "size_in_bytes": 376261,
         "changelog_html": null,
-        "content_preview_link": "https://file-metadata.nexusmods.com/file/nexus-files-s3-meta/1634/2361/Better Deposit Colors 2.1-2361-2-1-1729948435.zip.json"
+        "content_preview_link": "https://file-metadata.nexusmods.com/file/production-nexus-files-s3-meta/1634/2361/Better Deposit Colors 2.1-2361-2-1-1729948435.zip.json"
       },
       {
         "id": [
@@ -413324,7 +413324,7 @@
         "size_kb": 367,
         "size_in_bytes": 376269,
         "changelog_html": null,
-        "content_preview_link": "https://file-metadata.nexusmods.com/file/nexus-files-s3-meta/1634/2361/Better Deposit Colors 2.2-2361-2-2-1730384318.zip.json"
+        "content_preview_link": "https://file-metadata.nexusmods.com/file/production-nexus-files-s3-meta/1634/2361/Better Deposit Colors 2.2-2361-2-2-1730384318.zip.json"
       },
       {
         "id": [
@@ -413349,7 +413349,7 @@
         "size_kb": 11,
         "size_in_bytes": 10769,
         "changelog_html": null,
-        "content_preview_link": "https://file-metadata.nexusmods.com/file/nexus-files-s3-meta/1634/2361/Better Deposit Colors 2.3-2361-2-3-1738784846.zip.json"
+        "content_preview_link": "https://file-metadata.nexusmods.com/file/production-nexus-files-s3-meta/1634/2361/Better Deposit Colors 2.3-2361-2-3-1738784846.zip.json"
       },
       {
         "id": [
@@ -413374,7 +413374,7 @@
         "size_kb": 424,
         "size_in_bytes": 434039,
         "changelog_html": null,
-        "content_preview_link": "https://file-metadata.nexusmods.com/file/nexus-files-s3-meta/1634/2361/Better Deposit Colors 2.4-2361-2-4-1739297965.zip.json"
+        "content_preview_link": "https://file-metadata.nexusmods.com/file/production-nexus-files-s3-meta/1634/2361/Better Deposit Colors 2.4-2361-2-4-1739297965.zip.json"
       },
       {
         "id": [
@@ -413399,7 +413399,7 @@
         "size_kb": 424,
         "size_in_bytes": 434039,
         "changelog_html": null,
-        "content_preview_link": "https://file-metadata.nexusmods.com/file/nexus-files-s3-meta/1634/2361/Better Deposit Colors 2.4-2361-2-4-1739298024.zip.json"
+        "content_preview_link": "https://file-metadata.nexusmods.com/file/production-nexus-files-s3-meta/1634/2361/Better Deposit Colors 2.4-2361-2-4-1739298024.zip.json"
       },
       {
         "id": [
@@ -413424,7 +413424,7 @@
         "size_kb": 417,
         "size_in_bytes": 427266,
         "changelog_html": null,
-        "content_preview_link": "https://file-metadata.nexusmods.com/file/nexus-files-s3-meta/1634/2361/Better Deposit Colors 2.4B-2361-2-4B-1739306650.zip.json"
+        "content_preview_link": "https://file-metadata.nexusmods.com/file/production-nexus-files-s3-meta/1634/2361/Better Deposit Colors 2.4B-2361-2-4B-1739306650.zip.json"
       },
       {
         "id": [
@@ -413449,7 +413449,7 @@
         "size_kb": 417,
         "size_in_bytes": 427271,
         "changelog_html": null,
-        "content_preview_link": "https://file-metadata.nexusmods.com/file/nexus-files-s3-meta/1634/2361/Better Deposit Colors 2.4B-2361-2-4B-1739306955.zip.json"
+        "content_preview_link": "https://file-metadata.nexusmods.com/file/production-nexus-files-s3-meta/1634/2361/Better Deposit Colors 2.4B-2361-2-4B-1739306955.zip.json"
       },
       {
         "id": [
@@ -413474,7 +413474,7 @@
         "size_kb": 417,
         "size_in_bytes": 427300,
         "changelog_html": null,
-        "content_preview_link": "https://file-metadata.nexusmods.com/file/nexus-files-s3-meta/1634/2361/Better Deposit Colors 2.4B-2361-2-4B-1739307387.zip.json"
+        "content_preview_link": "https://file-metadata.nexusmods.com/file/production-nexus-files-s3-meta/1634/2361/Better Deposit Colors 2.4B-2361-2-4B-1739307387.zip.json"
       },
       {
         "id": [
@@ -413499,7 +413499,7 @@
         "size_kb": 223,
         "size_in_bytes": 228826,
         "changelog_html": null,
-        "content_preview_link": "https://file-metadata.nexusmods.com/file/nexus-files-s3-meta/1634/2361/Better Deposit Colors 2.5-2361-2-5-1741633220.zip.json"
+        "content_preview_link": "https://file-metadata.nexusmods.com/file/production-nexus-files-s3-meta/1634/2361/Better Deposit Colors 2.5-2361-2-5-1741633220.zip.json"
       },
       {
         "id": [
@@ -413524,7 +413524,7 @@
         "size_kb": 224,
         "size_in_bytes": 229595,
         "changelog_html": null,
-        "content_preview_link": "https://file-metadata.nexusmods.com/file/nexus-files-s3-meta/1634/2361/Better Deposit Colors 2.6-2361-2-6-1749308762.zip.json"
+        "content_preview_link": "https://file-metadata.nexusmods.com/file/production-nexus-files-s3-meta/1634/2361/Better Deposit Colors 2.6-2361-2-6-1749308762.zip.json"
       },
       {
         "id": [
@@ -413549,7 +413549,7 @@
         "size_kb": 224,
         "size_in_bytes": 228982,
         "changelog_html": null,
-        "content_preview_link": "https://file-metadata.nexusmods.com/file/nexus-files-s3-meta/1634/2361/Better Deposit Colors 2.7-2361-2-7-1771512658.zip.json"
+        "content_preview_link": "https://file-metadata.nexusmods.com/file/production-nexus-files-s3-meta/1634/2361/Better Deposit Colors 2.7-2361-2-7-1771512658.zip.json"
       },
       {
         "id": [
@@ -413574,7 +413574,7 @@
         "size_kb": 224,
         "size_in_bytes": 229649,
         "changelog_html": null,
-        "content_preview_link": "https://file-metadata.nexusmods.com/file/nexus-files-s3-meta/1634/2361/Better Deposit Colors 2.8-2361-2-8-1775978824.zip.json"
+        "content_preview_link": "https://file-metadata.nexusmods.com/file/production-nexus-files-s3-meta/1634/2361/Better Deposit Colors 2.8-2361-2-8-1775978824.zip.json"
       },
       {
         "id": [
@@ -413585,8 +413585,8 @@
         "file_id": 48035,
         "name": "Better Deposit Colors 2.9",
         "version": "2.9",
-        "category_id": 1,
-        "category_name": "MAIN",
+        "category_id": 7,
+        "category_name": "ARCHIVED",
         "is_primary": false,
         "size": 226,
         "file_name": "Better Deposit Colors 2.9 2361 2.9 2026-09-10T18-59Z xDwj9UAeU.zip",
@@ -413599,7 +413599,32 @@
         "size_kb": 226,
         "size_in_bytes": 232309,
         "changelog_html": null,
-        "content_preview_link": "https://file-metadata.nexusmods.com/file/nexus-files-s3-meta/1634/2361/53/4b/da/534bda26-961d-43a1-86a0-1d303dafe1f3.json"
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/53/4b/da/534bda26-961d-43a1-86a0-1d303dafe1f3"
+      },
+      {
+        "id": [
+          51074,
+          1634
+        ],
+        "uid": 7017976612738,
+        "file_id": 51074,
+        "name": "Better Deposit Colors 3.0",
+        "version": "3.0",
+        "category_id": 1,
+        "category_name": "MAIN",
+        "is_primary": false,
+        "size": 226,
+        "file_name": "Better Deposit Colors 3.0 2361 3.0 2026-12-17T18-00Z vlBhwFQFc.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1797530435,
+        "uploaded_time": "2026-12-17T18:00:35.000+00:00",
+        "mod_version": "3.0",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/6217f62f2836b1d2773a673d40dd08c93bca8b2bb41738e4433c20bc0df430dc",
+        "description": "Improves colors of resource deposits. Includes a .lua file and installation notes.",
+        "size_kb": 226,
+        "size_in_bytes": 232328,
+        "changelog_html": null,
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/1f/cf/50/1fcf500c-f162-444c-b00d-973686209303"
       }
     ],
     "changelogs": {}
