@@ -10678,5 +10678,95 @@
         "id": "4896",
         "state": "normal",
         "warningMessage": ""
+    },
+    {
+        "name": "Harvest All Freighter Plants",
+        "id": "4897",
+        "state": "normal",
+        "warningMessage": ""
+    },
+    {
+        "name": "GA Cockpit Motion",
+        "id": "4898",
+        "state": "normal",
+        "warningMessage": ""
+    },
+    {
+        "name": "Pocket Base - Experimental Base Relocator",
+        "id": "4899",
+        "state": "normal",
+        "warningMessage": ""
+    },
+    {
+        "name": "Proximity Gravity - Gravity Where It Needs to Be",
+        "id": "4900",
+        "state": "normal",
+        "warningMessage": ""
+    },
+    {
+        "name": "Plumgen 2 - Biome Building App",
+        "id": "4901",
+        "state": "normal",
+        "warningMessage": ""
+    },
+    {
+        "name": "No Man's Sky DSX Triggers and haptics Dualsense",
+        "id": "4903",
+        "state": "normal",
+        "warningMessage": ""
+    },
+    {
+        "name": "MS-1 Ussayurus - Ultimate Starter Freighter",
+        "id": "4905",
+        "state": "normal",
+        "warningMessage": ""
+    },
+    {
+        "name": "Somnati's Logic Loader",
+        "id": "4908",
+        "state": "normal",
+        "warningMessage": ""
+    },
+    {
+        "name": "Somnati's Planet Detail",
+        "id": "4909",
+        "state": "normal",
+        "warningMessage": ""
+    },
+    {
+        "name": "Somnati's Planet Pallet",
+        "id": "4907",
+        "state": "normal",
+        "warningMessage": ""
+    },
+    {
+        "name": "Somnati's Visor Effect",
+        "id": "4910",
+        "state": "normal",
+        "warningMessage": ""
+    },
+    {
+        "name": "Somnati's HUD Tweaks",
+        "id": "4911",
+        "state": "normal",
+        "warningMessage": ""
+    },
+    {
+        "name": "Somnati's Dark UI",
+        "id": "4912",
+        "state": "normal",
+        "warningMessage": ""
+    },
+    {
+        "name": "Custom Crate Colors",
+        "id": "4913",
+        "state": "normal",
+        "warningMessage": ""
+    },
+    {
+        "name": "Realistic Gravity",
+        "id": "4914",
+        "state": "normal",
+        "warningMessage": ""
     }
 ]
