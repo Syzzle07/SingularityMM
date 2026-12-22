@@ -725477,7 +725477,7 @@
     "version": "1",
     "picture_url": "https://staticdelivery.nexusmods.com/mods/1634/images/4907/4907-1797805261-366195283.png",
     "author": "Somnati",
-    "updated_timestamp": 1797806578,
+    "updated_timestamp": 1797900545,
     "created_timestamp": 1797806578,
     "description": "[size=4][b]Description[/b][/size]\n<br />[color=#d4d4d8]I spent quite a bit of time tweaking every color for every biome. most of my focus went towards lush/desert planets but the other biomes got a good amount of love to.\n<br />[/color]\n<br />I want to apologize for only having 1 pic from in-game...my recent pic pass captures mostly in-space planet pics so yeah....i'll fill it out more over time.\n<br />\n<br />[size=4][b]Installation instructions[/b][/size]\n<br />[color=#D4D4D8]1. Download the file and open the zip.\n<br />2. Put the Somnati_LivingColours folder in No Man's Sky&#92;GAMEDATA&#92;MODS\n<br />3. Start the game.\n<br />\n<br />Planets you already visited change color too. Nothing is written to your save.\n<br />\n<br />To remove it, delete the Somnati_LivingColours folder.[/color]\n<br />\n<br />[size=4][b]Main features[/b][/size]\n<br />[color=#D4D4D8]- Every color reworked for every biome\n<br />- All 64 color slots in each palette filled and in use, instead of the few the game normally uses\n<br />- Covers grass, leaves, plants, wood, rock, stone, sand, dirt, caves, water, sky, fog, clouds, space and planet rings\n<br />- Works on planets you already discovered[/color]\n<br />\n<br />[size=4][b]Requirements[/b][/size]\n<br />[color=#D4D4D8]None.\n<br />Recommended: Planet Detail (terrain patterns that show these colors from space).\n<br />\n<br />Conflicts with other mods that replace the biome color palettes (files ending in COLOURPALETTES). Use one or the other.[/color]\n<br />\n<br />[size=4][b]Shout outs[/b][/size]\n<br />[color=#D4D4D8]- Claude AI : built a tool that lets me tweak every color planets use across every biome and package that as a mod.[/color]",
     "state": "normal",
@@ -725507,6 +725507,31 @@
         "size_in_bytes": 705351,
         "changelog_html": null,
         "content_preview_link": "https://mod-file-manifests.nexusmods.com/eb/93/97/eb939773-c5dc-4574-9eca-82d49d51358a"
+      },
+      {
+        "id": [
+          51125,
+          1634
+        ],
+        "uid": 7017976612789,
+        "file_id": 51125,
+        "name": "Somnati Palette Editor",
+        "version": "1.0",
+        "category_id": 3,
+        "category_name": "OPTIONAL",
+        "is_primary": false,
+        "size": 56768,
+        "file_name": "Somnati Palette Editor 4907 1.0 2026-12-22T00-49Z UKXVZq4qG.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1797900545,
+        "uploaded_time": "2026-12-22T00:49:05.000+00:00",
+        "mod_version": "1.0",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/acf4c523f10154ffe193a4cb290d4ad440cbf3ea9bc6f7d568d10adb7b5ebd27",
+        "description": "Desktop editor for Planet Pallet's colours. Edit every biome palette, keep several colour sets, switch between them and share them as .nmscolours files. Apply to game writes the mod files for you. Needs the main file installed.",
+        "size_kb": 56768,
+        "size_in_bytes": 58131147,
+        "changelog_html": null,
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/12/c6/21/12c621c6-619c-4ffd-96a9-12466d71d694"
       }
     ],
     "changelogs": {}
@@ -725518,7 +725543,7 @@
     "version": "1",
     "picture_url": "https://staticdelivery.nexusmods.com/mods/1634/images/4908/4908-1797806126-117685777.png",
     "author": "Somnati",
-    "updated_timestamp": 1797806215,
+    "updated_timestamp": 1797898075,
     "created_timestamp": 1797806215,
     "description": "[size=4][b]Description[/b][/size]\n<br />[color=#D4D4D8]A small loader for logic mods: mods that change how the game works, not just its files. On its own it changes nothing in the game. Mods that need it say so on their page, for example the optional Mountains From Space file on Planet Detail.\n<br />\n<br />It only loads a mod on a game version that mod was checked on. After a game update the game keeps running normally, the mod just waits for an update.\n<br />\n<br />Antivirus: some antivirus programs flag it, because it is an unsigned DLL that hooks the game. It never uses the network and only writes inside its own GAMEDATA&#92;LOGICMODS folder. The zip includes ANTIVIRUS.txt with what to do, and the file's SHA-256 hash in the README.[/color]\n<br />\n<br />[size=4][b]Installation instructions[/b][/size]\n<br />[color=#D4D4D8]Install by hand, not with a mod manager (it does not go in GAMEDATA&#92;MODS).\n<br />\n<br />1. Close the game.\n<br />2. Open your No Man's Sky folder (Steam: right-click No Man's Sky &gt; Manage &gt; Browse local files).\n<br />3. Copy the Binaries and GAMEDATA folders from the zip into it and let Windows merge them.\n<br />\n<br />The game shows its normal mod warning when it starts. That is expected.\n<br />\n<br />To remove it, delete Binaries&#92;winmm.dll and the GAMEDATA&#92;LOGICMODS folder.[/color]\n<br />\n<br />[size=4][b]Main features[/b][/size]\n<br />[color=#D4D4D8]- F7 panel: every mod's status and settings. Esc closes it.\n<br />- Safe mode: hold Shift while the game starts to skip every logic mod once.\n<br />- Switch one mod off by putting a minus in front of its name in GAMEDATA&#92;LOGICMODS&#92;loadorder.txt\n<br />- If the game crashes inside a mod, the next start skips that mod and tells you why.\n<br />- Refuses mods that weren't checked on your game version, so a game update never breaks your game.\n<br />- Never writes to your save and never uses the network.[/color]\n<br />\n<br />[size=4][b]Requirements[/b][/size]\n<br />[color=#D4D4D8]No Man's Sky on Steam for Windows, game version from the December 2, 2026 update (exe build 187408).\n<br />Not tested on Linux / Steam Deck.\n<br />\n<br />Conflicts with other mods or tools that install their own winmm.dll in the Binaries folder.[/color]\n<br />\n<br />[size=4][b]Shout outs[/b][/size]\n<br />[color=#D4D4D8]- Claude AI\n<br />- monkeyman192 and the NMS.py project (function map, MIT licence)\n<br />- MinHook and Dear ImGui[/color]",
     "state": "normal",
@@ -725548,6 +725573,31 @@
         "size_in_bytes": 615621,
         "changelog_html": null,
         "content_preview_link": "https://mod-file-manifests.nexusmods.com/21/fd/79/21fd7953-f284-41ca-b1a8-32dfc6103095"
+      },
+      {
+        "id": [
+          51124,
+          1634
+        ],
+        "uid": 7017976612788,
+        "file_id": 51124,
+        "name": "Somnati Logic Loader - winhttp version",
+        "version": "0.3.2",
+        "category_id": 3,
+        "category_name": "OPTIONAL",
+        "is_primary": false,
+        "size": 600,
+        "file_name": "Somnati Logic Loader - winhttp version 4908 0.3.2 2026-12-22T00-07Z bqtarIPIV.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1797898075,
+        "uploaded_time": "2026-12-22T00:07:55.000+00:00",
+        "mod_version": "0.3.2",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/df770ede7aa6a567a7d6b4fd2fed7d9a1aa94724f6c24eb7c162a249bac261cd",
+        "description": "Same loader as the main file, but it installs as winhttp.dll instead of winmm.dll. Only use this if another mod already has its own winmm.dll. Install one version, not both.",
+        "size_kb": 600,
+        "size_in_bytes": 615001,
+        "changelog_html": null,
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/29/d6/5c/29d65cec-5738-417c-b41f-f45a0aa79c70"
       }
     ],
     "changelogs": {}
