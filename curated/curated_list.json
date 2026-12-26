@@ -725609,7 +725609,7 @@
     "version": "1",
     "picture_url": "https://staticdelivery.nexusmods.com/mods/1634/images/4907/4907-1797805261-366195283.png",
     "author": "Somnati",
-    "updated_timestamp": 1797900545,
+    "updated_timestamp": 1798260881,
     "created_timestamp": 1797806578,
     "description": "[size=4][b]Description[/b][/size]\n<br />[color=#d4d4d8]I spent quite a bit of time tweaking every color for every biome. most of my focus went towards lush/desert planets but the other biomes got a good amount of love to.\n<br />[/color]\n<br />I want to apologize for only having 1 pic from in-game...my recent pic pass captures mostly in-space planet pics so yeah....i'll fill it out more over time.\n<br />\n<br />[size=4][b]Installation instructions[/b][/size]\n<br />[color=#D4D4D8]1. Download the file and open the zip.\n<br />2. Put the Somnati_LivingColours folder in No Man's Sky&#92;GAMEDATA&#92;MODS\n<br />3. Start the game.\n<br />\n<br />Planets you already visited change color too. Nothing is written to your save.\n<br />\n<br />To remove it, delete the Somnati_LivingColours folder.[/color]\n<br />\n<br />[size=4][b]Main features[/b][/size]\n<br />[color=#D4D4D8]- Every color reworked for every biome\n<br />- All 64 color slots in each palette filled and in use, instead of the few the game normally uses\n<br />- Covers grass, leaves, plants, wood, rock, stone, sand, dirt, caves, water, sky, fog, clouds, space and planet rings\n<br />- Works on planets you already discovered[/color]\n<br />\n<br />[size=4][b]Requirements[/b][/size]\n<br />[color=#D4D4D8]None.\n<br />Recommended: Planet Detail (terrain patterns that show these colors from space).\n<br />\n<br />Conflicts with other mods that replace the biome color palettes (files ending in COLOURPALETTES). Use one or the other.[/color]\n<br />\n<br />[size=4][b]Shout outs[/b][/size]\n<br />[color=#D4D4D8]- Claude AI : built a tool that lets me tweak every color planets use across every biome and package that as a mod.[/color]",
     "state": "normal",
@@ -725649,8 +725649,8 @@
         "file_id": 51125,
         "name": "Somnati Palette Editor",
         "version": "1.0",
-        "category_id": 3,
-        "category_name": "OPTIONAL",
+        "category_id": 7,
+        "category_name": "ARCHIVED",
         "is_primary": false,
         "size": 56768,
         "file_name": "Somnati Palette Editor 4907 1.0 2026-12-22T00-49Z UKXVZq4qG.zip",
@@ -725664,6 +725664,31 @@
         "size_in_bytes": 58131147,
         "changelog_html": null,
         "content_preview_link": "https://mod-file-manifests.nexusmods.com/12/c6/21/12c621c6-619c-4ffd-96a9-12466d71d694"
+      },
+      {
+        "id": [
+          51146,
+          1634
+        ],
+        "uid": 7017976612810,
+        "file_id": 51146,
+        "name": "Somnati Palette Editor",
+        "version": "1.1",
+        "category_id": 3,
+        "category_name": "OPTIONAL",
+        "is_primary": false,
+        "size": 57208,
+        "file_name": "Somnati Palette Editor 4907 1.1 2026-12-26T04-54Z YjQ5seM6e.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1798260881,
+        "uploaded_time": "2026-12-26T04:54:41.000+00:00",
+        "mod_version": "1.1",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/f27c5d60a531a4c912e6e245fd733ae0df710674faf25b4cb2b102a8ee728e7c",
+        "description": "Desktop editor for planet colours. Start from Living Colours or the built-in Vanilla set, edit every biome palette, switch between colour sets and share them as .nmscolours files. Writes the mod files for you. Needs the main file installed.",
+        "size_kb": 57208,
+        "size_in_bytes": 58581361,
+        "changelog_html": null,
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/0f/04/da/0f04dae4-af1d-441e-9d30-035a86c1ab8f"
       }
     ],
     "changelogs": {}
