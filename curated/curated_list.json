@@ -723651,12 +723651,12 @@
     "mod_id": 4874,
     "name": "GhaziAO Core",
     "summary": "GhaziAO Core: the shared native part of GhaziAO's No Man's Sky mods. Does nothing on its own; each mod that needs it switches its own part on.",
-    "version": "1.4.1",
+    "version": "1.4.2",
     "picture_url": "https://staticdelivery.nexusmods.com/mods/1634/images/4874/4874-1796468474-1159951235.png",
     "author": "GhaziAO",
-    "updated_timestamp": 1796999204,
+    "updated_timestamp": 1798356639,
     "created_timestamp": 1796468551,
-    "description": "[center][size=6][b]GhaziAO Core[/b][/size]\n<br />[color=#b9a2a8]The shared native part of GhaziAO's mods. It does nothing on its own.[/color]\n<br />✅ No Man's Sky 7.16 (Steam)  ·  Needs nothing else. Don't combine it with other mods that install a winmm.dll.[/center]\n<br />[line]\n<br />[size=4][b][color=#BE3455]WHAT IT DOES[/color][/b][/size]\n<br />[list]\n<br />[*][b]On its own it changes nothing.[/b] A mod's part only runs when that mod is installed.[/*]\n<br />[*][b]Fails safe.[/b] If a game update changes the code a part needs, that part switches itself off and the game runs vanilla. What it did is written to [font=Courier New]Binaries/GhaziAO.log[/font].[/*]\n<br />[/list][line]\n<br />[size=4][b][color=#BE3455]INSTALL[/color][/b][/size]\n<br />[b]Vortex:[/b] install.\n<br />[b]Manual:[/b] extract [font=Courier New]winmm.dll[/font] into [font=Courier New]Binaries[/font].\n<br />[line]\n<br />[size=4][b][color=#BE3455]UNINSTALL[/color][/b][/size]\n<br />[b]Vortex:[/b] remove GhaziAO Core.\n<br />[b]Manual:[/b] delete [font=Courier New]Binaries/winmm.dll[/font] and [font=Courier New]Binaries/GhaziAO.log[/font].\n<br />",
+    "description": "[center][size=6][b]GhaziAO Core[/b][/size]\n<br />[color=#b9a2a8]The shared native part of GhaziAO's mods. It does nothing on its own.[/color]\n<br />✅ No Man's Sky 7.16 (Steam)  ·  Needs nothing else. Don't combine it with other mods that install a winmm.dll.[/center]\n<br />[line]\n<br />[size=4][b][color=#BE3455]WHAT IT DOES[/color][/b][/size]\n<br />[list]\n<br />[*][b]On its own it changes nothing.[/b] A mod's part only runs when that mod is installed.[/*]\n<br />[*]For Clear HUD 1.1 it shows the cracked, dark and rose-lit technology slots.[/*]\n<br />[*][b]Fails safe.[/b] If a game update changes the code a part needs, that part switches itself off and the game runs vanilla. What it did is written to [font=Courier New]Binaries/GhaziAO.log[/font].[/*]\n<br />[/list][line]\n<br />[size=4][b][color=#BE3455]INSTALL[/color][/b][/size]\n<br />[b]Vortex:[/b] install.\n<br />[b]Manual:[/b] extract [font=Courier New]winmm.dll[/font] into [font=Courier New]Binaries[/font].\n<br />[line]\n<br />[size=4][b][color=#BE3455]UNINSTALL[/color][/b][/size]\n<br />[b]Vortex:[/b] remove GhaziAO Core.\n<br />[b]Manual:[/b] delete [font=Courier New]Binaries/winmm.dll[/font] and [font=Courier New]Binaries/GhaziAO.log[/font].\n<br />",
     "state": "normal",
     "warningMessage": "",
     "files": [
@@ -723769,9 +723769,9 @@
         "file_id": 51038,
         "name": "GhaziAOCore",
         "version": "1.4.1",
-        "category_id": 1,
-        "category_name": "MAIN",
-        "is_primary": true,
+        "category_id": 4,
+        "category_name": "OLD_VERSION",
+        "is_primary": false,
         "size": 63,
         "file_name": "GhaziAOCore 4874 1.4.1 2026-12-11T14-26Z 8gT07OI4i.zip",
         "detected_file_extension": "zip",
@@ -723784,6 +723784,31 @@
         "size_in_bytes": 64744,
         "changelog_html": "Quick Feet fix: sprinting into water no longer leaves sprint stuck on while swimming (terrain manipulator works underwater again); sprint pauses in water and comes back on land, press sprint in water to cancel it.",
         "content_preview_link": "https://mod-file-manifests.nexusmods.com/ef/7a/ef/ef7aef46-4425-4835-b115-61484a473af8"
+      },
+      {
+        "id": [
+          51154,
+          1634
+        ],
+        "uid": 7017976612818,
+        "file_id": 51154,
+        "name": "GhaziAOCore",
+        "version": "1.4.2",
+        "category_id": 1,
+        "category_name": "MAIN",
+        "is_primary": true,
+        "size": 84,
+        "file_name": "GhaziAOCore 4874 1.4.2 2026-12-27T07-30Z MWrySmzxz.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1798356639,
+        "uploaded_time": "2026-12-27T07:30:39.000+00:00",
+        "mod_version": "1.4.2",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/9f700a0d1b1e1ef718e5cef65ef9242dd5a0b68c633278fd5a9dbc488c1ff150",
+        "description": "Shared native part. Goes in Binaries.",
+        "size_kb": 84,
+        "size_in_bytes": 86041,
+        "changelog_html": "Adds the slot looks for Clear HUD 1.1: cracked glass on broken technology, dark glass on overloaded technology, and a rose light on filled supercharged slots.\nNothing else changed. If you don't use Clear HUD, you don't need this update.",
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/db/97/8c/db978cba-dded-4f1b-bf77-e74ad1acd632"
       }
     ],
     "changelogs": {
@@ -723798,6 +723823,10 @@
       ],
       "1.4.1": [
         "Quick Feet fix: sprinting into water no longer leaves sprint stuck on while swimming (terrain manipulator works underwater again); sprint pauses in water and comes back on land, press sprint in water to cancel it."
+      ],
+      "1.4.2": [
+        "Adds the slot looks for Clear HUD 1.1: cracked glass on broken technology, dark glass on overloaded technology, and a rose light on filled supercharged slots.",
+        "Nothing else changed. If you don't use Clear HUD, you don't need this update."
       ]
     }
   },
@@ -724468,13 +724497,13 @@
   {
     "mod_id": 4886,
     "name": "Clear HUD",
-    "summary": "Clear HUD: full stack and wallet numbers, clearer slots, a smaller cursor, no menu or helmet wobble and no red damage screen.",
-    "version": "1.0.0",
-    "picture_url": "https://staticdelivery.nexusmods.com/mods/1634/images/4886/4886-1797012582-336822182.png",
+    "summary": "Clear HUD: full stack numbers, clearer slots, smaller panels and cursor, no black bars at refiners, and a cracked look for broken technology.",
+    "version": "1.1.0",
+    "picture_url": "https://staticdelivery.nexusmods.com/mods/1634/images/4886/4886-1798356819-43556885.png",
     "author": "GhaziAO",
-    "updated_timestamp": 1797013642,
+    "updated_timestamp": 1798356674,
     "created_timestamp": 1797013642,
-    "description": "[center][size=6][b]Clear HUD[/b][/size]\n<br />[color=#b9a2a8]Full numbers, clearer slots, a smaller cursor and a HUD that holds still.[/color]\n<br />✅ No Man's Sky 7.16 (Steam)  ·  Needs nothing else[/center]\n<br />[line]\n<br />[size=4][b][color=#BE3455]WHAT IT DOES[/color][/b][/size]\n<br />[list]\n<br />[*][b]Full stack counts.[/b] Slots show big counts in full, up to 2,000,000 and beyond, instead of cutting them off. Short counts look as before.[/*]\n<br />[*][b]Room for big wallets.[/b] Units, nanites and quicksilver have room for billions.[/*]\n<br />[*][b]Clearer slots.[/b] Empty slots keep their vanilla colour but stand out more from locked ones, supercharged slots glow red-orange, and the slot shine is a little livelier.[/*]\n<br />[*][b]A smaller cursor,[/b] a bit over half the size, that no longer slows down over buttons.[/*]\n<br />[*][b]No wobble.[/b] Menus no longer slide with the mouse, and the helmet HUD no longer lags, bobs or sways when you move or use the jetpack.[/*]\n<br />[*][b]Smaller item panels.[/b] Item info panels are about a fifth smaller.[/*]\n<br />[*][b]A faster amount picker[/b] for big stacks.[/*]\n<br />[*][b]Bigger item icons[/b] that fill more of their slot, with the thin frame line kept.[/*]\n<br />[*][b]No red damage screen.[/b] No red screen edges, grey-out, hit flash or damage arc when you are hurt or low on health. The health bar and its warning stay.[/*]\n<br />[*][b]Activated metals get their own labels[/b] (Cu+, Cd+, Em+, In+, Qu+).[/*]\n<br />[*][b]Everything else stays vanilla.[/b][/*]\n<br />[/list][b]Settings:[/b] the commented values in the .EXML files in [font=Courier New]GAMEDATA/MODS/ClearHUD/GLOBALS[/font] (vanilla values listed next to each).\n<br />[line]\n<br />[size=4][b][color=#BE3455]INSTALL[/color][/b][/size]\n<br />[b]Vortex:[/b] install with Vortex.\n<br />[b]Manual:[/b] unzip into [font=Courier New]No Man's Sky/GAMEDATA/MODS[/font]\n<br />Other mods that change the same menus or slot images (wallet, panel, cursor or slot mods) replace each other: use one.\n<br />[line]\n<br />[size=4][b][color=#BE3455]UNINSTALL[/color][/b][/size]\n<br />[b]Vortex:[/b] uninstall in Vortex.\n<br />[b]Manual:[/b] delete [font=Courier New]No Man's Sky/GAMEDATA/MODS/ClearHUD[/font]\n<br />",
+    "description": "[size=6]Clear HUD[/size]\n<br />A cleaner screen for No Man's Sky.\n<br />\n<br />[color=#b9a2a8]No Man's Sky 7.16 (Steam). Works on its own. Only cracked, dark and rose-lit technology needs [url=https://www.nexusmods.com/nomanssky/mods/4874]GhaziAO Core[/url].[/color]\n<br />\n<br />\n<br />[size=5][color=#ff5a3c]Full numbers[/color][/size]\n<br />The game cuts off the first digit of a big stack. Now you see all of it.\n<br />\n<br />[center][compare before=https://staticdelivery.nexusmods.com/mods/1634/images/4886/4886-1798356909-1951535059.png width=800]https://staticdelivery.nexusmods.com/mods/1634/images/4886/4886-1798356910-1023534463.png[/compare][/center]\n<br />\n<br />\n<br />[size=5][color=#ff5a3c]No black bars at refiners[/color][/size]\n<br />The Nutrient Processor loses its bar too. New buttons &lt;&lt; and &gt;&gt; set none or the most.\n<br />\n<br />[center][compare before=https://staticdelivery.nexusmods.com/mods/1634/images/4886/4886-1798364269-90084634.png width=800]https://staticdelivery.nexusmods.com/mods/1634/images/4886/4886-1798364296-1009604263.png[/compare][/center]\n<br />\n<br />\n<br />[size=5][color=#ff5a3c]Smaller panels[/color][/size]\n<br />Upgrade pop-ups, with every stat still there.\n<br />\n<br />[center][compare before=https://staticdelivery.nexusmods.com/mods/1634/images/4886/4886-1798364297-109376959.png width=800]https://staticdelivery.nexusmods.com/mods/1634/images/4886/4886-1798364297-1802505028.png[/compare][/center]\n<br />\n<br />\n<br />The part info in the build menu.\n<br />\n<br />[center][compare before=https://staticdelivery.nexusmods.com/mods/1634/images/4886/4886-1798364298-265200956.png width=800]https://staticdelivery.nexusmods.com/mods/1634/images/4886/4886-1798364348-700058862.png[/compare][/center]\n<br />\n<br />\n<br />The recipe box, with every cost still there.\n<br />\n<br />[center][compare before=https://staticdelivery.nexusmods.com/mods/1634/images/4886/4886-1798364348-207929735.png width=800]https://staticdelivery.nexusmods.com/mods/1634/images/4886/4886-1798364349-1418528144.png[/compare][/center]\n<br />\n<br />\n<br />[size=5][color=#ff5a3c]Supercharged slots turn rose[/color][/size]\n<br />Filled or empty, they are easy to spot. On filled ones the rose light needs GhaziAO Core.\n<br />\n<br />[center][compare before=https://staticdelivery.nexusmods.com/mods/1634/images/4886/4886-1798367426-317326504.png width=800]https://staticdelivery.nexusmods.com/mods/1634/images/4886/4886-1798367426-1764540050.png[/compare][/center]\n<br />\n<br />\n<br />[size=5][color=#ff5a3c]Broken technology looks broken[/color][/size]\n<br />Cracked glass instead of a small red sign. Needs GhaziAO Core.\n<br />\n<br />[center][compare before=https://staticdelivery.nexusmods.com/mods/1634/images/4886/4886-1798364349-1807030273.png width=800]https://staticdelivery.nexusmods.com/mods/1634/images/4886/4886-1798364350-28516372.png[/compare][/center]\n<br />\n<br />\n<br />[img]https://staticdelivery.nexusmods.com/mods/1634/images/4886/4886-1798356726-357265555.png[/img]\n<br />\n<br />The health bar and its warning, every stat line and every recipe cost.\n<br />Everything not listed on this page stays vanilla.\n<br />\n<br />\n<br />[size=5][color=#ff5a3c]Install[/color][/size]\n<br />Coming from 1.0? Remove the old version first: in Vortex, or by hand delete the old ClearHUD folder.\n<br />\n<br />Unzip into [font=Courier New]No Man's Sky/GAMEDATA/MODS[/font], or use Vortex (not tested there).\n<br />No MODS folder yet? Make one. The ClearHUD folder sits directly in it, not inside a second ClearHUD folder.\n<br />\n<br />For cracked, dark and rose-lit technology only, add [url=https://www.nexusmods.com/nomanssky/mods/4874]GhaziAO Core[/url] 1.4.2 or newer. By hand, its [font=Courier New]winmm.dll[/font] goes into [font=Courier New]No Man's Sky/Binaries[/font], not into MODS.\n<br />\n<br />Optional file, no pop-up on empty slots: unzip it into MODS after Clear HUD and let it replace the one file in [font=Courier New]ClearHUD/UI[/font]. A click on an empty slot still works.\n<br />\n<br />\n<br />[size=5][color=#ff5a3c]Uninstall[/color][/size]\n<br />Use Vortex, or delete [font=Courier New]No Man's Sky/GAMEDATA/MODS/ClearHUD[/font]. Keep GhaziAO Core if another of my mods uses it.\n<br />\n<br />\n<br />[size=5][color=#ff5a3c]Good to know[/color][/size]\n<br />After a game update, remove Clear HUD until this page names the new version.\n<br />\n<br />Mods that change the same menus, slot images, cursor or messages replace each other. Use one.\n<br />\n<br />Tested on No Man's Sky 7.16, Steam. A few smaller changes have not been seen in the game yet. They are named in the list below.\n<br />\n<br />\n<br />[size=4][color=#ff5a3c]Every change and the small print[/color][/size]\n<br />[spoiler]\n<br />[b]Out[/b]\n<br />Black bars at the Portable, Medium and Large Refiner and the Nutrient Processor. The big menu pages keep their frame.\n<br />The red damage screen and the red arcs that show where a hit came from.\n<br />Small help lines under clear actions, such as Select Part and Pin Details.\n<br />\n<br />[b]Smaller[/b]\n<br />Item info, upgrade pop-ups and the part info in the build menu.\n<br />The recipe box beside a part you are placing, by about a quarter in width.\n<br />The cursor. It also keeps its speed over slots.\n<br />Milestones: two small lines of text instead of a big banner.\n<br />The restore point message and short warnings, such as no ammo.\n<br />Time on screen: the planet name shows at once and leaves after about 3 seconds. The new-discovery box leaves in half the time.\n<br />\n<br />[b]In[/b]\n<br />Full numbers, with slightly smaller digits. The wallet shows billions of units in full too.\n<br />At refiners, &lt;&lt; sets the amount to none, &gt;&gt; to the most one run can take.\n<br />Cracked glass on broken technology, dark glass on overloaded technology (too many upgrades of one kind). Only the look changes. Needs GhaziAO Core. Without it the game's own \"!\" stays.\n<br />Rose supercharged slots with a pale frame, filled or empty. On filled ones the rose light over the item needs GhaziAO Core.\n<br />Bigger item icons, and empty slots that stand out more from locked ones.\n<br />Faster splitting of a big stack in your hand.\n<br />Own labels for activated metals (Cu+, Cd+, Em+, In+, Qu+).\n<br />\n<br />[b]Changed too, but not seen in the game yet[/b]\n<br />No black bars in cutscenes, repairs, fishing, the appearance page and a few base machines. Smaller or shorter settlement, expedition and faction standing messages.\n<br />\n<br />[b]Tested at[/b]\n<br />2560x1600 and 2560x1080. Panels also checked in German, Russian, Japanese, Chinese and Korean.\n<br />Known limit: in Korean, the transfer list can still cut a seven-digit number.\n<br />\n<br />[b]Multiplayer[/b]\n<br />It only changes your own screen. Other players don't need it.\n<br />\n<br />[b]Settings[/b]\n<br />The commented values in the .EXML files in [font=Courier New]GAMEDATA/MODS/ClearHUD[/font].\n<br />\n<br />[b]No cracked, dark or rose-lit slots?[/b]\n<br />Check that GhaziAO Core is 1.4.2 or newer. If it is, send me [font=Courier New]No Man's Sky/Binaries/GhaziAO.log[/font].\n<br />[/spoiler]",
     "state": "normal",
     "warningMessage": "",
     "files": [
@@ -724487,9 +724516,9 @@
         "file_id": 51044,
         "name": "ClearHUD",
         "version": "1.0.0",
-        "category_id": 1,
-        "category_name": "MAIN",
-        "is_primary": true,
+        "category_id": 4,
+        "category_name": "OLD_VERSION",
+        "is_primary": false,
         "size": 52,
         "file_name": "ClearHUD 4886 1.0.0 2026-12-11T18-12Z N2LUkQH51.zip",
         "detected_file_extension": "zip",
@@ -724502,9 +724531,76 @@
         "size_in_bytes": 54218,
         "changelog_html": null,
         "content_preview_link": "https://mod-file-manifests.nexusmods.com/6d/a0/50/6da0502b-7570-4ed0-b5d9-933145378825"
+      },
+      {
+        "id": [
+          51155,
+          1634
+        ],
+        "uid": 7017976612819,
+        "file_id": 51155,
+        "name": "ClearHUD",
+        "version": "1.1.0",
+        "category_id": 1,
+        "category_name": "MAIN",
+        "is_primary": true,
+        "size": 241,
+        "file_name": "ClearHUD 4886 1.1.0 2026-12-27T07-30Z pQZbnWJ0a.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1798356655,
+        "uploaded_time": "2026-12-27T07:30:55.000+00:00",
+        "mod_version": "1.1.0",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/0120f93ce72d924e51f4b9aa44c20e420922005078fda3da7a55bd6556f13230",
+        "description": "Clear HUD. Goes in GAMEDATA/MODS.",
+        "size_kb": 241,
+        "size_in_bytes": 247449,
+        "changelog_html": "Fixed: upgrade stat lines could be cut off or missing in the item panels.\nNew: no black bars at refiners and the Nutrient Processor.\nNew: &lt;&lt; and &gt;&gt; buttons for the amount on refiners and the Nutrient Processor.\nNew: cracked glass on broken technology and dark glass on overloaded technology. Needs GhaziAO Core 1.4.2.\nNew: a smaller recipe box while you place a part.\nNew: shorter planet-name banner and a shorter new-discovery box.\nNew: milestones are a small message instead of a big banner.\nNew: the restore point message and short warnings are a little smaller.\nNew: optional file without the pop-up on empty slots.\nNew, but not seen in the game yet: no black bars in cutscenes, repairs, fishing, the appearance page and a few base machines, and smaller or shorter settlement, expedition and faction standing messages.\nChanged: stack numbers are a little bigger than in 1.0, and still smaller than the game's own.\nChanged: item panels have bigger text than in 1.0, with clear actions on one line.\nChanged: supercharged slots turn rose with a pale frame, filled or empty. The light on filled ones needs GhaziAO Core 1.4.2.\nRemoved: the menu and helmet wobble fix. The HUD sways like in vanilla again.",
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/e3/63/f4/e363f4f8-9e10-40bb-ae2a-43bafaec9af9"
+      },
+      {
+        "id": [
+          51156,
+          1634
+        ],
+        "uid": 7017976612820,
+        "file_id": 51156,
+        "name": "ClearHUD - no pop-up on empty slots",
+        "version": "1.1.0",
+        "category_id": 3,
+        "category_name": "OPTIONAL",
+        "is_primary": false,
+        "size": 0,
+        "file_name": "ClearHUD - no pop-up on empty slots 4886 1.1.0 2026-12-27T07-31Z s60W14SOv.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1798356674,
+        "uploaded_time": "2026-12-27T07:31:14.000+00:00",
+        "mod_version": "1.1.0",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/927e6603efdef6728e974fcfd8e421f974ad0ea20a3a09a8931da5a986f8cf02",
+        "description": "Optional: no pop-up on empty slots. Install Clear HUD first, then let this replace one file in it.",
+        "size_kb": 0,
+        "size_in_bytes": 689,
+        "changelog_html": "Fixed: upgrade stat lines could be cut off or missing in the item panels.\nNew: no black bars at refiners and the Nutrient Processor.\nNew: &lt;&lt; and &gt;&gt; buttons for the amount on refiners and the Nutrient Processor.\nNew: cracked glass on broken technology and dark glass on overloaded technology. Needs GhaziAO Core 1.4.2.\nNew: a smaller recipe box while you place a part.\nNew: shorter planet-name banner and a shorter new-discovery box.\nNew: milestones are a small message instead of a big banner.\nNew: the restore point message and short warnings are a little smaller.\nNew: optional file without the pop-up on empty slots.\nNew, but not seen in the game yet: no black bars in cutscenes, repairs, fishing, the appearance page and a few base machines, and smaller or shorter settlement, expedition and faction standing messages.\nChanged: stack numbers are a little bigger than in 1.0, and still smaller than the game's own.\nChanged: item panels have bigger text than in 1.0, with clear actions on one line.\nChanged: supercharged slots turn rose with a pale frame, filled or empty. The light on filled ones needs GhaziAO Core 1.4.2.\nRemoved: the menu and helmet wobble fix. The HUD sways like in vanilla again.",
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/ea/f5/83/eaf583a5-18ad-4582-87f0-11588ee43803"
       }
     ],
-    "changelogs": {}
+    "changelogs": {
+      "1.1.0": [
+        "Fixed: upgrade stat lines could be cut off or missing in the item panels.",
+        "New: no black bars at refiners and the Nutrient Processor.",
+        "New: &lt;&lt; and &gt;&gt; buttons for the amount on refiners and the Nutrient Processor.",
+        "New: cracked glass on broken technology and dark glass on overloaded technology. Needs GhaziAO Core 1.4.2.",
+        "New: a smaller recipe box while you place a part.",
+        "New: shorter planet-name banner and a shorter new-discovery box.",
+        "New: milestones are a small message instead of a big banner.",
+        "New: the restore point message and short warnings are a little smaller.",
+        "New: optional file without the pop-up on empty slots.",
+        "New, but not seen in the game yet: no black bars in cutscenes, repairs, fishing, the appearance page and a few base machines, and smaller or shorter settlement, expedition and faction standing messages.",
+        "Changed: stack numbers are a little bigger than in 1.0, and still smaller than the game's own.",
+        "Changed: item panels have bigger text than in 1.0, with clear actions on one line.",
+        "Changed: supercharged slots turn rose with a pale frame, filled or empty. The light on filled ones needs GhaziAO Core 1.4.2.",
+        "Removed: the menu and helmet wobble fix. The HUD sways like in vanilla again."
+      ]
+    }
   },
   {
     "mod_id": 4888,
