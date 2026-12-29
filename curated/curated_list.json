@@ -725699,6 +725699,76 @@
     }
   },
   {
+    "mod_id": 4906,
+    "name": "Pet Finder",
+    "summary": "Love finding new fauna all across the galaxy, but you're frustrated by all of the untamable creatures everywhere? Birds, diggers, plows, giant sky snakes? What about the fauna that only spawn in the North or South? If those annoy you as much as they do me, L3 Pet Finder is made FOR YOU. And you can CUSTOMIZE everything to your liking, too.",
+    "version": "7.15",
+    "picture_url": "https://staticdelivery.nexusmods.com/mods/1634/images/4906/4906-1798067350-1391617134.png",
+    "author": "L3Home",
+    "updated_timestamp": 1798070096,
+    "created_timestamp": 1798067857,
+    "description": "[b][size=4][color=#38BDF8]What L3 Pet Finder does[/color][/size][/b]\n<br />This mod makes it easier to find fauna that can be adopted as pets. It prevents those that cannot from spawning. This allows planets to be cleared more easily, but more importantly, the fauna list is reduced to only those creatures of interest to those looking for pets, Xeno fighters, and companions. Planets with no tamable critters will show as empty, so you can move right along.\n<br />\n<br />By default, it is configured to stop the spawning of any creature known and proven to be untamable. All testing was performed by me in version 7.15 of No Man's Sky. If there is some kind I don't know about, it will spawn just to be safe. Let me know if any of these still exist so I can remove them; I opted for showing anything I wasn't 100% certain of to ensure nothing goes missing by mistake.\n<br />\n<br />Please note that there is ONE unidentified creature who will still spawn yet is known to be untamable: a jellyfish-throwing glowing red rock that only inhabits certain types of glitch planets. I'll find that bugger eventually, and remove it.\n<br />\n<br />[b][size=4][color=#38BDF8]Why I made this mod[/color][/size][/b]\n<br />One of my favorite things to do is to find new fauna, especially S-class creatures I can adopt (and maybe share with others if they're good enough). My usual process involves jumping to a new star system, scanning the whole system with my freighter, and then inspecting the planets I've found. Any planet with wildlife is of interest to me, but since I am looking for tamable fauna, I can often be disappointed when I visit just to find that the majority of them are diggers, birds, or fish.\n<br />\n<br />I wanted a way to know how many adoptable fauna species were actually there. I built this mod for that precise purpose. With this mod installed, the fauna count and list no longer contains a single untamable species. I know that all of the \"flying\" types are going to be proto-flyers, butterflies, flying snakes, etc. -- not birds or sky worms. I don't need to sort through all of the fish to see if there's a snail down there. Planets with no tamable species no longer list any fauna, so I can ignore those and safely save the time it would have taken just to be disappointed.\n<br />\n<br />It doesn't CHANGE the fauna at all. They are still the same creatures everyone else will find on that planet. It just removes the ones that you can't adopt. It doesn't change their stats, and it doesn't make it any more likely to find SSS pets. It does make your time more efficient though, so you can spend your time only landing on planets with tamable fauna, only scanning ones that matter.\n<br />\n<br />[b][size=4][color=#38BDF8]Key features[/color][/size][/b]\n<br />Every planet will only spawn and list the fauna of the ground, air, water, and caves if they are a creature you can ultimately tame as a pet. No plows, diggers, moles, birds, sky snakes, nor fish to clutter the area and get in your way.\n<br />\n<br />This is the first mod of its type, where it selectively targets precise creature types, not the metadata lists themselves. Every creature type is controlled by a true/false toggle in the provided LUA files so you can adjust its behavior to suit your own play and preferences.\n<br />\n<br />Instead of removing \"underwater\" or \"cave\" creatures, where you lose the tamable crabs, snails, and underground rodents, this mod targets only the fish, squid, nautilus, etc. that can't be tamed, leaving all of the other tamable water creatures alone!\n<br />\n<br />When you tame a creature, its EGG laying timer is set immediately to about a minute. It will continue to reset to about a minute every time you request an egg, too (just remember to feed them between each). They will also lay eggs in any biome, and not be restricted to the one they were adopted from. Start genetically altering the offspring of any pet immediately! Or clone your favorite over and over until your whole register is filled with its children. You do you.\n<br />\n<br />Fauna no longer spawn only in the North or South. Those few creatures that sometimes were only found in one hemisphere of a planet have stopped being jerks and will now spawn everywhere on a planet (within reason of course). I couldn't do anything about the daytime/nighttime preference though, sorry.\n<br />\n<br />Additional features may be added in the future. I'm always looking for new ways to make zoology expeditions more fun. I enjoy a challenge, not a crapshoot.\n<br />\n<br />[b][size=4][color=#38BDF8]Why are there two folders?[/color][/size][/b]\n<br />There are two folders provided in the ZIP of this mod. The normal version includes all tamable creatures, including those underground.\n<br />\n<br />But, because I hate looking for those, I also include the version I personally use, a variant that removes all cave/underground creatures, even if they could be tamed. For this purpose, there is an extra toggle in my LUA files that completely removes all underground spawns. The \"No Caves\" version has this turned on, while the normal version does not.\n<br />\n<br />Choose either version and drop that folder in. Don't use both unless you like gambling whether you'll get those creatures or not (I don't know which one \"wins\" the competition, honestly).\n<br />\n<br />I don't enjoy when mods have multiple variations as downloads on their page, so I simply include both in one ZIP.\n<br />\n<br />[b][size=4][color=#38BDF8]Why is an image file included?[/color][/size][/b]\n<br />As an added bonus, I decided to share an SSSS grunt I discovered while testing my mod! Not only does it have great stats in general, it even has a fully-maxed combat potential rating. Rather than hold onto it, I decided to celebrate the release of my new mod by including it in the ZIP. Please do not share the image anywhere public; if anyone else wants to find it, have them download the mod themselves to get the glyphs for its location. I feel like that's a small ask for a really great SSSS proto-gek. Did I mention it's 7 meters tall? You're welcome!\n<br />\n<br />[b][size=4][color=#38BDF8]Clearing planets[/color][/size][/b]\n<br />Once you have scanned all of the fauna that have spawned, you will be able to receive the nanites due you for completion. You will ONLY receive the reward for those that spawned and were scanned. If you later uninstall this mod, the reward will still show as already awarded, though you will be able to see and scan the other creatures that had been hidden while it was installed.\n<br />\n<br />If you revisit a planet with untamable creatures after installing this mod, do not be alarmed if some of the creatures now show as \"extinct\" -- that is just the way the game deals with things you've scanned but which do not spawn on the planet anymore. Uninstalling the mod will bring them back without any issue.\n<br />\n<br />[b][size=4][color=#38BDF8]Installing[/color][/size][/b]\n<br />Download and extract the mod or just open the ZIP to copy the folder inside directly. Choose either the regular or the \"No Caves\" version. Copy that folder into the No Man's Sky installation's GAMEDATA/MODS folder. That's it!\n<br />\n<br />[b][size=4][color=#38BDF8]Uninstalling[/color][/size][/b]\n<br />Just remove the L3 Pet Finder (or its \"No Caves\" variant) from your MODS folder. There is no lasting effect, and all of the creatures that didn't spawn before will be available for your scanning pleasure. Just remember, if you accepted the planet-clearing nanite reward after finding all of the tamable fauna with the mod installed, it will still consider it paid out if you remove the mod, even if there's more fauna to find now.\n<br />\n<br />[b][size=4][color=#38BDF8]Customizing[/color][/size][/b]\n<br />Edit the LUA (both files are included in their respective folders) and change any of the true/false values for any creature type you want to see or hide. As these toggles are \"stop the spawns\" (and named things like \"NO_SHRIMP\", etc.), use a \"true\" value to STOP them from spawning and \"false\" to let them show up.\n<br />\n<br />Run that modified LUA file through AMUMSS (see its instructions for details if you have not done this before).\n<br />\n<br />[size=4][b][color=#38BDF8]Compatibility with other mods[/color][/b][/size]\n<br />This is an EXML patch (not an MBIN replacement) and works alongside other mods unless they change the same creature spawn tables. If two mods change the same tables, the last one loaded alphabetically wins. If you use another creature mod, check its load order against this one.\n<br />\n<br />[size=4][b][color=#38BDF8]Credits[/color][/b][/size]\n<br />This mod is original work and belongs to its author (L3). Modification is permitted, republishing is not.\n<br />No Man's Sky is produced by Hello Games.",
+    "state": "normal",
+    "warningMessage": "",
+    "files": [
+      {
+        "id": [
+          51133,
+          1634
+        ],
+        "uid": 7017976612797,
+        "file_id": 51133,
+        "name": "L3 Pet Finder v7.15",
+        "version": "7.15",
+        "category_id": 7,
+        "category_name": "ARCHIVED",
+        "is_primary": false,
+        "size": 2632,
+        "file_name": "L3 Pet Finder v7.15 4906 7.15 2026-12-23T23-17Z n0CrIxcod.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1798067827,
+        "uploaded_time": "2026-12-23T23:17:07.000+00:00",
+        "mod_version": "7.15",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/fa311def3a8ff268b971236ba9176902c286325bd8f7c42b0c27fb94a533de27",
+        "description": "",
+        "size_kb": 2632,
+        "size_in_bytes": 2695927,
+        "changelog_html": null,
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/ab/4f/18/ab4f18cd-2b17-4b78-957b-b281ce68e666"
+      },
+      {
+        "id": [
+          51134,
+          1634
+        ],
+        "uid": 7017976612798,
+        "file_id": 51134,
+        "name": "L3 Pet Finder v7.15a",
+        "version": "7.15a",
+        "category_id": 1,
+        "category_name": "MAIN",
+        "is_primary": true,
+        "size": 2610,
+        "file_name": "L3 Pet Finder v7.15a 4906 7.15a 2026-12-23T23-54Z 9Lg6VZ1MQ.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1798070096,
+        "uploaded_time": "2026-12-23T23:54:56.000+00:00",
+        "mod_version": "7.15a",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/91774cb1c4b098634ddb32fc30aba3c3cbcd9414cc21e4e9726eab3d6ec17c99",
+        "description": "",
+        "size_kb": 2610,
+        "size_in_bytes": 2673271,
+        "changelog_html": "Correction to image file Nexus URL. No changes to mod.",
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/9c/4a/56/9c4a568f-087d-4370-b57d-211da1b15343"
+      }
+    ],
+    "changelogs": {
+      "7.15a": [
+        "Correction to image file Nexus URL. No changes to mod."
+      ]
+    }
+  },
+  {
     "mod_id": 4907,
     "name": "Somnati's Planet Pallet",
     "summary": "greatly expands the procedural color pallet for more variety.",
@@ -726322,6 +726392,1244 @@
         "size_in_bytes": 128381,
         "changelog_html": null,
         "content_preview_link": "https://mod-file-manifests.nexusmods.com/3c/47/63/3c4763a6-ea39-4a47-86b4-c93cab13466b"
+      }
+    ],
+    "changelogs": {}
+  },
+  {
+    "mod_id": 4916,
+    "name": "No More Comm-Balls",
+    "summary": "removes comm balls",
+    "version": "1.0",
+    "picture_url": "https://staticdelivery.nexusmods.com/mods/1634/images/4916/4916-1797902763-1485235908.jpg",
+    "author": "Somnati",
+    "updated_timestamp": 1797903267,
+    "created_timestamp": 1797903267,
+    "description": "[size=4][b]I HAVE NO IDEA IF THIS MOD WORKS...IM NOT NEAR OTHER PLAYERS COMM-BALLS SO I CANT TEST IT....if you are on an expedition and can test this mod and let me know if it works that would be great.\n<br />\n<br />Description[/b][/size]\n<br />[color=#D4D4D8]Tired of message balls everywhere? No More Comm-Balls removes Communications Stations from your game.\n<br />\n<br />You don't see them, bump into them or hear them, and their messages never pop up. With Somnati's Logic Loader installed, their HUD markers are gone too.\n<br />\n<br />Note: every Communications Station is removed, your own included. You can still build one, but it won't show up.\n<br />\n<br />There's no game setting for this: the Network options only switch multiplayer, voice chat and text chat.\n<br />\n<br />CONFLICTS\n<br />Mods that replace the Communications Station files (MODELS&#92;PLANETS&#92;BIOMES&#92;COMMON&#92;BUILDINGS&#92;PROPS&#92;MESSENGER or ...&#92;BUILDABLEPARTS&#92;TECH&#92;MESSENGER&#92;ENTITIES). Use one or the other.\n<br />\n<br />ANTIVIRUS NOTE\n<br />The marker part is an unsigned DLL, so some antivirus programs may flag it. The README in the zip has the file's SHA-256 hash.[/color]\n<br />\n<br />[size=4][b]Installation instructions[/b][/size]\n<br />[color=#D4D4D8]Install by hand, not with a mod manager.\n<br />1. For the HUD markers part, install Somnati's Logic Loader first.\n<br />2. Close the game.\n<br />3. Copy the GAMEDATA folder from the zip into your No Man's Sky folder and let Windows merge it. It also replaces GAMEDATA&#92;LOGICMODS&#92;tested_builds.txt with a copy that adds a HideOthers line next to the other Somnati mods' lines.\n<br />Press F7 in game: HideOthers should be listed as running.\n<br />\n<br />Only want the stations gone, without the loader? Install just GAMEDATA&#92;MODS&#92;Somnati_HideOthers.\n<br />\n<br />To remove it, delete GAMEDATA&#92;MODS&#92;Somnati_HideOthers and GAMEDATA&#92;LOGICMODS&#92;HideOthers.[/color]\n<br />\n<br />[size=4][b]Main features[/b][/size]\n<br />[color=#D4D4D8]Communications Stations removed: no model, no collision, no sound.\n<br />Their messages never pop up.\n<br />No HUD markers for them (needs Somnati's Logic Loader).\n<br />The station removal works on its own, without the loader.\n<br />Never writes to your save.[/color]\n<br />\n<br />[size=4][b]Requirements[/b][/size]\n<br />[color=#D4D4D8]Somnati's Logic Loader 0.3.2 or newer (HUD markers part only).\n<br />No Man's Sky on Steam for Windows, exe build 187408 (the December 2, 2026 update). After a game update the loader leaves the marker part off until there's an update here.[/color]\n<br />\n<br />[size=4][b]Shout outs[/b][/size]\n<br />[color=#D4D4D8]- Claude AI[/color]",
+    "state": "normal",
+    "warningMessage": "",
+    "files": [
+      {
+        "id": [
+          51126,
+          1634
+        ],
+        "uid": 7017976612790,
+        "file_id": 51126,
+        "name": "No More Comm-Balls",
+        "version": "1.0",
+        "category_id": 7,
+        "category_name": "ARCHIVED",
+        "is_primary": false,
+        "size": 66,
+        "file_name": "No More Comm-Balls 4916 1.0 2026-12-22T01-27Z gb4dJyoyg.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1797902833,
+        "uploaded_time": "2026-12-22T01:27:13.000+00:00",
+        "mod_version": "1.0",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/93331f3b7753e5e92236c4552ab51c59c42be899af52c2560da2cb821fd1a4be",
+        "description": "Hide Others 1.0. Removes Communications Stations and hides other players' base and station markers (marker part needs Somnati's Logic Loader). Copy GAMEDATA into your No Man's Sky folder. For exe build 187408.",
+        "size_kb": 66,
+        "size_in_bytes": 68005,
+        "changelog_html": null,
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/70/50/b6/7050b6df-6431-4c89-a09f-8bf80b8a30de"
+      },
+      {
+        "id": [
+          51127,
+          1634
+        ],
+        "uid": 7017976612791,
+        "file_id": 51127,
+        "name": "No More Comm-Balls",
+        "version": "1.1",
+        "category_id": 1,
+        "category_name": "MAIN",
+        "is_primary": true,
+        "size": 66,
+        "file_name": "No More Comm-Balls 4916 1.1 2026-12-22T01-30Z EwAQ86ngB.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1797903052,
+        "uploaded_time": "2026-12-22T01:30:52.000+00:00",
+        "mod_version": "1.1",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/c1bd58f533e95fc4b33188805b00fa9ca9681fbd31d603affc1eaf0e86d02060",
+        "description": "No More Comm-Balls 1.1. Removes Communications Stations, their messages and their HUD markers (markers part needs Somnati's Logic Loader). Copy GAMEDATA into your No Man's Sky folder. For exe build 187408.",
+        "size_kb": 66,
+        "size_in_bytes": 67827,
+        "changelog_html": null,
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/02/4c/b4/024cb485-3dad-45aa-b30e-eb7eaa84255a"
+      }
+    ],
+    "changelogs": {}
+  },
+  {
+    "mod_id": 4917,
+    "name": "NMS Screenarchery Backgrounds",
+    "summary": "Just about 100 of my favorite NMS screenshots, zipped for your convenience.",
+    "version": "1.0",
+    "picture_url": "https://staticdelivery.nexusmods.com/mods/1634/images/4917/4917-1797964620-1802853549.jpg",
+    "author": "AleniaVamp2000",
+    "updated_timestamp": 1797964122,
+    "created_timestamp": 1797964122,
+    "description": "[size=4][b]Description[/b][/size]\n<br />Almost 100 Screenshots for your background needs. All of these were taken by me over the last year or so. I started keeping Visual Diaries of my adventures as keepsakes, and these are the *BEST ONES*\n<br />\n<br />You can use them for whatever... just make sure to credit me. Sounds fair LOL\n<br />\n<br />I may add more of my \"Visual Diaries\" on here, as time goes on. We shall see. \n<br />\n<br />[size=4][b]Installation instructions[/b][/size]\n<br />1. Unzip\n<br />2. Use and enjoy!\n<br />\n<br />[size=4][b]Main features[/b][/size]\n<br />Screenarchery\n<br />\n<br />[size=4][b]Requirements[/b][/size]\n<br />[color=#d4d4d8]NA[/color]\n<br />\n<br />[size=4][b]Shout outs[/b][/size]\n<br />Just to Hello Games for letting my inner photographer run wild :) ",
+    "state": "normal",
+    "warningMessage": "",
+    "files": [
+      {
+        "id": [
+          51128,
+          1634
+        ],
+        "uid": 7017976612792,
+        "file_id": 51128,
+        "name": "NMScreeny",
+        "version": "1.0",
+        "category_id": 1,
+        "category_name": "MAIN",
+        "is_primary": true,
+        "size": 256069,
+        "file_name": "NMScreeny 4917 1.0 2026-12-22T18-26Z VMJOtCiSZ.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1797963969,
+        "uploaded_time": "2026-12-22T18:26:09.000+00:00",
+        "mod_version": "1.0",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/8d0c8a0ad6904e0af1d944304e5ebfae25de000f861dfb911d02be8510c506ac",
+        "description": "",
+        "size_kb": 256069,
+        "size_in_bytes": 262214875,
+        "changelog_html": null,
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/3c/ec/ff/3cecff20-6828-48ea-87a6-e870d9eb2f31"
+      }
+    ],
+    "changelogs": {}
+  },
+  {
+    "mod_id": 4919,
+    "name": "Vacuum Coasting",
+    "summary": "Cut your engines in space and keep flying. No more invisible brakes when you let off the throttle or boost. Space only: coasting near planets and in atmosphere is not changed.",
+    "version": "1.0",
+    "picture_url": "https://staticdelivery.nexusmods.com/mods/1634/images/4919/4919-1798037925-2047089136.png",
+    "author": "Pyrefly1",
+    "updated_timestamp": 1798038054,
+    "created_timestamp": 1798038054,
+    "description": "Changes four braking values for all six ship control types, in open space only. Pulse Drive, planet braking and atmospheric flight are unchanged. Plain text files only, made for No Man's Sky 7.16. Conflicts with mods that edit the same SpaceEngine values.",
+    "state": "normal",
+    "warningMessage": "",
+    "files": [
+      {
+        "id": [
+          51131,
+          1634
+        ],
+        "uid": 7017976612795,
+        "file_id": 51131,
+        "name": "Vacuum Coasting",
+        "version": "1.0",
+        "category_id": 1,
+        "category_name": "MAIN",
+        "is_primary": true,
+        "size": 1,
+        "file_name": "Vacuum Coasting 4919 1.0 2026-12-23T14-51Z AeW3TdC4g.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1798037483,
+        "uploaded_time": "2026-12-23T14:51:23.000+00:00",
+        "mod_version": "1.0",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/9a8988519b155e6636a43bd57c9bebad39543d5526fe489176d27e6144579eb2",
+        "description": "",
+        "size_kb": 1,
+        "size_in_bytes": 1209,
+        "changelog_html": null,
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/e0/21/3d/e0213d0b-e28b-4b7e-8701-fd2278b41c17"
+      }
+    ],
+    "changelogs": {}
+  },
+  {
+    "mod_id": 4921,
+    "name": "KatWalk Integration",
+    "summary": "Integrate No Man's Sky body position with KatWalk treadmill.",
+    "version": "1",
+    "picture_url": "https://staticdelivery.nexusmods.com/mods/1634/images/4921/4921-1798064568-269936515.png",
+    "author": "datacompboy",
+    "updated_timestamp": 1798064764,
+    "created_timestamp": 1798064764,
+    "description": "[size=4][b]Description[/b][/size]\n<br />[size=3][color=#D4D4D8]When you play No Man's Sky in VR on KatWalk C2/C3 Treadmill, this plugin rotates your in-game body along with your real body.[/color][/size]\n<br />If you play roomscale VR -- us   [url=https://www.nexusmods.com/nomanssky/mods/4713]VR Direction Fix[/url]  instead.\n<br />\n<br />[size=4][b]Installation instructions[/b][/size]\n<br />[color=#D4D4D8]When use Vortex installer: set mod type to Engine Injector.[/color]\n<br />\n<br />[color=#D4D4D8]Manual installation: unpack to your game folder (so the nmskat.asi gets into Binaries&#92;Plugins&#92;) and drop Ultimate-ASI-Loader winmm.dll into Binaries&#92;[/color]\n<br />\n<br />",
+    "state": "normal",
+    "warningMessage": "",
+    "files": [
+      {
+        "id": [
+          51132,
+          1634
+        ],
+        "uid": 7017976612796,
+        "file_id": 51132,
+        "name": "Nmskat 1.0.1",
+        "version": "1",
+        "category_id": 1,
+        "category_name": "MAIN",
+        "is_primary": true,
+        "size": 121,
+        "file_name": "Nmskat 1.0.1 4921 1 2026-12-23T22-23Z pQZbnWJ08.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1798064603,
+        "uploaded_time": "2026-12-23T22:23:23.000+00:00",
+        "mod_version": "1",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/5dc1ab72afbb0e183db73991569629cad39a61847832824175e57c41f132fb5a",
+        "description": "",
+        "size_kb": 121,
+        "size_in_bytes": 124302,
+        "changelog_html": null,
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/c8/1b/6e/c81b6e6e-3e84-4cd4-9e8c-f3c25ca9d086"
+      }
+    ],
+    "changelogs": {}
+  },
+  {
+    "mod_id": 4922,
+    "name": "Real Forests",
+    "summary": "Increases spawn density of trees",
+    "version": "1",
+    "picture_url": "https://staticdelivery.nexusmods.com/mods/1634/images/4922/4922-1798138674-1008436894.jpg",
+    "author": "LEM0NS92",
+    "updated_timestamp": 1798138746,
+    "created_timestamp": 1798138746,
+    "description": "[b][u][color=#ff7700][size=5]Real Forests[/size][/color][/u][/b]\n<br />\n<br />Transform the landscapes of No Man’s Sky with thicker, more immersive forests. Denser Forests increases the natural spawn density of trees across multiple planetary biomes, creating richer environments while preserving the game's original visual style.\n<br />From lightly wooded hills to expansive, densely packed forests, choose the level of vegetation that best suits your exploration experience.\n<br />Features\n<br />[list]\n<br />[*]Increased tree density across multiple planetary biomes.[/*]\n<br />[*]Preserves original tree sizes, colors, and varieties.[/*]\n<br />[*]Leaves grass, bushes, flowers, rocks, and other vegetation settings unchanged.[/*]\n<br />[*]Four density options.[/*]\n<br />[*]No additional software or DLL required.[/*]\n<br />[/list]Available Versions\n<br />[list]\n<br />[*][b]1.2× – Subtle:[/b] A natural 20% increase in tree density.[/*]\n<br />[*][b]2× – Dense:[/b] Fuller forests while maintaining a balanced landscape.[/*]\n<br />[*][b]5× – Overgrown:[/b] Thick forests and significantly increased woodland coverage.[/*]\n<br />[*][b]10× – Wilderness:[/b] Extremely dense forests for a more untamed planetary experience.[/*]\n<br />[/list]Installation\n<br />Extract your preferred version into \n<br />[code]No Man's Sky/GAMEDATA/MODS[/code].\n<br />[b][u][color=#ffff00]Install only one version at a time.[/color][/u][/b]\n<br />Compatibility\n<br />May conflict with other mods that modify the same planetary biome object files.\n<br />Higher density versions may impact performance, particularly on heavily forested planets. Actual tree density will vary depending on planetary generation and engine limitations.",
+    "state": "normal",
+    "warningMessage": "",
+    "files": [
+      {
+        "id": [
+          51139,
+          1634
+        ],
+        "uid": 7017976612803,
+        "file_id": 51139,
+        "name": "Real Forests 1.0",
+        "version": "1",
+        "category_id": 1,
+        "category_name": "MAIN",
+        "is_primary": true,
+        "size": 535,
+        "file_name": "Real Forests 1.0 4922 1 2026-12-24T18-58Z eV714amtT.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1798138693,
+        "uploaded_time": "2026-12-24T18:58:13.000+00:00",
+        "mod_version": "1",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/3fabc52290dc167cbc8cdda8f93933f0890ae0e1070c84c58ad672c0719228cb",
+        "description": "",
+        "size_kb": 535,
+        "size_in_bytes": 548315,
+        "changelog_html": null,
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/cc/4c/34/cc4c3449-0303-4152-9a51-3172adec8f8e"
+      }
+    ],
+    "changelogs": {}
+  },
+  {
+    "mod_id": 4923,
+    "name": "Larger Solar Systems",
+    "summary": "The intention is for wider planetary separation to become more common while still allowing closely grouped planets.",
+    "version": "1",
+    "picture_url": "https://staticdelivery.nexusmods.com/mods/1634/images/4923/4923-1798143133-801047470.jpg",
+    "author": "HighMazikeen",
+    "updated_timestamp": 1798143357,
+    "created_timestamp": 1798143357,
+    "description": "Makes solar systems larger while still leaving it possible to have closely grouped planets in some systems. It is done procedurally by the game only the maximum system size is changed to be 3x larger and the farclip (render) distance so they stay visible.",
+    "state": "normal",
+    "warningMessage": "",
+    "files": [
+      {
+        "id": [
+          51140,
+          1634
+        ],
+        "uid": 7017976612804,
+        "file_id": 51140,
+        "name": "Larger Solar Systems",
+        "version": "1",
+        "category_id": 1,
+        "category_name": "MAIN",
+        "is_primary": true,
+        "size": 2,
+        "file_name": "Larger Solar Systems 4923 1 2026-12-24T20-14Z s60W14SOW.7z",
+        "detected_file_extension": "7z",
+        "uploaded_timestamp": 1798143293,
+        "uploaded_time": "2026-12-24T20:14:53.000+00:00",
+        "mod_version": "1",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/bbdf94efb7445f55e7eb951b44570104b443e8c8a51684842cdff51155586d81",
+        "description": "",
+        "size_kb": 2,
+        "size_in_bytes": 2162,
+        "changelog_html": null,
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/af/d5/59/afd55993-45d0-4142-b6a1-650957d1cbed"
+      }
+    ],
+    "changelogs": {}
+  },
+  {
+    "mod_id": 4924,
+    "name": "Pyrefly Weapon Colors",
+    "summary": "Recolor every weapon: 9 colors, 4 effect styles, and smoke in any color.",
+    "version": "1.1",
+    "picture_url": "https://staticdelivery.nexusmods.com/mods/1634/images/4924/4924-1798143689-863703193.jpg",
+    "author": "PyreSects",
+    "updated_timestamp": 1798428859,
+    "created_timestamp": 1798145970,
+    "description": "[b]⚠ Mining Beam color shifts with upgrades[/b]\n<br />No Man's Sky appears to change the Mining Beam's color as you stack stronger beam modules. With Violet, a heavily upgraded beam can turn blue or cyan. If your beam looks wrong, remove one or two of your strongest Mining Beam modules (X-class were the cause in our testing). Other weapons haven't been tested for this.\n<br />\n<br />[b]Recolor every weapon: 9 colors, 4 effect styles, and smoke in any color.[/b]\n<br />\n<br />[b]Colors:[/b] Red, Orange, Yellow, Green, Blue, Indigo, Violet, White, Pink.\n<br />\n<br />[b]Styles[/b]\n<br />[b]Clean:[/b] just the color. Effects stay like the original game.\n<br />[b]Storm Surge:[/b] electric arcs and heavy sparks.\n<br />[b]Arcane Void:[/b] two-tone glow, long trails and thick smoke.\n<br />[b]Pyrefly:[/b] orange beams, red glow and yellow embers, like a pyre flame.\n<br />\n<br />[b]Smoke:[/b] keep it gray, match your weapon color, or mix in any of the 9 colors.\n<br />\n<br />[b]Weapons[/b]\n<br />[b]Ship:[/b] Photon Cannon, Phase Beam, Infra-Knife Accelerator, Positron Ejector, Cyclotron Ballista, Rocket Launcher.\n<br />[b]Multi-Tool:[/b] Mining Beam, Boltcaster, Pulse Spitter, Scatter Blaster, Blaze Javelin, Neutron Cannon, Plasma Launcher, Geology Cannon, Paralysis Mortar, Terrain Manipulator.\n<br />[b]Exocraft:[/b] cannon, mining laser, flamethrower, stun gun.\n<br />\n<br />[b]Install[/b]\n<br />Use Vortex. A menu lets you use one color for everything or pick a color for each weapon. Choose Vanilla to leave a weapon alone. To change colors later, reinstall and pick again.\n<br />\n<br />[b]Good to know[/b]\n<br />Looks only. Damage, heat and fire rate are not changed. It may conflict with other mods that change weapon effects. The exocraft flamethrower and stun gun haven't been tested in game yet, so let me know how they look.\n<br />\n<br />Made for No Man's Sky 7.16. No program to run, just game files.",
+    "state": "normal",
+    "warningMessage": "",
+    "files": [
+      {
+        "id": [
+          51141,
+          1634
+        ],
+        "uid": 7017976612805,
+        "file_id": 51141,
+        "name": "Pyrefly Weapon Colors",
+        "version": "1.0",
+        "category_id": 7,
+        "category_name": "ARCHIVED",
+        "is_primary": false,
+        "size": 60354,
+        "file_name": "Pyrefly Weapon Colors 4924 1.0 2026-12-24T20-25Z GkVHbndqV.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1798143936,
+        "uploaded_time": "2026-12-24T20:25:36.000+00:00",
+        "mod_version": "1.0",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/9dacdab4ef8f207824f2ce7a61f8040ae7e18b850f8ac04c6906bdd8e06b4db4",
+        "description": "",
+        "size_kb": 60354,
+        "size_in_bytes": 61803362,
+        "changelog_html": null,
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/11/f1/c9/11f1c987-e4dd-4744-ab24-44394d9ac40e"
+      },
+      {
+        "id": [
+          51160,
+          1634
+        ],
+        "uid": 7017976612824,
+        "file_id": 51160,
+        "name": "Pyrefly Weapon Colors",
+        "version": "1.1",
+        "category_id": 1,
+        "category_name": "MAIN",
+        "is_primary": true,
+        "size": 60354,
+        "file_name": "Pyrefly Weapon Colors 4924 1.1 2026-12-28T03-34Z QR3q07rdx.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1798428859,
+        "uploaded_time": "2026-12-28T03:34:19.000+00:00",
+        "mod_version": "1.1",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/a8a425645cfaa78cbac0b1d8039a82e195600f41d41d459aafd1c2e20d8cd789",
+        "description": "",
+        "size_kb": 60354,
+        "size_in_bytes": 61803394,
+        "changelog_html": "Orange smoke is now a true orange. In 1.0 it looked red in the game.",
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/a7/e1/d3/a7e1d331-8dd5-4f3a-b075-b25e538f4acd"
+      }
+    ],
+    "changelogs": {
+      "1.1": [
+        "Orange smoke is now a true orange. In 1.0 it looked red in the game."
+      ]
+    }
+  },
+  {
+    "mod_id": 4925,
+    "name": "Thumb Saver - Jetpack Visor and Starship Boost Toggles",
+    "summary": "Toggle your jetpack, Analysis Visor and starship boost with a single press. Tap once to activate and again to deactivate. Reduce thumb fatigue without changing your existing controls or controller bindings.",
+    "version": "1",
+    "picture_url": "https://staticdelivery.nexusmods.com/mods/1634/images/4925/4925-1798145914-1745979853.jpg",
+    "author": "SkyMod001",
+    "updated_timestamp": 1798146610,
+    "created_timestamp": 1798146610,
+    "description": "[code]THUMB SAVER - TOGGLE JETPACK VISOR AND STARSHIP BOOST\n<br />Version 1.0 | SkyMod001\n<br />\n<br />━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n<br />\n<br />ABOUT THIS MOD\n<br />\n<br />Give your thumbs a break, Traveller.\n<br />\n<br />Thumb Saver is a lightweight quality-of-life and accessibility mod that removes the need to continuously hold down buttons when using your Jetpack, Analysis Visor and Starship Boost.\n<br />\n<br />Simply press once to activate, release your finger and press again to deactivate.\n<br />\n<br />Designed to make extended gameplay more comfortable, particularly for controller users, Steam Deck players and anyone experiencing discomfort from prolonged button holding.\n<br />\n<br />━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n<br />\n<br />FEATURES\n<br />\n<br />► Jetpack Toggle\n<br />Activate and maintain jetpack thrust with a single press.\n<br />\n<br />► Analysis Visor Toggle\n<br />Keep your visor active without continuously holding the trigger.\n<br />\n<br />► Starship Boost Toggle\n<br />Maintain boost while flying without holding down the boost button.\n<br />\n<br />► Automatic Cancellation\n<br />Active toggles reset when switching between supported gameplay modes. Certain menu actions and input device changes can also cancel them.\n<br />\n<br />► Original Controls Preserved\n<br />Uses your existing control bindings without requiring additional hotkeys or custom controller configurations.\n<br />\n<br />► Lightweight Installation\n<br />One DLL file. No configuration files, diagnostic logs or additional mod loaders required.\n<br />\n<br />━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n<br />\n<br />WHAT REMAINS UNCHANGED\n<br />\n<br />• Jetpack fuel consumption and recharge rates.\n<br />• Starship speed and manoeuvrability.\n<br />• Analysis Visor scanning speeds.\n<br />• Controller bindings and Steam Input profiles.\n<br />• Xbox controller detection and vibration settings.\n<br />• Save files and the original game executable.\n<br />\n<br />All original gameplay limitations remain in place.\n<br />\n<br />━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n<br />\n<br />COMPATIBILITY\n<br />\n<br />Game: No Man's Sky\n<br />Target Version: 7.16\n<br />Target PC Build: 187408\n<br />Mod Version: 1.0\n<br />Architecture: 64-bit\n<br />\n<br />• Steam Deck — Successfully tested during development.\n<br />• Windows Steam — Supported build targeted.\n<br />• GOG — Compatibility designed but currently unverified.\n<br />• Xbox Controllers — Original input system preserved.\n<br />• Keyboard and Mouse — Uses existing game bindings.\n<br />• VR — Currently unsupported.\n<br />\n<br />Future game updates may require an updated version of this mod.\n<br />\n<br />━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n<br />\n<br />INSTALLATION - WINDOWS PC\n<br />\n<br />IMPORTANT: Always back up your save files before installing modifications.\n<br />\n<br />1. Completely close No Man's Sky.\n<br />2. Download and extract the archive.\n<br />3. Open your No Man's Sky installation directory.\n<br />4. Open the Binaries folder.\n<br />5. Copy winmm.dll alongside NMS.exe.\n<br />6. Launch the game normally.\n<br />\n<br />Installation location:\n<br />\n<br />No Man's Sky/Binaries/winmm.dll\n<br />\n<br />This mod does NOT belong in the GAMEDATA/MODS folder.\n<br />\n<br />If another modification already uses winmm.dll, do not overwrite it.\n<br />\n<br />━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n<br />\n<br />INSTALLATION - STEAM DECK\n<br />\n<br />1. Switch to Desktop Mode.\n<br />2. Extract the downloaded archive.\n<br />3. Open Steam and locate No Man's Sky.\n<br />4. Select Properties &gt; Installed Files &gt; Browse.\n<br />5. Copy winmm.dll into the Binaries folder alongside NMS.exe.\n<br />6. Return to Gaming Mode.\n<br />7. Open Properties &gt; General &gt; Launch Options.\n<br />8. Enter the following:\n<br />\n<br />WINEDLLOVERRIDES=\"winmm=n,b\" %command%\n<br />\n<br />If you already use SteamDeck=0, combine both commands as follows:\n<br />\n<br />SteamDeck=0 WINEDLLOVERRIDES=\"winmm=n,b\" %command%\n<br />\n<br />Preserve any other existing launch options and only use %command% once.\n<br />\n<br />No Steam Input configuration changes are required.\n<br />\n<br />━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n<br />\n<br />IMPORTANT GAMEPLAY INFORMATION\n<br />\n<br />No Man's Sky shares the same internal action for jumping and activating the jetpack. Consequently, a normal jump can activate sustained jetpack thrust.\n<br />\n<br />Press again to deactivate it, even if your jetpack runs out of fuel.\n<br />\n<br />Braking, landing or activating pulse travel can automatically cancel Starship Boost.\n<br />\n<br />Switching gameplay modes, opening certain menus or changing input devices can reset active toggles.\n<br />\n<br />Restarting the game clears all toggles.\n<br />\n<br />━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n<br />\n<br />HOW IT WORKS\n<br />\n<br />Thumb Saver operates through a runtime DLL plugin that modifies how the game interprets three specific input actions:\n<br />\n<br />• Player_Jump\n<br />• Player_Binoculars\n<br />• Ship_Boost\n<br />\n<br />The plugin operates at the game's internal action-processing level, preserving the original controller input system.\n<br />\n<br />It includes compatibility checks and leaves the original NMS.exe and save files unchanged.\n<br />\n<br />Version 1.0 also removes all development diagnostic logging.\n<br />\n<br />━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n<br />\n<br />UNINSTALLATION\n<br />\n<br />1. Completely close No Man's Sky.\n<br />2. Delete the winmm.dll supplied with Thumb Saver.\n<br />3. Remove the associated winmm launch override, if applicable.\n<br />4. Restart the game.\n<br />\n<br />Your original control behaviour will return.\n<br />\n<br />━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n<br />\n<br />VERSION 1.0 - INITIAL RELEASE\n<br />\n<br />• Added Jetpack, Analysis Visor and Starship Boost toggles.\n<br />• Preserved existing controller bindings.\n<br />• Implemented automatic toggle cancellation.\n<br />• Added game build compatibility checks.\n<br />• Removed development diagnostic logging.\n<br />• Packaged all three functions into a single DLL.\n<br />\n<br />━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n<br />\n<br />CREDITS AND AI DISCLOSURE\n<br />\n<br />SkyMod001\n<br />Original concept, mod design, development direction, in-game testing and feedback.\n<br />\n<br />OpenAI ChatGPT 6.3 Astra\n<br />Technical research, game input analysis, programming, runtime plugin development, automated testing, troubleshooting, documentation and promotional artwork.\n<br />\n<br />This modification was developed through collaboration between SkyMod001 and OpenAI ChatGPT 6.3 Astra. Generative AI was used extensively to produce the plugin's source code and supporting documentation.\n<br />\n<br />No AI service or internet connection is required by the plugin during gameplay.\n<br />\n<br />Special thanks to the ReNMS and MBINCompiler contributors for their publicly available technical resources.\n<br />\n<br />https://github.com/VITALISED/renms\n<br />https://github.com/monkeyman192/MBINCompiler\n<br />\n<br />Hello Games\n<br />Creators and developers of No Man's Sky.\n<br />\n<br />━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n<br />\n<br />DISCLAIMER\n<br />\n<br />Thumb Saver is an unofficial community modification and is not affiliated with or endorsed by Hello Games, OpenAI, Valve or GOG.\n<br />\n<br />No original game executable is distributed with this mod.\n<br />\n<br />Install at your own discretion and always maintain backups of your saves.\n<br />\n<br />━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n<br />\n<br />If Thumb Saver makes your adventures across the universe a little more comfortable, please consider leaving an endorsement.\n<br />\n<br />Feedback, bug reports and suggestions are always welcome.\n<br />\n<br />Happy exploring, Travellers!\n<br />\n<br />— SkyMod001[/code]",
+    "state": "normal",
+    "warningMessage": "",
+    "files": [
+      {
+        "id": [
+          51142,
+          1634
+        ],
+        "uid": 7017976612806,
+        "file_id": 51142,
+        "name": "Thumb Saver - v1.0",
+        "version": "1",
+        "category_id": 1,
+        "category_name": "MAIN",
+        "is_primary": true,
+        "size": 12,
+        "file_name": "Thumb Saver - v1.0 4925 1 2026-12-24T21-03Z RH1TdJva7.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1798146183,
+        "uploaded_time": "2026-12-24T21:03:03.000+00:00",
+        "mod_version": "1",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/24278d71f84658c3422f8b83b284d93b86f40e8eb12b50ff595753e793179b86",
+        "description": "",
+        "size_kb": 12,
+        "size_in_bytes": 12535,
+        "changelog_html": "Version 1.0 - Initial Release\n• Added Jetpack toggle functionality.\n• Added Analysis Visor toggle functionality.\n• Added Starship Boost toggle functionality.\n• Implemented automatic toggle cancellation.\n• Preserved existing controller and keyboard bindings.\n• Maintained original fuel consumption and gameplay mechanics.\n• Added game build compatibility checks.\n• Removed diagnostic logging.\n• Packaged all three toggles into a single DLL.\n• Included Steam Deck and PC installation instructions.\n• Successfully tested on Steam Deck during development.",
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/cd/79/b3/cd79b348-880f-45c0-874b-91e7938144eb"
+      }
+    ],
+    "changelogs": {
+      "1": [
+        "Version 1.0 - Initial Release",
+        "• Added Jetpack toggle functionality.",
+        "• Added Analysis Visor toggle functionality.",
+        "• Added Starship Boost toggle functionality.",
+        "• Implemented automatic toggle cancellation.",
+        "• Preserved existing controller and keyboard bindings.",
+        "• Maintained original fuel consumption and gameplay mechanics.",
+        "• Added game build compatibility checks.",
+        "• Removed diagnostic logging.",
+        "• Packaged all three toggles into a single DLL.",
+        "• Included Steam Deck and PC installation instructions.",
+        "• Successfully tested on Steam Deck during development."
+      ]
+    }
+  },
+  {
+    "mod_id": 4926,
+    "name": "Back to Foundation - 2016 Pack",
+    "summary": "Look and feel of No Man's Sky from November 2026, when Foundation update came out.",
+    "version": "1.1",
+    "picture_url": "https://staticdelivery.nexusmods.com/mods/1634/images/4926/4926-1798148423-509232811.jpg",
+    "author": "jenga67",
+    "updated_timestamp": 1798469856,
+    "created_timestamp": 1798148678,
+    "description": "[size=4][b]Description[/b][/size]\n<br />[size=3][color=#D4D4D8]Early versions of No Man's Sky were looking more painterly, stylized and somewhat more alien.[/color][/size]\n<br />[size=3][color=#D4D4D8]This mod is an attempt to bring back the same vibrant and warm atmosphere to the game, including more weird and jagged terrain formations. \n<br />All settings and parameters were taken from the Foundation update and reproduced with what's possible in modern NMS, nothing is invented from scratch.[/color][/size]\n<br />\n<br /># ! Mod changes TERRAIN generation, be aware that your existing bases may sing underground or fly in the air, which is reversible upon removing the mod ! #\n<br />Recommended to start a new save.\n<br />\n<br />[size=4][b]Installation instructions[/b][/size]\n<br />[color=#d4d4d8]Extract the mod contents into GAMEDATA/MODS/ folder and remove DISABLEMODS file.[/color]\n<br />\n<br />[size=4][b]Main features[/b][/size]\n<br />- Legacy sky colors: day, night, dusk, dawn\n<br />- Legacy grass\n<br />- Legacy textures\n<br />- Legacy space colors\n<br />- Legacy terrain\n<br />- Legacy plants and trees, other planetary assets\n<br />- Legacy palettes\n<br />- Legacy fog settings\n<br />\n<br />[size=4][b]Requirements[/b][/size]\n<br />[size=3][color=#D4D4D8]No additional requirements or dependencies, just place all the mod folders into GAMEDATA/MODS/.[/color][/size]",
+    "state": "normal",
+    "warningMessage": "",
+    "files": [
+      {
+        "id": [
+          51143,
+          1634
+        ],
+        "uid": 7017976612807,
+        "file_id": 51143,
+        "name": "NMS 2016 V1",
+        "version": "1",
+        "category_id": 4,
+        "category_name": "OLD_VERSION",
+        "is_primary": false,
+        "size": 207671,
+        "file_name": "NMS 2016 V1 4926 1 2026-12-24T21-44Z L5bXM3OWM.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1798148667,
+        "uploaded_time": "2026-12-24T21:44:27.000+00:00",
+        "mod_version": "1",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/7880c83426e1bef4cc6e2a64fa5306f4b4903607f27587af364e70a7e92484c2",
+        "description": "",
+        "size_kb": 207671,
+        "size_in_bytes": 212655790,
+        "changelog_html": null,
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/ce/77/db/ce77db90-c5fd-4fa0-b804-e76512dd608f"
+      },
+      {
+        "id": [
+          51163,
+          1634
+        ],
+        "uid": 7017976612827,
+        "file_id": 51163,
+        "name": "BTF 2016 Pack",
+        "version": "1.1",
+        "category_id": 1,
+        "category_name": "MAIN",
+        "is_primary": true,
+        "size": 233048,
+        "file_name": "BTF 2016 Pack 4926 1.1 2026-12-28T14-57Z oPfwFL8pZ.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1798469856,
+        "uploaded_time": "2026-12-28T14:57:36.000+00:00",
+        "mod_version": "1.1",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/770372f38655c660a62614a59e3832139c995e07d259bb5e8fb608c525456ee1",
+        "description": "",
+        "size_kb": 233048,
+        "size_in_bytes": 238641578,
+        "changelog_html": null,
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/b2/2a/5b/b22a5b4e-a972-42de-a4b3-585ad92bea9e"
+      }
+    ],
+    "changelogs": {}
+  },
+  {
+    "mod_id": 4927,
+    "name": "Slow Photo Mode Camera",
+    "summary": "This mod greatly reduces speed within the photo mode camera.",
+    "version": "1.0",
+    "picture_url": "https://staticdelivery.nexusmods.com/mods/1634/images/4927/4927-1798176520-1699341587.png",
+    "author": "h5rdc0r3mode",
+    "updated_timestamp": 1798176638,
+    "created_timestamp": 1798176638,
+    "description": "[size=4][b]Description[/b][/size]\n<br />This mod greatly reduces speed within the photo mode camera.\n<br />\n<br />[list]\n<br />[*]Move: \n<br />[code]4 → 2[/code][/*]\n<br />[*]Turn: \n<br />[code]30 → 15[/code][/*]\n<br />[*]Roll: \n<br />[code]22.5 → 11.25[/code][/*]\n<br />[/list]\n<br />\n<br />[size=4][b]Installation instructions[/b][/size]\n<br />\n<br />Standard installation for any no mans sky mod. Drop the folder contents within the MODS folder in GAMEDATA.\n<br />\n<br />",
+    "state": "normal",
+    "warningMessage": "",
+    "files": [
+      {
+        "id": [
+          51144,
+          1634
+        ],
+        "uid": 7017976612808,
+        "file_id": 51144,
+        "name": "PhotoCamSlow",
+        "version": "1.0",
+        "category_id": 1,
+        "category_name": "MAIN",
+        "is_primary": true,
+        "size": 6,
+        "file_name": "PhotoCamSlow 4927 1.0 2026-12-25T05-27Z PuUGp5gQk.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1798176465,
+        "uploaded_time": "2026-12-25T05:27:45.000+00:00",
+        "mod_version": "1.0",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/f79567d05c366de25f83094d3c35aaf3210a3db9b0d06a91b6c2c436ecfc544a",
+        "description": "",
+        "size_kb": 6,
+        "size_in_bytes": 6270,
+        "changelog_html": null,
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/3a/d9/0b/3ad90ba2-a050-4777-8f89-191972698aba"
+      }
+    ],
+    "changelogs": {}
+  },
+  {
+    "mod_id": 4928,
+    "name": "Mandalorian Player Model",
+    "summary": "Replaces the Skyborn set with a custom Mandalorian model",
+    "version": "1",
+    "picture_url": "https://staticdelivery.nexusmods.com/mods/1634/images/4928/4928-1798300404-1541954145.jpg",
+    "author": "LEM0NS92",
+    "updated_timestamp": 1798408727,
+    "created_timestamp": 1798238704,
+    "description": "[b][u][color=#ff7700][size=5]MANDALORIAN PLAYER MODEL[/size][/color][/u][/b]\n<br />\n<br />Bring a little Star Wars into No Man's Sky. This mod replaces the Skyborn armor set with a custom Mandalorian player model, inspired by Din Djarin's iconic Beskar armor.\n<br />\n<br />[b][u][color=#ffff00]WHAT'S NEW[/color][/u][/b]\n<br />\n<br />The armor has undergone a significant visual overhaul since its original release. I've spent a considerable amount of time refining the textures, materials and overall proportions to bring the model closer to its appearance in the show.\n<br />[list]\n<br />[*]Polished Beskar armor with dynamic metallic reflections.[/*]\n<br />[*]Improved textures and surface detailing.[/*]\n<br />[*]Reworked fabric and leather materials.[/*]\n<br />[*]Improved helmet size and positioning.[/*]\n<br />[*]Repositioned shoulder plates for a more natural fit.[/*]\n<br />[*]Reduced visible seams around the waist and legs.[/*]\n<br />[*]Improved lighting and shading across the entire model.[/*]\n<br />[/list]The armor will react to surrounding light sources and environments, giving it a more realistic metallic appearance.\n<br />\n<br />[b][u][color=#ffff00]HOW TO EQUIP[/color][/u][/b]\n<br />\n<br />Visit an Appearance Modifier and select the following options.\n<br />[table][tr][th]Customization[/th]\n<br />[th]Selection[/th]\n<br />[/tr]\n<br />[tr][td]Race[/td]\n<br />[td]Anomaly[/td]\n<br />[/tr]\n<br />[tr][td]Helmet[/td]\n<br />[td]Helmet Skyborn [/td]\n<br />[/tr]\n<br />[tr][td]Torso[/td]\n<br />[td]Skyborn Chestpiece[/td]\n<br />[/tr]\n<br />[tr][td]Armour[/td]\n<br />[td]Skyborn Shoulderpads[/td]\n<br />[/tr]\n<br />[tr][td]Gloves[/td]\n<br />[td]Skyborn Exogloves[/td]\n<br />[/tr]\n<br />[tr][td]Legs[/td]\n<br />[td]Skyborn Leggings[/td]\n<br />[/tr]\n<br />[tr][td]Boots[/td]\n<br />[td]Skyborn Boots[/td]\n<br />[/tr]\n<br />[/table]\n<br />[b][u][color=#ffff00]INSTALLATION[/color][/u][/b]\n<br />\n<br />Simply extract the archive and drop the [b]Mandalorian [/b]folder into your\n<br />[code]GAMEDATA/MODS[/code]folder.\n<br />If updating from a previous version, remove the old version before installing.\n<br />\n<br />[b][u][color=#ffff00]COMPATIBILITY[/color][/u][/b]\n<br />\n<br />Fully compatible with my [url=https://www.nexusmods.com/nomanssky/mods/4816]Female Player Model[/url] mod. Both can be installed and used simultaneously.\n<br />Other mods that replace the same armor pieces may conflict.\n<br />\n<br />[b][u][color=#ffff00]FUTURE PLANS[/color][/u][/b]\n<br />[list]\n<br />[*]Customizable armor colors.[/*]\n<br />[*]A screen-accurate Mandalorian jetpack.[/*]\n<br />[*]Further texture and animation refinements.[/*]\n<br />[*]Potentially additional Mandalorian armor variants.[/*]\n<br />[/list]Armor recoloring is currently unavailable.\n<br />\n<br />[b]This is the Way.[/b]",
+    "state": "normal",
+    "warningMessage": "",
+    "files": [
+      {
+        "id": [
+          51145,
+          1634
+        ],
+        "uid": 7017976612809,
+        "file_id": 51145,
+        "name": "Mandalorian",
+        "version": "1",
+        "category_id": 7,
+        "category_name": "ARCHIVED",
+        "is_primary": false,
+        "size": 17579,
+        "file_name": "Mandalorian 4928 1 2026-12-25T22-40Z CmY2hwkfj.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1798238434,
+        "uploaded_time": "2026-12-25T22:40:34.000+00:00",
+        "mod_version": "1",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/91766d21a856ec2d932b016b9e1040bf5ee547770cc921ecd9935fd3de8c10d0",
+        "description": "",
+        "size_kb": 17579,
+        "size_in_bytes": 18000904,
+        "changelog_html": null,
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/2a/5e/a4/2a5ea46a-954d-45bc-bee7-d3c546b6d761"
+      },
+      {
+        "id": [
+          51147,
+          1634
+        ],
+        "uid": 7017976612811,
+        "file_id": 51147,
+        "name": "Mandalorian",
+        "version": "2",
+        "category_id": 1,
+        "category_name": "MAIN",
+        "is_primary": true,
+        "size": 52090,
+        "file_name": "Mandalorian 4928 2 2026-12-26T15-59Z 58qnW1y77.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1798300795,
+        "uploaded_time": "2026-12-26T15:59:55.000+00:00",
+        "mod_version": "2",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/8feb94ee8f9804474c72dae6e7c93f02aed17e9e9a01ac9d2d9eca5bfcdcba02",
+        "description": "",
+        "size_kb": 52090,
+        "size_in_bytes": 53340763,
+        "changelog_html": null,
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/b9/6c/76/b96c764e-56f5-4d64-af98-04735ca7950a"
+      },
+      {
+        "id": [
+          51157,
+          1634
+        ],
+        "uid": 7017976612821,
+        "file_id": 51157,
+        "name": "FettJet",
+        "version": "1",
+        "category_id": 3,
+        "category_name": "OPTIONAL",
+        "is_primary": false,
+        "size": 2403,
+        "file_name": "FettJet 4928 1 2026-12-27T21-58Z rv2uEjpw5.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1798408727,
+        "uploaded_time": "2026-12-27T21:58:47.000+00:00",
+        "mod_version": "1",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/5a5b6061e943d50821afff95e53c67f00144ded121b784cc657d9e995d129255",
+        "description": "Replaces skyborn backpack with Boba Fett's jetpack",
+        "size_kb": 2403,
+        "size_in_bytes": 2460748,
+        "changelog_html": null,
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/11/c3/4b/11c34bda-8ee6-46a4-abf6-9d874225741e"
+      }
+    ],
+    "changelogs": {}
+  },
+  {
+    "mod_id": 4929,
+    "name": "More Wildlife",
+    "summary": "Increases creature spawn",
+    "version": "1",
+    "picture_url": "https://staticdelivery.nexusmods.com/mods/1634/images/4929/4929-1798321125-1898035475.jpg",
+    "author": "LEM0NS92",
+    "updated_timestamp": 1798321143,
+    "created_timestamp": 1798321143,
+    "description": "[b][u][color=#ff7700][size=5]More Wildlife[/size][/color][/u][/b]\n<br />\n<br />[b]Bring the universe to life with larger herds, bigger flocks, and more abundant wildlife.[/b]\n<br />More Wildlife increases the number of creatures that spawn together throughout the universe, making planetary exploration feel more alive and populated. From vast herds roaming open plains to enormous schools of fish beneath the oceans, this mod allows you to customize how abundant wildlife is throughout your journey.\n<br />Features\n<br />[list]\n<br />[*]Increased land animal populations.[/*]\n<br />[*]Larger flocks of flying creatures.[/*]\n<br />[*]Increased underwater wildlife.[/*]\n<br />[*]Increased cave-dwelling populations.[/*]\n<br />[*]Larger groups of predators.[/*]\n<br />[*]Preserves vanilla creature variety and behavior.[/*]\n<br />[*]Fully compatible with Denser Forests 1.0.[/*]\n<br />[/list]Available Versions\n<br />[table][tr][th]Version[/th]\n<br />[th]Description[/th]\n<br />[/tr]\n<br />[tr][td][b]1.5x[/b][/td]\n<br />[td]A subtle, natural increase in wildlife.[/td]\n<br />[/tr]\n<br />[tr][td][b]2x[/b][/td]\n<br />[td]Double the wildlife. Recommended for most players.[/td]\n<br />[/tr]\n<br />[tr][td][b]5x[/b][/td]\n<br />[td]Large herds and densely populated environments.[/td]\n<br />[/tr]\n<br />[tr][td][b]10x[/b][/td]\n<br />[td]Extreme wildlife populations for those who want a truly wild universe.[/td]\n<br />[/tr]\n<br />[/table][b][u][color=#ffff00]Compatibility[/color][/u][/b]\n<br />\n<br />This mod exclusively modifies creature group sizes. Planet generation, vegetation, terrain, creature aggression and Sentinel populations remain unchanged.\n<br />Higher multipliers may impact performance and encounter engine population limits.\n<br />\n<br />[b]Installation[/b]\n<br />\n<br />Extract the archive and place [b]one[/b] of the included versions into \n<br />[code]No Man's Sky/GAMEDATA/MODS[/code].\n<br />Enable mods in your game settings.",
+    "state": "normal",
+    "warningMessage": "",
+    "files": [
+      {
+        "id": [
+          51148,
+          1634
+        ],
+        "uid": 7017976612812,
+        "file_id": 51148,
+        "name": "More Wildlife 1.0",
+        "version": "1",
+        "category_id": 1,
+        "category_name": "MAIN",
+        "is_primary": true,
+        "size": 64,
+        "file_name": "More Wildlife 1.0 4929 1 2026-12-26T21-38Z FpHgXM7nq.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1798321138,
+        "uploaded_time": "2026-12-26T21:38:58.000+00:00",
+        "mod_version": "1",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/4a92f2edd3cf767f9b5d36ed5e570235fbb8f68f21670fdfcb1d290bf7fdb96b",
+        "description": "",
+        "size_kb": 64,
+        "size_in_bytes": 65843,
+        "changelog_html": null,
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/ea/ea/31/eaea314d-a0e3-4c98-9a8c-fbe8f3354c3f"
+      }
+    ],
+    "changelogs": {}
+  },
+  {
+    "mod_id": 4930,
+    "name": "Overpowered S Class",
+    "summary": "Give S-Class starships the power worthy of their classification.",
+    "version": "1",
+    "picture_url": "https://staticdelivery.nexusmods.com/mods/1634/images/4930/4930-1798321352-2146223262.png",
+    "author": "LEM0NS92",
+    "updated_timestamp": 1798321387,
+    "created_timestamp": 1798321387,
+    "description": "S-Class 10K dramatically increases the base performance of S-Class starships, providing exceptional firepower, defensive capabilities and interstellar travel range.\n<br />Whether you're hunting pirates, exploring distant star systems or commanding a heavily armed corvette, S-Class technology now offers a significant advantage over lower-class vessels.\n<br />Features\n<br />[table][tr][th]Attribute[/th]\n<br />[th]Base Stat Increase[/th]\n<br />[/tr]\n<br />[tr][td]Damage[/td]\n<br />[td]+10,000[/td]\n<br />[/tr]\n<br />[tr][td]Shield Strength[/td]\n<br />[td]+10,000[/td]\n<br />[/tr]\n<br />[tr][td]Hyperdrive Range[/td]\n<br />[td]+10,000[/td]\n<br />[/tr]\n<br />[/table]Supported Starships\n<br />[list]\n<br />[*]Fighters[/*]\n<br />[*]Haulers[/*]\n<br />[*]Explorers[/*]\n<br />[*]Shuttles[/*]\n<br />[*]Exotic Ships[/*]\n<br />[*]Living Ships[/*]\n<br />[*]Solar Ships[/*]\n<br />[*]Sentinel Interceptors[/*]\n<br />[*]Corvettes[/*]\n<br />[/list]Additional Information\n<br />[list]\n<br />[*]Exclusively affects S-Class starships.[/*]\n<br />[*]Preserves natural statistical variation between ships.[/*]\n<br />[*]No changes to inventory capacity or supercharged slots.[/*]\n<br />[*]No changes to ship construction or collision mechanics.[/*]\n<br />[*]No DLL or additional software required.[/*]\n<br />[/list][b][u][color=#ffff00]Compatibility[/color][/u][/b]\n<br />\n<br />This mod modifies \n<br />[code]INVENTORYTABLE.MBIN[/code]and may conflict with other mods that modify the same file.\n<br />[b]Currently experimental.[/b] Existing starships may retain previously generated statistics. Actual displayed values depend on the game's internal calculations.\n<br />\n<br />Installation\n<br />\n<br />Extract the archive and place the [b]S-Class 10K[/b] folder into \n<br />[code]No Man's Sky/GAMEDATA/MODS[/code].\n<br />Back up your save before installing.",
+    "state": "normal",
+    "warningMessage": "",
+    "files": [
+      {
+        "id": [
+          51149,
+          1634
+        ],
+        "uid": 7017976612813,
+        "file_id": 51149,
+        "name": "S Class 10K",
+        "version": "1",
+        "category_id": 1,
+        "category_name": "MAIN",
+        "is_primary": true,
+        "size": 3,
+        "file_name": "S Class 10K 4930 1 2026-12-26T21-43Z kAMZq0aT7.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1798321382,
+        "uploaded_time": "2026-12-26T21:43:02.000+00:00",
+        "mod_version": "1",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/4f4084d6e8363de998017d263fee38c384b05f35683803c77b85202d14ba44b3",
+        "description": "",
+        "size_kb": 3,
+        "size_in_bytes": 3379,
+        "changelog_html": null,
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/b1/bc/bc/b1bcbcb7-c6db-4e7a-93ee-e02b56e927e0"
+      }
+    ],
+    "changelogs": {}
+  },
+  {
+    "mod_id": 4931,
+    "name": "Unlimited Freighter Range",
+    "summary": "Travel across the galaxy in a single jump.",
+    "version": "1",
+    "picture_url": "https://staticdelivery.nexusmods.com/mods/1634/images/4931/4931-1798321565-1067570037.png",
+    "author": "LEM0NS92",
+    "updated_timestamp": 1798321582,
+    "created_timestamp": 1798321582,
+    "description": "Unlimited Freighter Range dramatically increases the hyperdrive capabilities of your capital ship, allowing you to travel extraordinary distances without the need for countless individual warp jumps.\n<br />Take command of your fleet and explore the galaxy without the limitations of conventional freighter hyperdrive technology.\n<br />Features\n<br />[list]\n<br />[*][b]3,000,000 light-years of base hyperdrive range.[/b][/*]\n<br />[*]Effectively unlimited travel range within a galaxy.[/*]\n<br />[*]Travel to distant star systems in a single jump.[/*]\n<br />[*]Preserves existing freighter hyperdrive upgrades.[/*]\n<br />[*]No changes to regular starships.[/*]\n<br />[*]No DLL or additional software required.[/*]\n<br />[/list]What Remains Unchanged\n<br />[list]\n<br />[*]Hyperdrive fuel consumption.[/*]\n<br />[*]Star system access requirements.[/*]\n<br />[*]Galaxy core progression requirements.[/*]\n<br />[*]Other freighter technologies.[/*]\n<br />[/list][b][u][color=#ffff00]Compatibility[/color][/u][/b]\n<br />\n<br />This mod modifies \n<br />[code]NMS_REALITY_GCTECHNOLOGYTABLE.MBIN[/code]and may conflict with other mods that modify the same file.\n<br />\n<br />[b]Installation[/b]\n<br />\n<br />Extract the archive and place the [b]Unlimited-Freighter-Range[/b] folder into \n<br />[code]No Man's Sky/GAMEDATA/MODS[/code].\n<br />Enable mods and access the Galaxy Map from your freighter's bridge. Select Free Explore and choose your destination.\n<br />[b]The galaxy is now within your reach.[/b]",
+    "state": "normal",
+    "warningMessage": "",
+    "files": [
+      {
+        "id": [
+          51150,
+          1634
+        ],
+        "uid": 7017976612814,
+        "file_id": 51150,
+        "name": "Unlimited Freighter Range 1.0",
+        "version": "1",
+        "category_id": 1,
+        "category_name": "MAIN",
+        "is_primary": true,
+        "size": 29,
+        "file_name": "Unlimited Freighter Range 1.0 4931 1 2026-12-26T21-46Z 31ISml2iN.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1798321578,
+        "uploaded_time": "2026-12-26T21:46:18.000+00:00",
+        "mod_version": "1",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/7480d68514ca8a78254862fd9622c82a60abc918edd8c80ae48e4cb187633ecc",
+        "description": "",
+        "size_kb": 29,
+        "size_in_bytes": 30537,
+        "changelog_html": null,
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/70/39/0d/70390d8d-54b8-4c9f-83ce-6e08ed74c253"
+      }
+    ],
+    "changelogs": {}
+  },
+  {
+    "mod_id": 4932,
+    "name": "Realistic Black Holes",
+    "summary": "Experience black holes on a truly astronomical scale.",
+    "version": "1",
+    "picture_url": "https://staticdelivery.nexusmods.com/mods/1634/images/4932/4932-1798341459-1742771659.jpg",
+    "author": "LEM0NS92",
+    "updated_timestamp": 1798341488,
+    "created_timestamp": 1798341488,
+    "description": "Realistic Black Holes replaces the vanilla black hole model with a more cinematic, scientifically inspired representation featuring a glowing accretion disk, a dark event horizon, and animated rings of superheated matter.\n<br />Inspired by the appearance of black holes in modern astrophysical simulations, this mod aims to make encountering a black hole feel like a significant and intimidating discovery.\n<br />\n<br />[b][u][color=#ff7700]Features[/color][/u][/b]\n<br />[list]\n<br />[*]Completely redesigned black hole model.[/*]\n<br />[*]Massive scale, 15 times larger than the original custom model.[/*]\n<br />[*]Animated accretion disk with multiple independent rotation speeds.[/*]\n<br />[*]Glowing particle streams and orbital debris.[/*]\n<br />[*]Atmospheric haze that softens the outer edges of the accretion disk.[/*]\n<br />[*]Preserves vanilla black hole travel mechanics and destinations.[/*]\n<br />[*]No DLL required.[/*]\n<br />[/list][b][u][color=#ffff00]Compatibility[/color][/u][/b]\n<br />Compatible with mods that do not replace the black hole scene. Galaxy generation, planetary distances, and black hole locations remain unchanged.\n<br />\n<br />[b][u][color=#ffff00]Installation[/color][/u][/b]\n<br />Extract the mod folder into \n<br />[code]No Man's Sky/GAMEDATA/MODS[/code]and enable it through the in-game mod menu.",
+    "state": "normal",
+    "warningMessage": "",
+    "files": [
+      {
+        "id": [
+          51151,
+          1634
+        ],
+        "uid": 7017976612815,
+        "file_id": 51151,
+        "name": "Realistic Black Holes",
+        "version": "1",
+        "category_id": 1,
+        "category_name": "MAIN",
+        "is_primary": true,
+        "size": 11094,
+        "file_name": "Realistic Black Holes 4932 1 2026-12-27T03-18Z DcGFLK658.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1798341484,
+        "uploaded_time": "2026-12-27T03:18:04.000+00:00",
+        "mod_version": "1",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/793ee5670c3d7f420ca58518f1f05eb44d4ead0f245a0c4f29f53267b1e339f7",
+        "description": "",
+        "size_kb": 11094,
+        "size_in_bytes": 11360972,
+        "changelog_html": null,
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/29/df/3d/29df3d55-220f-462c-b442-15caf85d6557"
+      }
+    ],
+    "changelogs": {}
+  },
+  {
+    "mod_id": 4933,
+    "name": "Open Cockpit",
+    "summary": "Build your Corvette without sacrificing your view.",
+    "version": "1",
+    "picture_url": "https://staticdelivery.nexusmods.com/mods/1634/images/4933/4933-1798341721-888204207.png",
+    "author": "LEM0NS92",
+    "updated_timestamp": 1798341742,
+    "created_timestamp": 1798341742,
+    "description": "Open Cockpit transforms the Thunderbird-Class Cockpit into a minimalist pilot station, giving builders the freedom to design their own custom bridges, observation decks, and cockpit enclosures.\n<br />The original cockpit housing, canopy, dashboard, and surrounding structures have been removed, leaving the pilot's chair and functional flight controls exposed.\n<br />Whether you're building a panoramic command bridge, a futuristic starfighter, or an open-air spacecraft, Open Cockpit gives you greater creative freedom.\n<br />[b][u][color=#ffff00]\n<br />Features[/color][/u][/b]\n<br />[list]\n<br />[*]Unobstructed first-person visibility.[/*]\n<br />[*]Original animated pilot chair and flight controls.[/*]\n<br />[*]Holographic system compass locator restored.[/*]\n<br />[*]Reduced placement collision boundaries.[/*]\n<br />[*]Removed surrounding cockpit walls and canopy.[/*]\n<br />[*]Preserved original entry and exit interactions.[/*]\n<br />[*]Compatible with existing Corvettes.[/*]\n<br />[*]No DLL required.[/*]\n<br />[/list][b][u][color=#ffff00]Compatibility[/color][/u][/b]\n<br />\n<br />This mod exclusively replaces the [b]Thunderbird-Class Cockpit[/b]. All other cockpit styles remain unchanged.\n<br />It pairs particularly well with unrestricted Corvette building mods and Beyond Base Building.\n<br />Important\n<br />The cockpit enclosure has been removed intentionally. Players are encouraged to construct their own surrounding floors, walls, windows, and decorative structures.\n<br />Uninstalling the mod will restore the original Thunderbird cockpit, which may overlap custom structures built around the exposed chair.\n<br />\n<br />[b][u][color=#ffff00]Installation[/color][/u][/b]\n<br />\n<br />Extract the mod folder into \n<br />[code]No Man's Sky/GAMEDATA/MODS[/code]and enable it through the in-game mod menu.",
+    "state": "normal",
+    "warningMessage": "",
+    "files": [
+      {
+        "id": [
+          51152,
+          1634
+        ],
+        "uid": 7017976612816,
+        "file_id": 51152,
+        "name": "Open Cockpit",
+        "version": "1",
+        "category_id": 1,
+        "category_name": "MAIN",
+        "is_primary": true,
+        "size": 3,
+        "file_name": "Open Cockpit 4933 1 2026-12-27T03-22Z mijBfGAU5.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1798341738,
+        "uploaded_time": "2026-12-27T03:22:18.000+00:00",
+        "mod_version": "1",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/3c120ee0c98d3e4f8f6e321d219790ad35327ce199e72b981235be3657231134",
+        "description": "",
+        "size_kb": 3,
+        "size_in_bytes": 3441,
+        "changelog_html": null,
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/de/cf/e2/decfe24a-0e57-463d-9537-8bd0cfe55603"
+      }
+    ],
+    "changelogs": {}
+  },
+  {
+    "mod_id": 4934,
+    "name": "Starlight Figures",
+    "summary": "Bring a little piece of a galaxy far, far away into your universe.",
+    "version": "1",
+    "picture_url": "https://staticdelivery.nexusmods.com/mods/1634/images/4934/4934-1798341966-2097238473.jpg",
+    "author": "LEM0NS92",
+    "updated_timestamp": 1798341992,
+    "created_timestamp": 1798341992,
+    "description": "Starlight Figures introduces a collection of decorative Star Wars-inspired collectibles that can be placed throughout your planetary bases and Corvette interiors.\n<br />Display your favorite companions on a shelf, decorate your command bridge, or give your personal quarters a little more character.\n<br />Each figure is introduced as an independent buildable decoration, preserving all existing building parts.\n<br />Currently Included\n<br />[list]\n<br />[*][b]Grogu[/b] — The perfect little companion for your adventures across the galaxy.[/*]\n<br />[*][b]R2-D2[/b] — An iconic astromech droid ready to take its place aboard your ship.[/*]\n<br />[/list][b][u][color=#ffff00]Features[/color][/u][/b]\n<br />[list]\n<br />[*]Standalone decorative building parts.[/*]\n<br />[*]Custom build-menu icons.[/*]\n<br />[*]Compatible with planetary bases.[/*]\n<br />[*]Compatible with Corvette interiors.[/*]\n<br />[*]Adjustable scale and rotation.[/*]\n<br />[*]No existing decorations replaced.[/*]\n<br />[*]Requires only 15 Carbon per figure.[/*]\n<br />[*]No DLL required.[/*]\n<br />[/list]Where to Find\n<br />Open the construction menu and navigate to [b]Furniture / Decorations[/b].\n<br />\n<br />[b][u][color=#ffff00]Compatibility[/color][/u][/b]\n<br />\n<br />Successfully tested alongside Beyond Base Building. The figures are decorative and do not provide companion AI or interactive functionality.\n<br />\n<br />[b][u][color=#ffff00]Installation[/color][/u][/b]\n<br />\n<br />Extract the mod folder into \n<br />[code]No Man's Sky/GAMEDATA/MODS[/code]and enable it through the in-game mod menu.\n<br />Future Plans\n<br />I would like to expand Starlight Figures with additional characters, droids, creatures, and collectibles from across science fiction and fantasy.",
+    "state": "normal",
+    "warningMessage": "",
+    "files": [
+      {
+        "id": [
+          51153,
+          1634
+        ],
+        "uid": 7017976612817,
+        "file_id": 51153,
+        "name": "Starlight Figures",
+        "version": "1",
+        "category_id": 1,
+        "category_name": "MAIN",
+        "is_primary": true,
+        "size": 11851,
+        "file_name": "Starlight Figures 4934 1 2026-12-27T03-26Z 58qnW1y7t.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1798341989,
+        "uploaded_time": "2026-12-27T03:26:29.000+00:00",
+        "mod_version": "1",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/36f2c034df64f5f245bd98691fc9fb7c54b4c207e28044d630225bb8ff822b92",
+        "description": "",
+        "size_kb": 11851,
+        "size_in_bytes": 12136161,
+        "changelog_html": null,
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/8f/e4/8a/8fe48a15-a094-4558-9d50-3a96b6a43d1e"
+      }
+    ],
+    "changelogs": {}
+  },
+  {
+    "mod_id": 4935,
+    "name": "Replace Credits Received with r2d2",
+    "summary": "Replaces the \"Credits Received\" message for both identifying flora and fauna in scans as well as selling items. The sound used is a 1.2 second r2d2 sound clip.",
+    "version": "1",
+    "picture_url": "https://staticdelivery.nexusmods.com/mods/1634/images/4935/4935-1798410594-1914022248.png",
+    "author": "marediaboli",
+    "updated_timestamp": 1798410849,
+    "created_timestamp": 1798410849,
+    "description": "[size=4][b]Description[/b][/size]\n<br />[size=3][color=#D4D4D8]Replaces the too frequent and annoying \"Credits Received\" message in NMS, both while identifying flora and fauna and when selling items.[/color][/size]\n<br />\n<br />[size=4][b]Installation instructions[/b][/size]\n<br />[size=3][color=#D4D4D8]Mod may be installed via Mod Manager.[/color][/size]\n<br />\n<br />[size=3][color=#D4D4D8]MANUAL INSTALL:[/color][/size]\n<br />[size=3][color=#D4D4D8]Copy the Audio file from the mod folder to &lt;main game directory&gt;&#92;GAMEDATA&#92;MODS&#92;[/color][/size]\n<br />\n<br />[b][size=4]Requirements[/size][/b]\n<br />[size=3][color=#D4D4D8]None[/color][/size]",
+    "state": "normal",
+    "warningMessage": "",
+    "files": [
+      {
+        "id": [
+          51158,
+          1634
+        ],
+        "uid": 7017976612822,
+        "file_id": 51158,
+        "name": "Beepboop",
+        "version": "1",
+        "category_id": 1,
+        "category_name": "MAIN",
+        "is_primary": true,
+        "size": 13,
+        "file_name": "Beepboop 4935 1 2026-12-27T22-30Z 8gT07OIJo.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1798410651,
+        "uploaded_time": "2026-12-27T22:30:51.000+00:00",
+        "mod_version": "1",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/fbb6744ba476f21cbde60f661667174aad150f18da28ec569514017aaec77655",
+        "description": "",
+        "size_kb": 13,
+        "size_in_bytes": 13492,
+        "changelog_html": null,
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/fb/06/50/fb06502b-95e4-47d8-a7fb-5e40ebe296aa"
+      }
+    ],
+    "changelogs": {}
+  },
+  {
+    "mod_id": 4936,
+    "name": "Pyrefly Teleporter Colors",
+    "summary": "Paint your base teleporters, large or small, and the light inside matches. Works with the game's own paint menu.",
+    "version": "1.2",
+    "picture_url": "https://staticdelivery.nexusmods.com/mods/1634/images/4936/4936-1798426708-1517251308.jpg",
+    "author": "PyreSects",
+    "updated_timestamp": 1798488565,
+    "created_timestamp": 1798426952,
+    "description": "[b]Paint your teleporter and the light inside matches. Now for both sizes.[/b]\n<br />\n<br />In the normal game you can paint the frame, but the light inside stays the same color. With this mod the whole teleporter takes your paint.\n<br />\n<br />[b]Large teleporter[/b]\n<br />- The swirling portal\n<br />- The glow around it\n<br />- The lights that run around the ring\n<br />\n<br />[b]Small teleporter (new in 1.1)[/b]\n<br />- The beam you step into\n<br />- The light strips\n<br />- The screen\n<br />\n<br />[b]How to use it[/b]\n<br />Paint the teleporter with the game's own build menu, like any other base part. The color changes right away. There is nothing to set up, and every teleporter can be a different color.\n<br />\n<br />[b]Good to know[/b]\n<br />Paints with two colors use the first one.\n<br />Black gives you a clear, see-through portal or beam.\n<br />Concrete, rust, stone and wood finishes all work. The light keeps its color.\n<br />Teleporters on space stations, the Anomaly and corvettes are not changed.\n<br />\n<br />[b]Install[/b]\n<br />Use Vortex, or unzip the PyreflyTeleporterColors folder into GAMEDATA&#92;MODS.\n<br />\n<br />Looks only. It may conflict with other mods that change the base teleporters.\n<br />\n<br />Made for No Man's Sky 7.16. No program to run, just game files.\n<br />\n<br />Also by me: [url=https://www.nexusmods.com/nomanssky/mods/4924]Pyrefly Weapon Colors[/url]",
+    "state": "normal",
+    "warningMessage": "",
+    "files": [
+      {
+        "id": [
+          51159,
+          1634
+        ],
+        "uid": 7017976612823,
+        "file_id": 51159,
+        "name": "Pyrefly Teleporter Colors",
+        "version": "1.0",
+        "category_id": 7,
+        "category_name": "ARCHIVED",
+        "is_primary": false,
+        "size": 241,
+        "file_name": "Pyrefly Teleporter Colors 4936 1.0 2026-12-28T02-59Z aCzNuEGhK.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1798426764,
+        "uploaded_time": "2026-12-28T02:59:24.000+00:00",
+        "mod_version": "1.0",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/2506e1343ae8ff764ba02b89edb013c0c927d6b97ec30a3ef248bb6b7b99f437",
+        "description": "",
+        "size_kb": 241,
+        "size_in_bytes": 246896,
+        "changelog_html": null,
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/fd/cd/0b/fdcd0b61-c4a6-4e5c-90ce-e7f7771509b5"
+      },
+      {
+        "id": [
+          51162,
+          1634
+        ],
+        "uid": 7017976612826,
+        "file_id": 51162,
+        "name": "Pyrefly Teleporter Colors",
+        "version": "1.1",
+        "category_id": 4,
+        "category_name": "OLD_VERSION",
+        "is_primary": false,
+        "size": 254,
+        "file_name": "Pyrefly Teleporter Colors 4936 1.1 2026-12-28T04-43Z 8gT07OIJP.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1798433015,
+        "uploaded_time": "2026-12-28T04:43:35.000+00:00",
+        "mod_version": "1.1",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/6ace704db37d9cf73e0dd534cf71d6997d34eda905e95850131c11d5f5de4129",
+        "description": "",
+        "size_kb": 254,
+        "size_in_bytes": 260272,
+        "changelog_html": "The small teleporter now takes your paint too: the beam, the light strips and the screen.\nThe large teleporter is unchanged.",
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/95/67/9e/95679eff-29cf-49ab-8763-79c00398328f"
+      },
+      {
+        "id": [
+          51170,
+          1634
+        ],
+        "uid": 7017976612834,
+        "file_id": 51170,
+        "name": "Pyrefly Teleporter Colors",
+        "version": "1.2",
+        "category_id": 1,
+        "category_name": "MAIN",
+        "is_primary": true,
+        "size": 256,
+        "file_name": "Pyrefly Teleporter Colors 4936 1.2 2026-12-28T20-09Z kAMZq0aTz.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1798488565,
+        "uploaded_time": "2026-12-28T20:09:25.000+00:00",
+        "mod_version": "1.2",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/880b3ad8943fbba8743ee9e722cc398254c5e88fc35adf17851b883d88babe74",
+        "description": "",
+        "size_kb": 256,
+        "size_in_bytes": 262910,
+        "changelog_html": "Settlement portals keep the game's original colors. Your own base teleporters still follow your paint.",
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/75/98/00/759800e3-1691-4b76-8d65-152ec6fe8cb6"
+      }
+    ],
+    "changelogs": {
+      "1.1": [
+        "The small teleporter now takes your paint too: the beam, the light strips and the screen.",
+        "The large teleporter is unchanged."
+      ],
+      "1.2": [
+        "Settlement portals keep the game's original colors. Your own base teleporters still follow your paint."
+      ]
+    }
+  },
+  {
+    "mod_id": 4937,
+    "name": "Pop-Up Auto ECHO-1 Base",
+    "summary": "Automatically construct a fully equipped ECHO-1 planetary base when claiming a Base Computer. Includes 18 rooms, five biodomes, ten storage containers, power infrastructure and four upgraded Exocraft. Experimental and designed for new saves.",
+    "version": "1",
+    "picture_url": "https://staticdelivery.nexusmods.com/mods/1634/images/4937/4937-1798470203-1301346015.png",
+    "author": "SkyMod001",
+    "updated_timestamp": 1798470333,
+    "created_timestamp": 1798470333,
+    "description": "[code]NMS - POP-UP BASE - v1.0\n<br />Created by SkyMod001\n<br />\n<br />━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n<br />\n<br />OVERVIEW\n<br />\n<br />Claim a Base Computer and watch your new home appear automatically.\n<br />\n<br />Pop-Up Base deploys ECHO-1, a pre-designed planetary base created in Blender, directly around your newly claimed Base Computer.\n<br />\n<br />The mod places individual base components, allowing you to interact with, customise and expand your base through the normal in-game building system.\n<br />\n<br />Once successfully saved, the base can remain in your game after uninstalling the mod.\n<br />\n<br />━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n<br />\n<br />FEATURES\n<br />\n<br />• Automatic construction upon claiming a Base Computer.\n<br />• 284 automatically placed base components.\n<br />• 18 interconnected rooms.\n<br />• Five biodomes containing 80 NipNip plants.\n<br />• Ten storage containers.\n<br />• Landing pad.\n<br />• Solar panels, batteries and biofuel reactors.\n<br />• Pre-installed electrical wiring.\n<br />• Specialist, Utopia and Autophage terminals.\n<br />• Refining and resource collection equipment.\n<br />• Four Exocraft bays with upgraded vehicle profiles.\n<br />• No manual save editing required.\n<br />• Removable after successful deployment.\n<br />• Steam Deck support.\n<br />\n<br />━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n<br />\n<br />IMPORTANT — EXPERIMENTAL MOD\n<br />\n<br />This is an experimental DLL-based mod. Bugs, incomplete construction, crashes and save corruption are possible.\n<br />\n<br />ALWAYS BACK UP YOUR SAVES BEFORE INSTALLING.\n<br />\n<br />Designed for fresh single-player saves with multiplayer disabled. Creative Mode is recommended for initial testing.\n<br />\n<br />Avoid loading valuable existing saves while the mod is installed.\n<br />\n<br />Developed for No Man's Sky 7.16, Steam build 187408. Future game updates may require a compatibility update.\n<br />\n<br />━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n<br />\n<br />INSTALLATION\n<br />\n<br />1. Completely close No Man's Sky.\n<br />2. Download and extract the main archive.\n<br />3. In Steam, select No Man's Sky followed by Manage and Browse Local Files.\n<br />4. Copy the contents of the included Binaries folder into the game's Binaries folder.\n<br />\n<br />Both files should sit beside NMS.exe.\n<br />\n<br />• xinput9_1_0.dll\n<br />• AutoECHO1.dll\n<br />\n<br />5. Enable mods and launch the game.\n<br />\n<br />Do not overwrite unrelated DLL files. No additional mod dependencies are required.\n<br />\n<br />STEAM DECK / PROTON\n<br />\n<br />Enter the following under Steam Properties &gt; General &gt; Launch Options.\n<br />\n<br />WINEDLLOVERRIDES=\"xinput9_1_0=n,b\" %command%\n<br />\n<br />Additional launch configurations are included in the README.\n<br />\n<br />━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n<br />\n<br />HOW TO USE\n<br />\n<br />1. Start a fresh Creative or Normal save.\n<br />2. Find a flat, open area with approximately 80 metres of clearance in every direction.\n<br />3. Place a Base Computer and claim it within three minutes, or claim a naturally occurring base site.\n<br />4. ECHO-1 should automatically appear.\n<br />5. Check the buildings, equipment, storage and electrical connections.\n<br />6. Enter and exit your starship to create a restore point.\n<br />7. Completely exit the game, keeping the mod installed.\n<br />8. Restart the game and reload your restore point.\n<br />9. Verify your base and upgraded Exocraft.\n<br />10. Save again and completely exit the game before uninstalling.\n<br />\n<br />The mod does not automatically flatten terrain. Choose your building location carefully.\n<br />\n<br />━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n<br />\n<br />EXOCRAFT UPGRADES\n<br />\n<br />Four stock Exocraft receive upgraded technology and customised appearances.\n<br />\n<br />• Roamer — 21 installed modules.\n<br />• Colossus — 21 installed modules.\n<br />• Nautilon — 14 installed modules.\n<br />• Minotaur — 16 installed modules.\n<br />\n<br />Keep these vehicles unmodified until the initial save and restart procedure is complete.\n<br />\n<br />━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n<br />\n<br />UNINSTALLATION\n<br />\n<br />Once your base and Exocraft have been successfully saved and verified, close the game and remove AutoECHO1.dll.\n<br />\n<br />Remove xinput9_1_0.dll and restore your original Steam launch options if no other compatible mod requires them.\n<br />\n<br />Your saved base and vehicle upgrades should remain.\n<br />\n<br />Leaving the mod installed may trigger additional construction when claiming another base.\n<br />\n<br />━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n<br />\n<br />COMPATIBILITY\n<br />\n<br />Designed to work alongside my following mods.\n<br />\n<br />• NMS - Bioluminescent Beginnings - v1.0\n<br />• NMS - Steady Base Computer - v1.0\n<br />\n<br />Bioluminescent Beginnings uses the same shared loader. Only one copy of xinput9_1_0.dll is required.\n<br />\n<br />Avoid other automatic base construction mods and conflicting DLL loaders.\n<br />\n<br />Compatibility has been checked through offline testing. Live gameplay behaviour may vary.\n<br />\n<br />━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n<br />\n<br />OPTIONAL CREATOR KIT\n<br />\n<br />Interested in creating your own Pop-Up Base?\n<br />\n<br />An optional Creator Kit is available for fellow mod authors and aspiring creators.\n<br />\n<br />It includes the complete mod, editable Blender templates, source code, blueprint data, compilation tools and a detailed guide explaining how to create your own automatically deployed planetary bases using ChatGPT or other AI assistants.\n<br />\n<br />The Creator Kit is entirely optional for normal gameplay.\n<br />\n<br />━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n<br />\n<br />CREDITS\n<br />\n<br />SkyMod001\n<br />Original concept, ECHO-1 base design, Blender layout, Exocraft configurations, gameplay direction and testing.\n<br />\n<br />ChatGPT 6.3 Astra — OpenAI\n<br />AI-assisted development, programming, technical research, implementation, troubleshooting, offline testing, documentation and Creator Kit development.\n<br />\n<br />Special thanks to Hello Games for creating No Man's Sky.\n<br />\n<br />━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n<br />\n<br />VERSION 1.0\n<br />\n<br />Initial public release.\n<br />\n<br />Feedback, bug reports and suggestions are welcome.[/code]",
+    "state": "normal",
+    "warningMessage": "",
+    "files": [
+      {
+        "id": [
+          51164,
+          1634
+        ],
+        "uid": 7017976612828,
+        "file_id": 51164,
+        "name": "NMS Pop Up Base V1.0",
+        "version": "1",
+        "category_id": 1,
+        "category_name": "MAIN",
+        "is_primary": true,
+        "size": 17,
+        "file_name": "NMS Pop Up Base V1.0 4937 1 2026-12-28T15-00Z 4tDiNuf2Q.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1798470002,
+        "uploaded_time": "2026-12-28T15:00:02.000+00:00",
+        "mod_version": "1",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/25467928ebeb72800d7e1ff8e2a1055d2bac64fc99cc8b672cede93d2f48982c",
+        "description": "Automatically deploys the complete ECHO-1 base when claiming a new base site. Includes all required mod files and installation instructions. Compatible with Bioluminescent Beginnings and Steady Base Computer.<br /><br />Experimental release. Back up your saves.",
+        "size_kb": 17,
+        "size_in_bytes": 18259,
+        "changelog_html": "Version 1.0 – Initial Release (Experimental)\n• Automatic ECHO-1 base deployment upon claiming a new base site.\n• 18 prefabricated rooms with connecting glass corridors.\n• 5 fully planted biodomes.\n• 4 Exocraft bays and a starship landing pad.\n• Integrated power generation, batteries and electrical wiring.\n• Storage, specialist terminals and functional equipment.\n• Compatibility with Bioluminescent Beginnings and Steady Base Computer.\n• Optional Creator Kit with source code, Blender project files and an AI-assisted development guide.\nVersion 1.0 – Initial Release\n• Included the complete Pop-Up Base v1.0 mod.\n• Included original source code and blueprint data.\n• Added ECHO-1 and Outpost Blender project files.\n• Included blueprint export and mod-building tools.\n• Added documentation explaining automatic base deployment.\n• Added a step-by-step guide to creating custom pop-up bases using Blender, ChatGPT or other AI tools.\n• Included testing and troubleshooting guidance.",
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/c8/6f/94/c86f94d5-8684-4197-8c3c-ca58ac1030c7"
+      },
+      {
+        "id": [
+          51165,
+          1634
+        ],
+        "uid": 7017976612829,
+        "file_id": 51165,
+        "name": "NMS Pop Up Base V1.0 Creator Kit",
+        "version": "1",
+        "category_id": 7,
+        "category_name": "ARCHIVED",
+        "is_primary": false,
+        "size": 290,
+        "file_name": "NMS Pop Up Base V1.0 Creator Kit 4937 1 2026-12-28T15-03Z qTSCvoulG.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1798470181,
+        "uploaded_time": "2026-12-28T15:03:01.000+00:00",
+        "mod_version": "1",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/c6a80477dd6d4c2c1e0119446f201c170d33550ddbe26a3e58ffee9b34ef1552",
+        "description": "Includes the complete Pop-Up Base v1.0 mod, source code, Blender project files and a step-by-step guide explaining how the mod works and how to create your own pop-up bases using Blender, ChatGPT or other AI tools.<br /><br />Back up your saves.",
+        "size_kb": 290,
+        "size_in_bytes": 297407,
+        "changelog_html": "Version 1.0 – Initial Release (Experimental)\n• Automatic ECHO-1 base deployment upon claiming a new base site.\n• 18 prefabricated rooms with connecting glass corridors.\n• 5 fully planted biodomes.\n• 4 Exocraft bays and a starship landing pad.\n• Integrated power generation, batteries and electrical wiring.\n• Storage, specialist terminals and functional equipment.\n• Compatibility with Bioluminescent Beginnings and Steady Base Computer.\n• Optional Creator Kit with source code, Blender project files and an AI-assisted development guide.\nVersion 1.0 – Initial Release\n• Included the complete Pop-Up Base v1.0 mod.\n• Included original source code and blueprint data.\n• Added ECHO-1 and Outpost Blender project files.\n• Included blueprint export and mod-building tools.\n• Added documentation explaining automatic base deployment.\n• Added a step-by-step guide to creating custom pop-up bases using Blender, ChatGPT or other AI tools.\n• Included testing and troubleshooting guidance.",
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/a3/42/cb/a342cba6-9200-4a4b-8e96-6cab8726dbba"
+      }
+    ],
+    "changelogs": {
+      "1": [
+        "Version 1.0 – Initial Release (Experimental)",
+        "• Automatic ECHO-1 base deployment upon claiming a new base site.",
+        "• 18 prefabricated rooms with connecting glass corridors.",
+        "• 5 fully planted biodomes.",
+        "• 4 Exocraft bays and a starship landing pad.",
+        "• Integrated power generation, batteries and electrical wiring.",
+        "• Storage, specialist terminals and functional equipment.",
+        "• Compatibility with Bioluminescent Beginnings and Steady Base Computer.",
+        "• Optional Creator Kit with source code, Blender project files and an AI-assisted development guide.",
+        "Version 1.0 – Initial Release",
+        "• Included the complete Pop-Up Base v1.0 mod.",
+        "• Included original source code and blueprint data.",
+        "• Added ECHO-1 and Outpost Blender project files.",
+        "• Included blueprint export and mod-building tools.",
+        "• Added documentation explaining automatic base deployment.",
+        "• Added a step-by-step guide to creating custom pop-up bases using Blender, ChatGPT or other AI tools.",
+        "• Included testing and troubleshooting guidance."
+      ]
+    }
+  },
+  {
+    "mod_id": 4938,
+    "name": "Bioluminescent Beginnings",
+    "summary": "Begin your journey on a beautiful bioluminescent bubble world in a Korvax system. Featuring 18,920 screened starting systems, glowing grass, floating bubbles, reduced Sentinel activity and calmer weather. Designed for a more peaceful beginning in No Man’s Sky.",
+    "version": "1",
+    "picture_url": "https://staticdelivery.nexusmods.com/mods/1634/images/4938/4938-1798472332-1899477238.jpg",
+    "author": "SkyMod001",
+    "updated_timestamp": 1798472651,
+    "created_timestamp": 1798472651,
+    "description": "[code]NMS - BIOLUMINESCENT BEGINNINGS\n<br />Version 1.0 | Experimental Release\n<br />Created by SkyMod001\n<br />\n<br />ABOUT THE MOD\n<br />\n<br />Imagine waking up on a lush alien world surrounded by floating bubbles, colourful vegetation and grass that illuminates the landscape after sunset.\n<br />\n<br />Bioluminescent Beginnings changes how your starting planet is selected, giving you the opportunity to begin your adventure on one of the more beautiful worlds in No Man’s Sky.\n<br />\n<br />Perfect for explorers, base builders and players looking for a more peaceful beginning.\n<br />\n<br />\n<br />FEATURES\n<br />\n<br />• 18,920 screened starting systems within the Euclid galaxy.\n<br />• Targets lush, bioluminescent bubble planets.\n<br />• Targets Korvax-controlled star systems.\n<br />• Automatic starting planet selection.\n<br />• Suppressed scheduled storms.\n<br />• Reduced roaming Sentinel activity.\n<br />• Electrical and gravitational bubble weather hazards disabled.\n<br />• Compatible with NMS - Pop-Up Base v1.0.\n<br />• No manual save editing required.\n<br />\n<br />\n<br />IMPORTANT INFORMATION\n<br />\n<br />This is an experimental mod. Please back up your saves before installation.\n<br />\n<br />The starting planet selector only affects new games. Existing saves retain their current locations.\n<br />\n<br />Weather and Sentinel adjustments affect ALL saves while the mod is installed. Mission-related encounters, protected locations and wanted-level responses may still occur.\n<br />\n<br />Planetary conditions and vegetation can vary. A new starting location is not guaranteed on every attempt.\n<br />\n<br />\n<br />REQUIREMENTS\n<br />\n<br />• No Man’s Sky on Steam.\n<br />• Game version 7.16 – Build 187408.\n<br />• Windows or Steam Deck using Proton.\n<br />• A fresh single-player save.\n<br />\n<br />Check the executable version against the included README before installation.\n<br />\n<br />\n<br />INSTALLATION\n<br />\n<br />1. Back up your save files outside Steam Cloud.\n<br />\n<br />2. Close No Man’s Sky completely.\n<br />\n<br />3. Download and extract the main mod archive.\n<br />\n<br />4. Open Steam, right-click No Man’s Sky and select Manage &gt; Browse local files.\n<br />\n<br />5. Copy the Binaries and GAMEDATA folders into your main No Man’s Sky installation directory.\n<br />\n<br />6. Merge the folders and enable mods.\n<br />\n<br />7. Launch the game and start a new save.\n<br />\n<br />If you already have NMS - Pop-Up Base v1.0 installed, both mods share the same xinput9_1_0.dll file. Keep the existing matching file.\n<br />\n<br />\n<br />STEAM DECK / PROTON USERS\n<br />\n<br />Open Steam &gt; No Man’s Sky &gt; Properties &gt; General &gt; Launch Options.\n<br />\n<br />Enter the following command if your launch options are empty.\n<br />\n<br />WINEDLLOVERRIDES=\"xinput9_1_0=n,b\" %command%\n<br />\n<br />If you also use SteamDeck=0 and a winmm.dll mod, use the following combined command.\n<br />\n<br />SteamDeck=0 WINEDLLOVERRIDES=\"winmm=n,b;xinput9_1_0=n,b\" %command%\n<br />\n<br />Preserve any other required launch options.\n<br />\n<br />\n<br />HOW TO USE\n<br />\n<br />• Start a new Creative or Normal game.\n<br />• Disable multiplayer during initial testing.\n<br />• Allow approximately 90 seconds on the starting planet before leaving.\n<br />• Check your system through the Discoveries menu.\n<br />• Wait until nightfall to experience the bioluminescence.\n<br />• Save, exit and reload your game.\n<br />\n<br />To try another starting planet, return to the main menu and create another new save.\n<br />\n<br />Avoid using this mod during Expeditions.\n<br />\n<br />\n<br />UNINSTALLATION\n<br />\n<br />Once you are happy with your starting planet, save your game and close it completely.\n<br />\n<br />Remove the following files and folder.\n<br />\n<br />Binaries/bbplanets.dll\n<br />GAMEDATA/MODS/BioluminescentBeginnings110\n<br />\n<br />Also remove Binaries/xinput9_1_0.dll and restore your original launch options if no other installed mod requires them.\n<br />\n<br />Your saved starting location will remain. Normal weather and Sentinel behaviour will return once the relevant mod files are removed.\n<br />\n<br />\n<br />OPTIONAL CREATOR KIT\n<br />\n<br />Interested in creating your own starting planet mod?\n<br />\n<br />The optional Creator Kit includes the complete playable mod, development tools, source code, destination data, example projects and a step-by-step guide to creating your own starting planet mods using ChatGPT or other AI tools.\n<br />\n<br />No separate main file download is required.\n<br />\n<br />\n<br />COMPATIBILITY\n<br />\n<br />Compatible with NMS - Pop-Up Base v1.0 (Shared R1).\n<br />\n<br />Avoid combining this mod with other starting planet selectors, incompatible DLL loaders or mods that modify the same weather and Sentinel files.\n<br />\n<br />Remove the mod before updating No Man’s Sky until compatibility has been confirmed.\n<br />\n<br />\n<br />CREDITS\n<br />\n<br />SkyMod001\n<br />Original concept, creative direction and gameplay testing.\n<br />\n<br />ChatGPT 6.3 Astra – OpenAI\n<br />Mod development, programming, technical research, troubleshooting, development tools and documentation.\n<br />\n<br />Hello Games\n<br />Creators of No Man’s Sky.\n<br />\n<br />\n<br />Enjoy your new beginning, Traveller.[/code]",
+    "state": "normal",
+    "warningMessage": "",
+    "files": [
+      {
+        "id": [
+          51166,
+          1634
+        ],
+        "uid": 7017976612830,
+        "file_id": 51166,
+        "name": "NMS Bioluminescent Beginnings V1.0",
+        "version": "1",
+        "category_id": 1,
+        "category_name": "MAIN",
+        "is_primary": true,
+        "size": 282,
+        "file_name": "NMS Bioluminescent Beginnings V1.0 4938 1 2026-12-28T15-34Z JrNPcYFER.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1798472094,
+        "uploaded_time": "2026-12-28T15:34:54.000+00:00",
+        "mod_version": "1",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/a02d51bcd5016555f4985a0349796f4662871ac0532c2060c930c029af36323a",
+        "description": "Start a new game on a bioluminescent bubble world selected from 18,920 screened systems. Reduces storms and roaming Sentinel activity across all saves while installed. Includes installation instructions.<br /><br />Experimental release. Back up your saves.",
+        "size_kb": 282,
+        "size_in_bytes": 288781,
+        "changelog_html": "Version 1.0 – Initial Release (Experimental)\n• Automatic starting planet selection for new games.\n• Added 18,920 screened starting systems within Euclid.\n• Targets bioluminescent bubble worlds in Korvax systems.\n• Suppressed scheduled storms.\n• Reduced roaming Sentinel activity.\n• Disabled electrical and gravitational bubble weather hazards.\n• Added compatibility with NMS - Pop-Up Base v1.0.\n• Disabled diagnostic logging for the public release.\n• Included Windows and Steam Deck installation instructions.\nNote: Weather and Sentinel changes affect all saves while installed.\nVersion 1.0 – Initial Release\n• Included the complete Bioluminescent Beginnings v1.0 mod.\n• Added planetary data covering 18,920 screened Euclid systems.\n• Included example source code and development tools.\n• Added example projects for fixed and random starting planets.\n• Included tools for creating custom starting planet selections.\n• Added a step-by-step AI-assisted mod development guide.\n• Included ready-to-use ChatGPT prompts.\n• Added testing and troubleshooting guidance.",
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/f7/67/17/f76717d8-59ff-4caa-a7de-90c9cb380f4a"
+      },
+      {
+        "id": [
+          51167,
+          1634
+        ],
+        "uid": 7017976612831,
+        "file_id": 51167,
+        "name": "NMS Bioluminescent Beginnings V1.0 Creator Kit",
+        "version": "1",
+        "category_id": 7,
+        "category_name": "ARCHIVED",
+        "is_primary": false,
+        "size": 800,
+        "file_name": "NMS Bioluminescent Beginnings V1.0 Creator Kit 4938 1 2026-12-28T15-38Z tScz2hUBg.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1798472284,
+        "uploaded_time": "2026-12-28T15:38:04.000+00:00",
+        "mod_version": "1",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/129ba30d0939c41174e28ac073a599b4f386dab02eebfcef779bac982f9aeb4a",
+        "description": "Includes the complete Bioluminescent Beginnings v1.0 mod, example source code, planetary data, development tools and a step-by-step guide to creating your own starting planet mods using ChatGPT or other AI tools.<br /><br />Back up your saves.",
+        "size_kb": 800,
+        "size_in_bytes": 819631,
+        "changelog_html": "Version 1.0 – Initial Release (Experimental)\n• Automatic starting planet selection for new games.\n• Added 18,920 screened starting systems within Euclid.\n• Targets bioluminescent bubble worlds in Korvax systems.\n• Suppressed scheduled storms.\n• Reduced roaming Sentinel activity.\n• Disabled electrical and gravitational bubble weather hazards.\n• Added compatibility with NMS - Pop-Up Base v1.0.\n• Disabled diagnostic logging for the public release.\n• Included Windows and Steam Deck installation instructions.\nNote: Weather and Sentinel changes affect all saves while installed.\nVersion 1.0 – Initial Release\n• Included the complete Bioluminescent Beginnings v1.0 mod.\n• Added planetary data covering 18,920 screened Euclid systems.\n• Included example source code and development tools.\n• Added example projects for fixed and random starting planets.\n• Included tools for creating custom starting planet selections.\n• Added a step-by-step AI-assisted mod development guide.\n• Included ready-to-use ChatGPT prompts.\n• Added testing and troubleshooting guidance.",
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/ff/1c/5c/ff1c5cb3-df3a-4b63-8a92-58c4905183d1"
+      }
+    ],
+    "changelogs": {
+      "1": [
+        "Version 1.0 – Initial Release (Experimental)",
+        "• Automatic starting planet selection for new games.",
+        "• Added 18,920 screened starting systems within Euclid.",
+        "• Targets bioluminescent bubble worlds in Korvax systems.",
+        "• Suppressed scheduled storms.",
+        "• Reduced roaming Sentinel activity.",
+        "• Disabled electrical and gravitational bubble weather hazards.",
+        "• Added compatibility with NMS - Pop-Up Base v1.0.",
+        "• Disabled diagnostic logging for the public release.",
+        "• Included Windows and Steam Deck installation instructions.",
+        "Note: Weather and Sentinel changes affect all saves while installed.",
+        "Version 1.0 – Initial Release",
+        "• Included the complete Bioluminescent Beginnings v1.0 mod.",
+        "• Added planetary data covering 18,920 screened Euclid systems.",
+        "• Included example source code and development tools.",
+        "• Added example projects for fixed and random starting planets.",
+        "• Included tools for creating custom starting planet selections.",
+        "• Added a step-by-step AI-assisted mod development guide.",
+        "• Included ready-to-use ChatGPT prompts.",
+        "• Added testing and troubleshooting guidance."
+      ]
+    }
+  },
+  {
+    "mod_id": 4939,
+    "name": "Hardframe Exomech Reskins - New Colors for the Minotaur Mech(ch)",
+    "summary": "This mod provides 40 new skins for the hardframe exomech pieces (the new parts with the Sentinel update that can't normally be changed from blue) and 10 new chest light colors.",
+    "version": "1",
+    "picture_url": "https://staticdelivery.nexusmods.com/mods/1634/images/4939/4939-1798481089-1624502456.jpg",
+    "author": "cxzygyyds",
+    "updated_timestamp": 1798481204,
+    "created_timestamp": 1798481204,
+    "description": "\n<br />\n<br />我只是个汉化的并增强的，具体看 [url=https://www.nexusmods.com/nomanssky/mods/2180]gMech Hardframe Exomech 换皮——No Man's Sky Nexus 上牛头怪机甲的新配色——模组与社区[/url]\n<br />I’ve simply localized and enhanced it; see here for details. [url=https://www.nexusmods.com/nomanssky/mods/2180]gMech Hardframe Exomech 换皮——No Man's Sky Nexus 上牛头怪机甲的新配色——模组与社区[/url] ",
+    "state": "normal",
+    "warningMessage": "",
+    "files": [
+      {
+        "id": [
+          51168,
+          1634
+        ],
+        "uid": 7017976612832,
+        "file_id": 51168,
+        "name": "Rigid-Frame Exocraft Appearance Mod (New Format)",
+        "version": "1",
+        "category_id": 1,
+        "category_name": "MAIN",
+        "is_primary": true,
+        "size": 85169,
+        "file_name": "Rigid-Frame Exocraft Appearance Mod (New Format) 4939 1 2026-12-28T18-06Z N2LUkQHAd.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1798481195,
+        "uploaded_time": "2026-12-28T18:06:35.000+00:00",
+        "mod_version": "1",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/acadc511fe17a23473ca4eae7ce3f8a4ac96e1855e86f3b3ba5b182a54ba942e",
+        "description": "",
+        "size_kb": 85169,
+        "size_in_bytes": 87213473,
+        "changelog_html": null,
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/37/7a/23/377a232e-c3c7-4ae9-98d6-194b42114210"
+      }
+    ],
+    "changelogs": {}
+  },
+  {
+    "mod_id": 4940,
+    "name": "Pyrefly Clear Horizons",
+    "summary": "Removes the bright haze that sits at eye level on planets and washes out the view. Storm fog and the fog you fly through in your ship are left alone. Works alongside Stratos.",
+    "version": "1.0",
+    "picture_url": "https://staticdelivery.nexusmods.com/mods/1634/images/4940/4940-1798485969-1215843753.jpg",
+    "author": "PyreSects",
+    "updated_timestamp": 1798486030,
+    "created_timestamp": 1798486030,
+    "description": "Removes the bright haze that sits at eye level on planets and washes out the view.\n<br />\n<br />Storm fog and the fog you fly through in your ship are left alone.\n<br />\n<br />Works alongside Stratos.\n<br />\n<br />Doesn't touch your save.",
+    "state": "normal",
+    "warningMessage": "",
+    "files": [
+      {
+        "id": [
+          51169,
+          1634
+        ],
+        "uid": 7017976612833,
+        "file_id": 51169,
+        "name": "Pyrefly Clear Horizons 1.0",
+        "version": "1.0",
+        "category_id": 1,
+        "category_name": "MAIN",
+        "is_primary": true,
+        "size": 0,
+        "file_name": "Pyrefly Clear Horizons 1.0 4940 1.0 2026-12-28T19-26Z XnaJySDIF.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1798486003,
+        "uploaded_time": "2026-12-28T19:26:43.000+00:00",
+        "mod_version": "1.0",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/a27433d4f9e6fba855257de2a675db0850a56f88a2be37cd4333f5e0f3990200",
+        "description": "",
+        "size_kb": 0,
+        "size_in_bytes": 948,
+        "changelog_html": null,
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/02/77/b3/0277b324-aa8b-49f2-8849-17873b43d2dc"
       }
     ],
     "changelogs": {}
