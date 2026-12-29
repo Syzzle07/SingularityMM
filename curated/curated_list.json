@@ -724729,12 +724729,12 @@
     "mod_id": 4891,
     "name": "More Powerful Pirates",
     "summary": "Makes pirate ships more threatening adversaries.",
-    "version": "7.16",
+    "version": "7.16a",
     "picture_url": "https://staticdelivery.nexusmods.com/mods/1634/images/4891/4891-1797129288-1650665256.jpg",
     "author": "Babscoole",
-    "updated_timestamp": 1797129589,
+    "updated_timestamp": 1798518133,
     "created_timestamp": 1797129589,
-    "description": "Strengthens the power of pirate ships.  20x damage, 10x health, 4x shields.\n<br />\n<br />By request of Keylor.Gonzalez\n<br />\n<br />Install:  Extract to GAMEDATA&#92;MODS\n<br />\n<br />Files Modified:\n<br />METADATA&#92;SIMULATION&#92;SPACE&#92;AISPACESHIPATTACKDATATABLE.MBIN\n<br />METADATA&#92;REALITY&#92;TABLES&#92;DAMAGETABLE.MBIN\n<br />METADATA&#92;PROJECTILES&#92;PROJECTILETABLE.MBIN\n<br />\n<br />If you want to change the values, can do so in the mod EXML files or can change the variable values at the top of the included Lua script, then process the script through AMUMSS to generate the customized version of the mod.\n<br />\n<br />To use the Lua to combine with other mods that make changes to the same files or modify the mod to change parameters for personal use, please see [url=https://www.nexusmods.com/nomanssky/mods/2626]How to use AMUMSS at No Man's Sky Nexus - Mods and Community (nexusmods.com)[/url]",
+    "description": "Strengthens the power of pirate ships.\n<br />\n<br />By request of Keylor.Gonzalez\n<br />\n<br />Comes in 3 variants, USE ONLY ONE\n<br />Low difficulty:  5x damage, 2x health, 2x shields\n<br />Medium difficulty:  10x damage, 5x health, 3x shields\n<br />High difficulty:  20x damage, 10x health, 4x shields\n<br />\n<br />Install:  Extract to GAMEDATA&#92;MODS\n<br />\n<br />Files Modified:\n<br />METADATA&#92;SIMULATION&#92;SPACE&#92;AISPACESHIPATTACKDATATABLE.MBIN\n<br />METADATA&#92;REALITY&#92;TABLES&#92;DAMAGETABLE.MBIN\n<br />METADATA&#92;PROJECTILES&#92;PROJECTILETABLE.MBIN\n<br />\n<br />If you want to change the values, can do so in the mod EXML files or can change the variable values at the top of the included Lua script, then process the script through AMUMSS to generate the customized version of the mod.\n<br />\n<br />To use the Lua to combine with other mods that make changes to the same files or modify the mod to change parameters for personal use, please see [url=https://www.nexusmods.com/nomanssky/mods/2626]How to use AMUMSS at No Man's Sky Nexus - Mods and Community (nexusmods.com)[/url]",
     "state": "normal",
     "warningMessage": "",
     "files": [
@@ -724747,9 +724747,9 @@
         "file_id": 51053,
         "name": "More Powerful Pirates",
         "version": "7.16",
-        "category_id": 1,
-        "category_name": "MAIN",
-        "is_primary": true,
+        "category_id": 7,
+        "category_name": "ARCHIVED",
+        "is_primary": false,
         "size": 3,
         "file_name": "More Powerful Pirates 4891 7.16 2026-12-13T02-36Z KsnM3Tt0h.zip",
         "detected_file_extension": "zip",
@@ -724762,11 +724762,89 @@
         "size_in_bytes": 3982,
         "changelog_html": "Initial upload",
         "content_preview_link": "https://mod-file-manifests.nexusmods.com/ca/62/fc/ca62fce1-3a29-47be-b3f3-5b1fbe4951ea"
+      },
+      {
+        "id": [
+          51171,
+          1634
+        ],
+        "uid": 7017976612835,
+        "file_id": 51171,
+        "name": "More Powerful Pirates-High",
+        "version": "7.16a",
+        "category_id": 1,
+        "category_name": "MAIN",
+        "is_primary": true,
+        "size": 4,
+        "file_name": "More Powerful Pirates-High 4891 7.16a 2026-12-29T04-17Z Z3ytCvNmp.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1798517865,
+        "uploaded_time": "2026-12-29T04:17:45.000+00:00",
+        "mod_version": "7.16a",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/2b4bd622b15f09a545b8495a631789559a6876033770f86b6ce48e92133ead43",
+        "description": "High difficulty:  20x damage, 10x health, 4x shields.  Lua script included",
+        "size_kb": 4,
+        "size_in_bytes": 4120,
+        "changelog_html": "Split into 3 different difficulty levels, low, medium, and high.  Use only one.",
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/80/6c/b2/806cb21c-0f81-432e-b8db-c20bce747812"
+      },
+      {
+        "id": [
+          51172,
+          1634
+        ],
+        "uid": 7017976612836,
+        "file_id": 51172,
+        "name": "More Powerful Pirates-Medium",
+        "version": "7.16a",
+        "category_id": 1,
+        "category_name": "MAIN",
+        "is_primary": false,
+        "size": 4,
+        "file_name": "More Powerful Pirates-Medium 4891 7.16a 2026-12-29T04-19Z SxEYBfK93.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1798517996,
+        "uploaded_time": "2026-12-29T04:19:56.000+00:00",
+        "mod_version": "7.16a",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/49c0566a32fd3f3a04004fef4400bb43ee91782e12eb664339237db72cd44084",
+        "description": "Medium difficulty:  10x damage, 5x health, 3x shields.  Lua script included",
+        "size_kb": 4,
+        "size_in_bytes": 4172,
+        "changelog_html": "Split into 3 different difficulty levels, low, medium, and high.  Use only one.",
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/f6/7a/36/f67a3657-2662-4591-b2c5-c7d7eaeebfb3"
+      },
+      {
+        "id": [
+          51173,
+          1634
+        ],
+        "uid": 7017976612837,
+        "file_id": 51173,
+        "name": "More Powerful Pirates-Low",
+        "version": "7.16a",
+        "category_id": 1,
+        "category_name": "MAIN",
+        "is_primary": false,
+        "size": 3,
+        "file_name": "More Powerful Pirates-Low 4891 7.16a 2026-12-29T04-20Z L5bXM3OWc.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1798518059,
+        "uploaded_time": "2026-12-29T04:20:59.000+00:00",
+        "mod_version": "7.16a",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/a3bb2398242d06cc159b679fd59ba751f7fc25b131576043c4af1e9fa6cafc05",
+        "description": "Low difficulty:  5x damage, 2x health, 2x shields.  Lua script included",
+        "size_kb": 3,
+        "size_in_bytes": 4088,
+        "changelog_html": "Split into 3 different difficulty levels, low, medium, and high.  Use only one.",
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/03/51/1f/03511f38-165f-403b-bd42-4562f630f624"
       }
     ],
     "changelogs": {
       "7.16": [
         "Initial upload"
+      ],
+      "7.16a": [
+        "Split into 3 different difficulty levels, low, medium, and high.  Use only one."
       ]
     }
   },
