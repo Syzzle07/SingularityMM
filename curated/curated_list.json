@@ -708694,7 +708694,7 @@
     "version": "2.0.0",
     "picture_url": "https://staticdelivery.nexusmods.com/mods/1634/images/4693/4693-1792646688-1779422195.png",
     "author": "CoyoteMax",
-    "updated_timestamp": 1798010435,
+    "updated_timestamp": 1798618940,
     "created_timestamp": 1792645348,
     "description": "STATUS:[color=#00ff00]FULLY FUNCTIONAL COMPANION. GO FORTH, INTERLOPER. EXPLORE THE SKIES OF NO MAN.[/color]\n<br />[line]\n<br />Your Exosuit can guide you across galaxies, black holes, Sentinel battles, and extreme worlds—yet still repeats the same handful of stock phrases. [b]Dynamic Suit Voice[/b] fixes that immersion killer by generating fresh suit dialogue dynamically instead of relying on static voice packs.\n<br />\n<br />[size=5][b][color=#ffaa00]NEW IN v2.0.0: 100% Procedural Engine[/color][/b][/size]\n<br />[list]\n<br />[*]Removed LLM overhead in favor of fast, lightweight, reliable procedural generation.[/*]\n<br />[*]Faster setup, lower resource requirements, and consistent line generation during play.[/*]\n<br />[*]User Interface Localization support via language packs in [font=Courier New]data/localization[/font] (included: English (US), Simplified Chinese, and Klingon; suit voice is English).[/*]\n<br />[/list][i]Looking for the original LLM build? Check Optional files for version 1.4.6[/i]\n<br />[line]\n<br />[b][i][color=#b45f06][size=4]THIS IS NOT A VOICE PACK. THIS IS A VOICE GENERATION SYSTEM.[/size][/color][/i][/b]\n<br />Traditional voice mods swap in a fixed set of pre-recorded clips. Dynamic Suit Voice generates and refreshes replacement lines continuously while you play so your Exosuit feels less like a siren and more like a companion.\n<br />[code][comment]The spell checker insisted on changing \"pre-recorded\" to, i kid you not, \"pee-recorded\".  after a lengthy battle, I won.  Should it autocorrect again, I will accept my fate and refuse to change it back under any circumstances. The spellchecker started it.  I will finish it.[/comment][/code]\n<br />[color=#980000][b]Compatibility:[/b] Incompatible with other mods that replace Exosuit voice WEM files in the [font=Courier New]MODS[/font] folder.[/color]\n<br />[line]\n<br />[b][size=4]EXAMPLE[/size][/b]\n<br />Original Game Line: [i][b][color=#00ff00]Nearby toxins detected[/color][/b][/i]\n<br />Generated Variations:\n<br />[list]\n<br />[*][i][color=#38761d]Corrosive environmental toxins are causing damage to your suit's protective filters.[/color][/i][/*]\n<br />[*][i][color=#38761d]Corrosive environmental toxins are threatening the effectiveness of your suit's protective filters.[/color][/i][/*]\n<br />[*][i][color=#38761d]Corrosive environmental toxins are contaminating your suit’s protective filters.[/color][/i][/*]\n<br />[/list][line]\n<br />[size=4][b]Installation[/b][/size]\n<br />[list]\n<br />[*]Install [url=https://git-scm.com/install/windows]Git[/url] (required for asset retrieval such as [font=Courier New]wav2wem[/font] and easy updates).[/*]\n<br />[*]Install [url=https://www.python.org/downloads/]Python 3.11[/url] (the only Python version officially supported at this time).[/*]\n<br />[*]Extract the mod archive, open a terminal in the project folder, and run:\n<br />[code]py -3.11 installer.py[/code][/*]\n<br />[*]Select your interface language, choose Automatic Mode (or step through manually), and let the installer set up the isolated [font=Courier New]venv[/font], dependencies, local assets/TTS warmup, and desktop shortcut.[/*]\n<br />[/list][line]\n<br />[size=4][b]Usage[/b][/size]\n<br />Launch from the desktop shortcut to open the Control Deck, then click [b]Engage AI Core[/b] (ideally before launching No Man's Sky). Use the Control Deck tabs to configure voices, modifiers, cache/storage, and settings, or use the system tray icon to restore or shut down cleanly.\n<br />[line]\n<br />[size=4][b]Key Features[/b][/size]\n<br />[list]\n<br />[*]Continuously refreshed Exosuit dialogue built to stay fresh across long sessions with minimal performance impact.[/*]\n<br />[*]Runs locally on your machine—no cloud services, no subscriptions, no paid API keys, 100% free.[/*]\n<br />[*]Open source on [url=https://github.com/Bob-Harper/nms_dynamic_suit_voice]GitHub[/url].[/*]\n<br />[/list][line]\n<br />[size=4][b]Requirements[/b][/size]\n<br />[b]Minimum / Required[/b]\n<br />[list]\n<br />[*]No Man's Sky (Windows 11 recommended)[/*]\n<br />[*]Python 3.11 &amp; Git[/*]\n<br />[*]Internet connection during initial setup[/*]\n<br />[/list][b]Recommended Hardware[/b]\n<br />[list]\n<br />[*]Comfortable system RAM and free disk space for cached/generated audio assets (much lighter now that LLM models are gone).  16GB RAM should be just fine. As low as 8GB RAM may now be possible (But as yet untested)[/*]\n<br />[/list][line]\n<br />[size=4][b]Technical Details &amp; Links[/b][/size]\n<br />[spoiler]\n<br />Repository &amp; documentation: [url=https://github.com/Bob-Harper/nms_dynamic_suit_voice]https://github.com/Bob-Harper/nms_dynamic_suit_voice[/url]\n<br />Questions, bug reports, and discussion are welcome here on Nexus Posts or on GitHub.[/spoiler]\n<br />[line]\n<br />[size=4][b]Shout Outs[/b][/size]\n<br />[list]\n<br />[*][url=https://github.com/EternalLeo]EternalLeo[/url] — for [url=https://github.com/EternalLeo/sound2wem]sound2wem[/url], which kicked off the proof of concept.[/*]\n<br />[*][url=https://next.nexusmods.com/profile/Kilvoctu]Kilvoctu[/url] — for crucial help tracking sound file access when my original approach broke after a patch.[/*]\n<br />[*][url=https://next.nexusmods.com/profile/69Alastor]69Alastor[/url] — for stress-testing installer edge cases and helping harden setup.[/*]\n<br />[*]Juggernaut — for talking me into sharing it publicly. All hate mail, rage posts, and trolling go straight to him:\n<br />[code]Please fill in the provided form using pencil. Write legibly.\n<br />📋[/code][/*]\n<br />[*]Every Nexus suit voice modder and commenter whose notes and early-morning tests helped nail down the right WEM paths.[/*]\n<br />[*]Sean Murray and Hello Games for building the game I waited 25 years for.[/*]\n<br />[/list]",
     "state": "normal",
@@ -709209,9 +709209,9 @@
         "file_id": 51130,
         "name": "Nms Dynamic Suit Voice PROCEDURAL OTTER",
         "version": "2.0.0",
-        "category_id": 1,
-        "category_name": "MAIN",
-        "is_primary": true,
+        "category_id": 4,
+        "category_name": "OLD_VERSION",
+        "is_primary": false,
         "size": 9708,
         "file_name": "Nms Dynamic Suit Voice PROCEDURAL OTTER 4693 2.0.0 2026-12-23T07-20Z OyPDz29Yr.zip",
         "detected_file_extension": "zip",
@@ -709224,6 +709224,56 @@
         "size_in_bytes": 9941272,
         "changelog_html": "Completely removed LLM code to focus exclusively on procedural text generation going forward.\nRemoving LLM makes it faster, more accurate, and easier on system resources.",
         "content_preview_link": "https://mod-file-manifests.nexusmods.com/61/91/ed/6191ed80-32d0-4670-8a19-ccfe2c5fef91"
+      },
+      {
+        "id": [
+          51178,
+          1634
+        ],
+        "uid": 7017976612842,
+        "file_id": 51178,
+        "name": "Nms Dynamic Suit Voice PROCEDURAL OTTER",
+        "version": "2.0.0",
+        "category_id": 4,
+        "category_name": "OLD_VERSION",
+        "is_primary": false,
+        "size": 9707,
+        "file_name": "Nms Dynamic Suit Voice PROCEDURAL OTTER 4693 2.0.0 2026-12-30T06-09Z izF9UkeKr.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1798610989,
+        "uploaded_time": "2026-12-30T06:09:49.000+00:00",
+        "mod_version": "2.0.0",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/eb427ee147b5d57a011bfbc851b975b915d1b4edee029ca5253a3ab34cadfb48",
+        "description": "LLM REMOVED.  100% PROCEDURAL GENERATION TO CREATE VOICE LINES.  SLEEK LINE AN OTTER.",
+        "size_kb": 9707,
+        "size_in_bytes": 9940021,
+        "changelog_html": "Completely removed LLM code to focus exclusively on procedural text generation going forward.\nRemoving LLM makes it faster, more accurate, and easier on system resources.",
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/30/84/03/3084030b-fa5c-4a86-a3c8-9aa3d3a7feca"
+      },
+      {
+        "id": [
+          51179,
+          1634
+        ],
+        "uid": 7017976612843,
+        "file_id": 51179,
+        "name": "Nms Dynamic Suit Voice PROCEDURAL OTTER",
+        "version": "2.0.0",
+        "category_id": 1,
+        "category_name": "MAIN",
+        "is_primary": true,
+        "size": 9707,
+        "file_name": "Nms Dynamic Suit Voice PROCEDURAL OTTER 4693 2.0.0 2026-12-30T08-22Z 6Xd7OtxyK.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1798618940,
+        "uploaded_time": "2026-12-30T08:22:20.000+00:00",
+        "mod_version": "2.0.0",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/de01ab0dc24778ddbec2df65d2da8b7836c2d1771a64872614fc73e379c14d79",
+        "description": "LLM REMOVED.  100% PROCEDURAL GENERATION TO CREATE VOICE LINES.  SLEEK LINE AN OTTER.",
+        "size_kb": 9707,
+        "size_in_bytes": 9940022,
+        "changelog_html": "Completely removed LLM code to focus exclusively on procedural text generation going forward.\nRemoving LLM makes it faster, more accurate, and easier on system resources.",
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/3c/04/d5/3c04d5ab-a3fd-4fbd-b128-52135aad6111"
       }
     ],
     "changelogs": {
@@ -709310,7 +709360,9 @@
       ],
       "2.0.0": [
         "Completely removed LLM code to focus exclusively on procedural text generation going forward.",
-        "Removing LLM makes it faster, more accurate, and easier on system resources."
+        "Removing LLM makes it faster, more accurate, and easier on system resources.",
+        "a config file was misnamed.  not worth versioning but definitely needed a typo fix :)",
+        "and one last bug fixed."
       ]
     }
   },
@@ -723999,7 +724051,7 @@
     "author": "NoRush2Play",
     "updated_timestamp": 1796616942,
     "created_timestamp": 1796616942,
-    "description": "[center][size=6][b]NO MAN'S SKY - Thai Translation (NoRush2Play)[/b][/size]\n<br />[size=4]เวอร์ชัน 1.0 — แปลไทยโดย NoRush2Play[/size]\n<br />[b]รองรับ Xbox PC / Game Pass • ทดสอบแล้วในเกมบน Xbox PC / Game Pass[/b]\n<br />[b]แจกฟรี 100% ห้ามนำไปจำหน่าย เรียกเก็บเงิน หรือผูกกับลิงก์เสียเงินไม่ว่ากรณีใด[/b][/center]\n<br />\n<br />[center][size=5][b]✨ ติดตามผู้จัดทำ NoRush2Play ✨[/b][/size]\n<br />🔹 Facebook Page: [url=https://www.facebook.com/profile.php?id=61585625496882]NoRush2Play[/url]  |  🔹 YouTube: [url=https://youtube.com/@norush2play]NoRush2Play[/url]\n<br />กดติดตามเพื่อรับข่าวอัปเดตเวอร์ชันใหม่ และแจ้งปัญหาหรือแนะนำคำแปลได้ที่นั่นครับ[/center]\n<br />\n<br />[center][size=5][b]☕ สนับสนุนผู้พัฒนา (Donation) ☕[/b][/size]\n<br />ม็อดนี้แจกให้เล่นฟรี 100% ไม่มีกั๊กเนื้อหา หากชื่นชอบผลงานและอยากสนับสนุนค่าน้ำชา/กาแฟ ให้ทีมงานมีกำลังใจทำม็อดเกมต่อๆ ไป สามารถร่วมสนับสนุนได้ตามความสมัครใจครับ 🙏\n<br />👉 [url=https://drive.google.com/uc?export=view&amp;id=1f4TPX8BxDUR65RdK081kRljBHVB0FLsp]คลิกที่นี่เพื่อเปิดภาพ QR Code สำหรับสแกนสนับสนุน[/url] 👈[/center]\n<br />\n<br />[line]\n<br />\n<br />[size=5][b]ภาษาไทย[/b][/size]\n<br />\n<br />ม็อดแปลภาษาไทยสำหรับ No Man's Sky: Forsaken โดย NoRush2Play แปลข้อความหลัก 71,002 บรรทัด ครอบคลุม 85,149 ตำแหน่งในชุดภาษา English และ US English พร้อมฟอนต์และเมนูภาษาไทย\n<br />\n<br />\n<br />\n<br />[b]สถานะการทดสอบ:[/b] ชุดแจกนี้ทดสอบในฉากเล่นจริงบน Xbox PC / Game Pass แล้ว ส่วน Steam ยังไม่ได้ทดสอบ\n<br />\n<br />\n<br />\n<br />[b]วิธีติดตั้งบน PC[/b]\n<br />\n<br />1. สำรองเซฟก่อนติดตั้ง แล้วแตกไฟล์ ZIP\n<br />\n<br />2. คัดลอกโฟลเดอร์ NoRush2Play_Thai ไปยัง GAMEDATA&#92;MODS&#92; ในโฟลเดอร์เกม (สร้าง MODS หากยังไม่มี)\n<br />\n<br />Xbox PC / Game Pass: &lt;ไดรฟ์เกม&gt;&#92;XboxGames&#92;No Man's Sky&#92;Content&#92;GAMEDATA&#92;MODS&#92;\n<br />\n<br />Steam: ...&#92;steamapps&#92;common&#92;No Man's Sky&#92;GAMEDATA&#92;MODS&#92; (ยังไม่ได้ทดสอบ)\n<br />\n<br />3. ตรวจ Binaries&#92;SETTINGS&#92;GCMODSETTINGS.MXML ให้ DisableAllMods เป็น false แล้วเปิดเกม\n<br />\n<br />\n<br />\n<br />[b]ถอนการติดตั้ง:[/b] นำโฟลเดอร์ NoRush2Play_Thai ออกจาก GAMEDATA&#92;MODS&#92; แล้วเปิดเกมใหม่\n<br />\n<br />[b]เครดิต:[/b] แปลโดย NoRush2Play แจกฟรีห้ามจำหน่าย ฟอนต์ดัดแปลงจาก IBM Plex Sans Thai © IBM ภายใต้ SIL OFL 1.1 (แนบใน ZIP) เกมเป็นผลงานของ Hello Games\n<br />\n<br />[size=4][b]การเปิดเผยการใช้ AI[/b][/size]\n<br />\n<br />การแปลไทยใช้เครื่องมือ AI ช่วย โดย NoRush2Play เป็นผู้แพ็กไฟล์ม็อด การแปลยังไม่ได้ตรวจครบทุกบรรทัดโดยคน จึงอาจมีประโยคที่อ่านไม่ลื่นหรือคลาดเคลื่อน\n<br />\n<br />ม็อดนี้ไม่มีเสียงที่สร้างด้วย AI\n<br />\n<br />[line]\n<br />\n<br />[size=5][b]English[/b][/size]\n<br />\n<br />Thai translation for No Man's Sky: Forsaken by NoRush2Play, covering 71,002 main text lines and 85,149 positions in the English and US English sets, including Thai fonts and menus.\n<br />\n<br />\n<br />\n<br />[b]Testing:[/b] This release has been tested in-game on Xbox PC / Game Pass. Steam is untested.\n<br />\n<br />[b]Install:[/b] Back up your saves, extract the ZIP, and copy NoRush2Play_Thai to GAMEDATA&#92;MODS&#92; in the game folder. Create MODS if needed. In Binaries&#92;SETTINGS&#92;GCMODSETTINGS.MXML, ensure DisableAllMods is false. Steam path: steamapps&#92;common&#92;No Man's Sky&#92;GAMEDATA&#92;MODS&#92; (untested).\n<br />\n<br />[b]Uninstall:[/b] Remove NoRush2Play_Thai from GAMEDATA&#92;MODS&#92; and restart the game.\n<br />\n<br />[b]Credits:[/b] NoRush2Play. Free; sale prohibited. Font based on IBM Plex Sans Thai © IBM, licensed under SIL OFL 1.1 (included). No Man's Sky belongs to Hello Games.\n<br />\n<br />[b]AI disclosure[/b]\n<br />\n<br />AI tools were used to assist with the Thai translation. NoRush2Play packaged the mod files. The translation has not been fully reviewed by a human, so some lines may be awkward or inaccurate. No AI-generated audio.",
+    "description": "[center][size=6][b]NO MAN'S SKY - Thai Translation (NoRush2Play)[/b][/size]\n<br />[size=4]เวอร์ชัน 1.0 — แปลไทยโดย NoRush2Play[/size]\n<br />[b]รองรับ Xbox PC / Game Pass • ทดสอบแล้วในเกมบน Xbox PC / Game Pass[/b]\n<br />[b]แจกฟรี 100% ห้ามนำไปจำหน่าย เรียกเก็บเงิน หรือผูกกับลิงก์เสียเงินไม่ว่ากรณีใด[/b][/center]\n<br />\n<br />[center][size=5][b]✨ ติดตามผู้จัดทำ NoRush2Play ✨[/b][/size]\n<br />🔹 Facebook Page: [url=https://www.facebook.com/profile.php?id=61585625496882]NoRush2Play[/url]  |  🔹 YouTube: [url=https://youtube.com/@norush2play]NoRush2Play[/url]\n<br />กดติดตามเพื่อรับข่าวอัปเดตเวอร์ชันใหม่ และแจ้งปัญหาหรือแนะนำคำแปลได้ที่นั่นครับ[/center]\n<br />\n<br />[center][size=5][b]☕ สนับสนุนผู้พัฒนา (Donation) ☕[/b][/size]\n<br />ม็อดนี้แจกให้เล่นฟรี 100% ไม่มีกั๊กเนื้อหา หากชื่นชอบผลงานและอยากสนับสนุนค่าน้ำชา/กาแฟ ให้ทีมงานมีกำลังใจทำม็อดเกมต่อๆ ไป สามารถร่วมสนับสนุนได้ตามความสมัครใจครับ 🙏\n<br />👉 [url=https://drive.google.com/uc?export=view&amp;id=1f4TPX8BxDUR65RdK081kRljBHVB0FLsp]คลิกที่นี่เพื่อเปิดภาพ QR Code สำหรับสแกนสนับสนุน[/url] 👈[/center]\n<br />\n<br />[line]\n<br />\n<br />[size=5][b]ภาษาไทย[/b][/size]\n<br />\n<br />ม็อดแปลภาษาไทยสำหรับ No Man's Sky: Forsaken โดย NoRush2Play แปลข้อความหลัก 71,002 บรรทัด ครอบคลุม 85,149 ตำแหน่งในชุดภาษา English และ US English พร้อมฟอนต์และเมนูภาษาไทย\n<br />\n<br />\n<br />\n<br />[b]สถานะการทดสอบ:[/b] ชุดแจกนี้ทดสอบในฉากเล่นจริงบน Xbox PC / Game Pass แล้ว ส่วน Steam ยังไม่ได้ทดสอบ\n<br />\n<br />\n<br />\n<br />[b]วิธีติดตั้งบน PC[/b]\n<br />\n<br />1. สำรองเซฟก่อนติดตั้ง แล้วแตกไฟล์ ZIP\n<br />\n<br />2. คัดลอกโฟลเดอร์ NoRush2Play_Thai ไปยัง GAMEDATA&#92;MODS&#92; ในโฟลเดอร์เกม (สร้าง MODS หากยังไม่มี)\n<br />\n<br />Xbox PC / Game Pass: &lt;ไดรฟ์เกม&gt;&#92;XboxGames&#92;No Man's Sky&#92;Content&#92;GAMEDATA&#92;MODS&#92;\n<br />\n<br />Steam: ...&#92;steamapps&#92;common&#92;No Man's Sky&#92;GAMEDATA&#92;MODS&#92; (ยังไม่ได้ทดสอบ)\n<br />\n<br />3. ตรวจ Binaries&#92;SETTINGS&#92;GCMODSETTINGS.MXML ให้ DisableAllMods เป็น false แล้วเปิดเกม\n<br />\n<br />\n<br />\n<br />[b]ถอนการติดตั้ง:[/b] นำโฟลเดอร์ NoRush2Play_Thai ออกจาก GAMEDATA&#92;MODS&#92; แล้วเปิดเกมใหม่\n<br />\n<br />เจอบั๊กหรือคำแปลผิด [url=https://nr2p-mod-bug-report.norush2play.workers.dev/]แจ้งบั๊กที่นี่[/url]\n<br />[b]เครดิต:[/b] แปลโดย NoRush2Play แจกฟรีห้ามจำหน่าย ฟอนต์ดัดแปลงจาก IBM Plex Sans Thai © IBM ภายใต้ SIL OFL 1.1 (แนบใน ZIP) เกมเป็นผลงานของ Hello Games\n<br />\n<br />[size=4][b]การเปิดเผยการใช้ AI[/b][/size]\n<br />\n<br />การแปลไทยใช้เครื่องมือ AI ช่วย โดย NoRush2Play เป็นผู้แพ็กไฟล์ม็อด การแปลยังไม่ได้ตรวจครบทุกบรรทัดโดยคน จึงอาจมีประโยคที่อ่านไม่ลื่นหรือคลาดเคลื่อน\n<br />\n<br />ม็อดนี้ไม่มีเสียงที่สร้างด้วย AI\n<br />\n<br />[line]\n<br />\n<br />[size=5][b]English[/b][/size]\n<br />\n<br />Thai translation for No Man's Sky: Forsaken by NoRush2Play, covering 71,002 main text lines and 85,149 positions in the English and US English sets, including Thai fonts and menus.\n<br />\n<br />\n<br />\n<br />[b]Testing:[/b] This release has been tested in-game on Xbox PC / Game Pass. Steam is untested.\n<br />\n<br />[b]Install:[/b] Back up your saves, extract the ZIP, and copy NoRush2Play_Thai to GAMEDATA&#92;MODS&#92; in the game folder. Create MODS if needed. In Binaries&#92;SETTINGS&#92;GCMODSETTINGS.MXML, ensure DisableAllMods is false. Steam path: steamapps&#92;common&#92;No Man's Sky&#92;GAMEDATA&#92;MODS&#92; (untested).\n<br />\n<br />[b]Uninstall:[/b] Remove NoRush2Play_Thai from GAMEDATA&#92;MODS&#92; and restart the game.\n<br />\n<br />[b]Credits:[/b] NoRush2Play. Free; sale prohibited. Font based on IBM Plex Sans Thai © IBM, licensed under SIL OFL 1.1 (included). No Man's Sky belongs to Hello Games.\n<br />\n<br />Found a bug or a wrong translation? [url=https://nr2p-mod-bug-report.norush2play.workers.dev/]Report a bug here[/url]\n<br />[b]AI disclosure[/b]\n<br />\n<br />AI tools were used to assist with the Thai translation. NoRush2Play packaged the mod files. The translation has not been fully reviewed by a human, so some lines may be awkward or inaccurate. No AI-generated audio.",
     "state": "normal",
     "warningMessage": "",
     "files": [
