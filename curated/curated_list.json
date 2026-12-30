@@ -726749,12 +726749,12 @@
     "mod_id": 4924,
     "name": "Pyrefly Weapon Colors",
     "summary": "Recolor every weapon: 9 colors, 4 effect styles, and smoke in any color.",
-    "version": "1.1",
+    "version": "1.2",
     "picture_url": "https://staticdelivery.nexusmods.com/mods/1634/images/4924/4924-1798143689-863703193.jpg",
     "author": "PyreSects",
-    "updated_timestamp": 1798428859,
+    "updated_timestamp": 1798598221,
     "created_timestamp": 1798145970,
-    "description": "[b]⚠ Mining Beam color shifts with upgrades[/b]\n<br />No Man's Sky appears to change the Mining Beam's color as you stack stronger beam modules. With Violet, a heavily upgraded beam can turn blue or cyan. If your beam looks wrong, remove one or two of your strongest Mining Beam modules (X-class were the cause in our testing). Other weapons haven't been tested for this.\n<br />\n<br />[b]Recolor every weapon: 9 colors, 4 effect styles, and smoke in any color.[/b]\n<br />\n<br />[b]Colors:[/b] Red, Orange, Yellow, Green, Blue, Indigo, Violet, White, Pink.\n<br />\n<br />[b]Styles[/b]\n<br />[b]Clean:[/b] just the color. Effects stay like the original game.\n<br />[b]Storm Surge:[/b] electric arcs and heavy sparks.\n<br />[b]Arcane Void:[/b] two-tone glow, long trails and thick smoke.\n<br />[b]Pyrefly:[/b] orange beams, red glow and yellow embers, like a pyre flame.\n<br />\n<br />[b]Smoke:[/b] keep it gray, match your weapon color, or mix in any of the 9 colors.\n<br />\n<br />[b]Weapons[/b]\n<br />[b]Ship:[/b] Photon Cannon, Phase Beam, Infra-Knife Accelerator, Positron Ejector, Cyclotron Ballista, Rocket Launcher.\n<br />[b]Multi-Tool:[/b] Mining Beam, Boltcaster, Pulse Spitter, Scatter Blaster, Blaze Javelin, Neutron Cannon, Plasma Launcher, Geology Cannon, Paralysis Mortar, Terrain Manipulator.\n<br />[b]Exocraft:[/b] cannon, mining laser, flamethrower, stun gun.\n<br />\n<br />[b]Install[/b]\n<br />Use Vortex. A menu lets you use one color for everything or pick a color for each weapon. Choose Vanilla to leave a weapon alone. To change colors later, reinstall and pick again.\n<br />\n<br />[b]Install without Vortex[/b]\n<br />Do this for each weapon you want colored. This example is a violet Mining Beam in the Clean style.\n<br />1. Close the game and unzip the download.\n<br />2. In No Man's Sky&#92;GAMEDATA&#92;MODS, make a folder called WeaponColors_MT_MINING. If there is no MODS folder, make one.\n<br />3. Copy what's inside each of these into it, in this order, and say yes if it asks to replace files:\n<br />looks&#92;MT_MINING&#92;Violet&#92;shared\n<br />looks&#92;MT_MINING&#92;Violet&#92;Clean\n<br />smoke&#92;MT_MINING&#92;Violet&#92;Clean&#92;Normal\n<br />4. Start the game.\n<br />\n<br />For another weapon, color or style, swap those names. Give each weapon its own folder. To change a color later, empty that weapon's folder and copy again. To remove it, delete the WeaponColors folders.\n<br />\n<br />Style folders: Clean, StormSurge, ArcaneVoid.\n<br />Smoke: Normal is gray. Use Colored instead to match your weapon. For a different smoke color, change the color in the smoke line and use Colored.\n<br />Pyrefly style: copy looks&#92;MT_MINING&#92;Pyrefly, then smoke&#92;MT_MINING&#92;Flame&#92;Pyrefly&#92;Normal.\n<br />\n<br />[b]Weapon folders[/b]\n<br />Ship: PHOTON, PHASE, INFRA, POSITRON, CYCLOTRON, ROCKET\n<br />Mining Beam: MT_MINING\n<br />Boltcaster: MT_BOLT\n<br />Pulse Spitter: MT_SMG\n<br />Scatter Blaster: MT_SCATTER\n<br />Blaze Javelin: MT_JAVELIN\n<br />Neutron Cannon: MT_NEUTRON\n<br />Plasma Launcher and Geology Cannon: MT_PLASMA\n<br />Terrain Manipulator: MT_TERRAIN\n<br />Paralysis Mortar: MT_STUN (no smoke folder, skip that line)\n<br />Exocraft weapons: EXO\n<br />\n<br />[b]Good to know[/b]\n<br />Looks only. Damage, heat and fire rate are not changed. It may conflict with other mods that change weapon effects. The exocraft flamethrower and stun gun haven't been tested in game yet, so let me know how they look.\n<br />\n<br />Made for No Man's Sky 7.16. No program to run, just game files.",
+    "description": "[b]⚠ Mining Beam color shifts with upgrades[/b]\n<br />No Man's Sky appears to change the Mining Beam's color as you stack stronger beam modules. With Violet, a heavily upgraded beam can turn blue or cyan. If your beam looks wrong, remove one or two of your strongest Mining Beam modules (X-class were the cause in our testing). Other weapons haven't been tested for this.\n<br />\n<br />[b]Recolor every weapon: 9 colors, 4 effect styles, and smoke in any color.[/b]\n<br />\n<br />[b]Colors:[/b] Red, Orange, Yellow, Green, Blue, Indigo, Violet, White, Pink.\n<br />\n<br />[b]Styles[/b]\n<br />[b]Clean:[/b] just the color. Effects stay like the original game.\n<br />[b]Storm Surge:[/b] electric arcs and heavy sparks.\n<br />[b]Arcane Void:[/b] two-tone glow, long trails and thick smoke.\n<br />[b]Pyrefly:[/b] orange beams, red glow and yellow embers, like a pyre flame.\n<br />\n<br />[b]Smoke:[/b] keep it gray, match your weapon color, or mix in any of the 9 colors. New in 1.2: pick a different smoke for each weapon.\n<br />\n<br />[b]Weapons[/b]\n<br />[b]Ship:[/b] Photon Cannon, Phase Beam, Infra-Knife Accelerator, Positron Ejector, Cyclotron Ballista, Rocket Launcher.\n<br />[b]Multi-Tool:[/b] Mining Beam, Boltcaster, Pulse Spitter, Scatter Blaster, Blaze Javelin, Neutron Cannon, Plasma Launcher, Geology Cannon, Paralysis Mortar, Terrain Manipulator.\n<br />[b]Exocraft:[/b] cannon, mining laser, flamethrower, stun gun.\n<br />\n<br />[b]Install[/b]\n<br />Use Vortex. A menu lets you use one color for everything or pick a color for each weapon. Choose Vanilla to leave a weapon alone. To change colors later, reinstall and pick again.\n<br />\n<br />[b]Install without Vortex[/b]\n<br />Do this for each weapon you want colored. This example is a violet Mining Beam in the Clean style.\n<br />1. Close the game and unzip the download.\n<br />2. In No Man's Sky&#92;GAMEDATA&#92;MODS, make a folder called WeaponColors_MT_MINING. If there is no MODS folder, make one.\n<br />3. Copy what's inside each of these into it, in this order, and say yes if it asks to replace files:\n<br />looks&#92;MT_MINING&#92;Violet&#92;shared\n<br />looks&#92;MT_MINING&#92;Violet&#92;Clean\n<br />smoke&#92;MT_MINING&#92;Violet&#92;Clean&#92;Normal\n<br />4. Start the game.\n<br />\n<br />For another weapon, color or style, swap those names. Give each weapon its own folder. To change a color later, empty that weapon's folder and copy again. To remove it, delete the WeaponColors folders.\n<br />\n<br />Style folders: Clean, StormSurge, ArcaneVoid.\n<br />Smoke: Normal is gray. Use Colored instead to match your weapon. For a different smoke color, change the color in the smoke line and use Colored.\n<br />Pyrefly style: copy looks&#92;MT_MINING&#92;Pyrefly, then smoke&#92;MT_MINING&#92;Flame&#92;Pyrefly&#92;Normal.\n<br />\n<br />[b]Weapon folders[/b]\n<br />Ship: PHOTON, PHASE, INFRA, POSITRON, CYCLOTRON, ROCKET\n<br />Mining Beam: MT_MINING\n<br />Boltcaster: MT_BOLT\n<br />Pulse Spitter: MT_SMG\n<br />Scatter Blaster: MT_SCATTER\n<br />Blaze Javelin: MT_JAVELIN\n<br />Neutron Cannon: MT_NEUTRON\n<br />Plasma Launcher and Geology Cannon: MT_PLASMA\n<br />Terrain Manipulator: MT_TERRAIN\n<br />Paralysis Mortar: MT_STUN (no smoke folder, skip that line)\n<br />Exocraft weapons: EXO\n<br />\n<br />[b]Good to know[/b]\n<br />Looks only. Damage, heat and fire rate are not changed. It may conflict with other mods that change weapon effects. The exocraft flamethrower and stun gun haven't been tested in game yet, so let me know how they look.\n<br />\n<br />Made for No Man's Sky 7.16. No program to run, just game files.",
     "state": "normal",
     "warningMessage": "",
     "files": [
@@ -726792,9 +726792,9 @@
         "file_id": 51160,
         "name": "Pyrefly Weapon Colors",
         "version": "1.1",
-        "category_id": 1,
-        "category_name": "MAIN",
-        "is_primary": true,
+        "category_id": 4,
+        "category_name": "OLD_VERSION",
+        "is_primary": false,
         "size": 60354,
         "file_name": "Pyrefly Weapon Colors 4924 1.1 2026-12-28T03-34Z QR3q07rdx.zip",
         "detected_file_extension": "zip",
@@ -726807,11 +726807,41 @@
         "size_in_bytes": 61803394,
         "changelog_html": "Orange smoke is now a true orange. In 1.0 it looked red in the game.",
         "content_preview_link": "https://mod-file-manifests.nexusmods.com/a7/e1/d3/a7e1d331-8dd5-4f3a-b075-b25e538f4acd"
+      },
+      {
+        "id": [
+          51175,
+          1634
+        ],
+        "uid": 7017976612839,
+        "file_id": 51175,
+        "name": "Pyrefly Weapon Colors",
+        "version": "1.2",
+        "category_id": 1,
+        "category_name": "MAIN",
+        "is_primary": true,
+        "size": 60369,
+        "file_name": "Pyrefly Weapon Colors 4924 1.2 2026-12-30T02-37Z hfsARgqHo.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1798598221,
+        "uploaded_time": "2026-12-30T02:37:01.000+00:00",
+        "mod_version": "1.2",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/688cf9ca25dd5ff34845f806838264bfe4dccfb3b09489f9fd4c0913bb1e565a",
+        "description": "",
+        "size_kb": 60369,
+        "size_in_bytes": 61818175,
+        "changelog_html": "New: pick a smoke color for each weapon. Choose any of the 9 colors, normal gray, or match the weapon.\nYou can still use one smoke color for everything.\nWeapon colors and styles are the same as 1.1.",
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/c1/ce/c5/c1cec5d2-f690-4250-a42a-7f78b50a3358"
       }
     ],
     "changelogs": {
       "1.1": [
         "Orange smoke is now a true orange. In 1.0 it looked red in the game."
+      ],
+      "1.2": [
+        "New: pick a smoke color for each weapon. Choose any of the 9 colors, normal gray, or match the weapon.",
+        "You can still use one smoke color for everything.",
+        "Weapon colors and styles are the same as 1.1."
       ]
     }
   },
