@@ -681959,13 +681959,13 @@
   {
     "mod_id": 4469,
     "name": "Launch Thrusters Reworked",
-    "summary": "Cheaper takeoffs with rebalanced launcher refueling, useful upgrades and preserved ship differences. Balanced, Comfort and Free Launches presets.",
+    "summary": "Rebalances starship takeoff fuel costs, buffs Efficient Thrusters to 25%, and improves launch upgrades across all ship archetypes in No Man's Sky v7.15+. Three presets, install only one.",
     "version": "2.0.0",
     "picture_url": "https://staticdelivery.nexusmods.com/mods/1634/images/4469/4469-1789318124-1096386728.png",
     "author": "razpdr",
     "updated_timestamp": 1798651982,
     "created_timestamp": 1789318685,
-    "description": "[center][size=6][b][color=#e5a823]LAUNCH THRUSTERS REWORKED[/color][/b][/size]\n<br />[b][color=#f39c12]Sensible Takeoff Fuel Costs, Meaningful Refueling &amp; Balanced Upgrades[/color][/b]\n<br />[size=2][i][color=#bdc3c7]Planetary Exploration Without the Fuel Grind • 3 Presets • Preserved Ship Archetypes[/color][/i][/size]\n<br />\n<br />[b][color=#2ecc71]✓ Worlds / Latest Update Ready[/color]  [color=#7f8c8d]|[/color]  [color=#3498db]✓ Clean PAK Mod[/color]  [color=#7f8c8d]|[/color]  [color=#9b59b6]✓ Multiplayer Safe[/color][/b][/center]\n<br />\n<br />[line]\n<br />\n<br />[center][b][size=4][color=#e5a823]✦  WHAT THIS MOD DOES  ✦[/color][/size][/b][/center]\n<br />\n<br />Stop constantly running out of launch fuel every time you land to grab a quick scan or buried cache! [b][color=#e5a823]Launch Thrusters Reworked[/color][/b] fixes the punitive takeoff fuel drain in No Man's Sky.\n<br />\n<br />Explore planets naturally with rebalanced takeoff fuel costs, meaningful refueling that keeps crafted Starship Launch Fuel valuable, slightly improved upgrade modules, and 3 modular presets—from subtle balance to completely free takeoffs.\n<br />\n<br />[line]\n<br />\n<br />[center][b][size=4][color=#e5a823]✦  FEATURES AT A GLANCE  ✦[/color][/size][/b][/center]\n<br />\n<br />[list]\n<br />[*] [b][color=#3498db]Reduced Takeoff Drain:[/color][/b] Lowers base launch fuel consumption (down to ~12% on Balanced) so short planetary hops no longer empty your entire tank.[/*]\n<br />[*][b][color=#f1c40f]Meaningful Fuel Economy:[/color][/b] Rebalances raw material refueling so crafted Starship Launch Fuel stays relevant and rewarding to craft.[/*]\n<br />[*][b][color=#2ecc71]Buffed Efficient Thrusters:[/color][/b] Improves the [i]Efficient Thrusters[/i] technology bonus from 20% to 25% cost reduction.[/*]\n<br />[*][b][color=#e74c3c]Upgrade Module Tweaks:[/color][/b] Subtle improvements to regular and living-ship launch upgrade rolls for better progression scaling.[/*]\n<br />[*][b][color=#9b59b6]Preserves Ship Diversity:[/color][/b] Explorer class natural launch discounts, Sentinel perks, and Corvette component bonuses remain fully functional and distinctive.[/*]\n<br />[*][b][color=#e67e22]3 Distinct Presets Included:[/color][/b]\n<br />  • [b]Balanced (Recommended):[/b] ~12% base cost, deliberate manual refueling, upgrade buffs.\n<br />  • [b]Comfort:[/b] ~6% base cost for relaxed, casual planetary exploration.\n<br />  • [b]Free Launches:[/b] Zero fuel consumed on takeoff or summon.[/*]\n<br />[/list]\n<br />[line]\n<br />\n<br />[center][b][size=4][color=#e5a823]✦  INSTALLATION &amp; COMPATIBILITY  ✦[/color][/size][/b][/center]\n<br />\n<br />[list]\n<br />[*] [b][color=#2ecc71]Installation:[/color][/b] Pick [b]ONE[/b] preset\n<br />[code].pak[/code]and place it into your\n<br />[code]No Man's Sky&#92;GAMEDATA&#92;PCBANKS&#92;MODS[/code]folder.[/*]\n<br />[*][b][color=#2ecc71]Disable DISABLEMODS.TXT:[/color][/b] Ensure\n<br />[code]DISABLEMODS.TXT[/code]in\n<br />[code]PCBANKS[/code]is deleted or renamed (e.g. to\n<br />[code]ENABLEMODS.TXT[/code]).[/*]\n<br />[*][b][color=#3498db]Compatibility:[/color][/b] Fully compatible with the latest game updates. Modifies\n<br />[code]GCSPACESHIPGLOBALS.GLOBAL.MBIN[/code].[/*]\n<br />[*][b][color=#9b59b6]Safe &amp; Reversible:[/color][/b] Safe to install, swap presets, or remove anytime without affecting your save file.[/*]\n<br />[/list]\n<br />[line]\n<br />\n<br />[center][b][size=4][color=#e5a823]✦  RECOMMENDED COMPANION MODS  ✦[/color][/size][/b][/center]\n<br />\n<br />[list]\n<br />[*] [url=https://www.nexusmods.com/nomanssky/mods/4485][b][color=#f39c12]Modern Flight Essentials[/color][/b][/url] — True 0u hover, low-altitude flying, and reverse thrust for complete atmospheric freedom![/*]\n<br />[*][url=https://www.nexusmods.com/nomanssky/mods/4452][b][color=#3498db]Steady Horizon[/color][/b][/url] — Stabilizes the flight horizon camera to prevent dizzying screen roll during low-altitude cruising![/*]\n<br />[*][url=https://www.nexusmods.com/nomanssky/mods/4466][b][color=#2ecc71]Deep Space Haul[/color][/b][/url] — Expands space encounter loot and salvage rewards so space travel is always lucrative![/*]\n<br />[/list]\n<br />[line]\n<br />\n<br />[center][url=https://ko-fi.com/razpdr][img]https://i.imgur.com/Q3HK8Yt.jpeg[/img][/url]\n<br />[size=2][i][color=#f39c12]If you enjoy my mods and want to support my late-night modding sessions, feel free to buy this fire mage a brew! ☕[/color][/i][/size][/center]\n<br />",
+    "description": "[size=4][color=#f0b86e][b]What It Does[/b][/color][/size]\n<br />[size=1] [/size]\n<br />[list]\n<br />[*][b]Balanced (Main):[/b] ~12% base launch cost (Standard/Living 24, Exotic/Sentinel 12), deliberate refueling (0.50x), 25% Efficient Thrusters, buffed C/B/A/S/X and Living upgrades, and 15% min summon fuel.[/*]\n<br />[*][b]Comfort (Optional):[/b] ~6% base launch cost (12 / 6), easier refueling (0.75x), same upgrade buffs, and 7.5% min summon fuel.[/*]\n<br />[*][b]Free Launches (Optional):[/b] Zero launch and ship-summon costs across all archetypes. Refueling and upgrades stay vanilla.[/*]\n<br />[/list]\n<br />[line]\n<br />[size=4][color=#f0b86e][b]Install[/b][/color][/size]\n<br />[size=1] [/size]\n<br />[list]\n<br />[*]Delete any old v1.0.0 LaunchThrustersReworked folder.[/*]\n<br />[*]Install ONE preset with Vortex or extract it into [b]&lt;No Man's Sky&gt;&#92;GAMEDATA&#92;MODS&#92;[/b].[/*]\n<br />[*]Make sure [b]DisableAllMods[/b] is set to [b]false[/b] in [b]Binaries&#92;SETTINGS&#92;GCMODSETTINGS.MXML[/b].[/*]\n<br />[/list]\n<br />[size=4][color=#f0b86e][b]Compatibility[/b][/color][/size]\n<br />[size=1] [/size]\n<br />[list]\n<br />[*]Edits [b]GCSPACESHIPGLOBALS.GLOBAL.MBIN[/b] and [b]NMS_REALITY_GCTECHNOLOGYTABLE.MBIN[/b] (plus [b]DIFFICULTYCONFIG.MBIN[/b] and [b]NMS_REALITY_GCPROCEDURALTECHNOLOGYTABLE.MBIN[/b] in Balanced/Comfort). Standalone Lua scripts included.[/*]\n<br />[/list]\n<br />[size=4][color=#f0b86e][b]Changelog[/b][/color][/size]\n<br />[size=1] [/size]\n<br />[spoiler]\n<br />[b]v2.0.0 | v7.15+ (Worlds Part II / Forsaken)[/b]\n<br />[list]\n<br />[*] Rebuilt for NMS v7.15+ via name-based AMUMSS Lua.[/*]\n<br />[*]Verified all 3 presets across 4 live tables via MBINCompiler round-trips.[/*]\n<br />[*]Added complete File Credits and standalone AMUMSS Lua scripts.[/*]\n<br />[/list][/spoiler]\n<br />\n<br />[line]\n<br />[size=4][color=#f0b86e][b]More No Man's Sky Mods by Me[/b][/color][/size]\n<br />[size=1] [/size]\n<br />[list]\n<br />[*][url=https://www.nexusmods.com/nomanssky/mods/4485]Modern Flight Essentials[/url]: 0u/s planetary hover and lower ground clearance.[/*]\n<br />[*][url=https://www.nexusmods.com/nomanssky/mods/4487]Universal Cargo Range[/url]: Longer starship transfer range and 200u Outpost collector addon.[/*]\n<br />[*][url=https://www.nexusmods.com/nomanssky/mods/4452]Steady Horizon[/url]: Smoother camera with reduced shake and wider run/fishing views.[/*]\n<br />[/list]\n<br />[size=4][color=#f0b86e][b]Notes &amp; Credits[/b][/color][/size]\n<br />[size=1] [/size]\n<br />[list]\n<br />[*][b]AI Disclosure:[/b] Fuel balance tuned by me. AMUMSS Lua scripts and binary verification against live NMS 7.15+ files were built with AI assistance.[/*]\n<br />[*][b]Bugs &amp; Credits:[/b] Report issues in the [b]Bugs[/b] tab. Credits: Hello Games for No Man's Sky; AMUMSS and MBINCompiler maintainers.[/*]\n<br />[/list]\n<br />[quote][b]Enjoying the mod?[/b] Endorsements and Nexus Donation Points always help. You can also buy me a coffee on [url=https://ko-fi.com/razpdr][b]Ko-fi[/b][/url] ☕[/quote]",
     "state": "normal",
     "warningMessage": "",
     "files": [
@@ -728984,13 +728984,13 @@
   {
     "mod_id": 4936,
     "name": "Pyrefly Teleporter Colors",
-    "summary": "Paint your base teleporters, large or small, and the light inside matches. Works with the game's own paint menu.",
-    "version": "1.3",
+    "summary": "Paint your base teleporters, large or small, or your freighter teleport room, and the light inside matches. Works with the game's own paint menu.",
+    "version": "1.4",
     "picture_url": "https://staticdelivery.nexusmods.com/mods/1634/images/4936/4936-1798426708-1517251308.jpg",
     "author": "PyreSects",
-    "updated_timestamp": 1798653281,
+    "updated_timestamp": 1798671692,
     "created_timestamp": 1798426952,
-    "description": "[b]Paint your teleporter and the light inside matches. Now for both sizes.[/b]\n<br />\n<br />In the normal game you can paint the frame, but the light inside stays the same color. With this mod the whole teleporter takes your paint.\n<br />\n<br />[b]Large teleporter[/b]\n<br />- The swirling portal\n<br />- The glow around it\n<br />- The lights that run around the ring\n<br />\n<br />[b]Small teleporter (new in 1.1)[/b]\n<br />- The beam you step into\n<br />- The light strips\n<br />- The screen\n<br />\n<br />[b]How to use it[/b]\n<br />Paint the teleporter with the game's own build menu, like any other base part. The color changes right away. There is nothing to set up, and every teleporter can be a different color.\n<br />\n<br />[b]Good to know[/b]\n<br />Paints with two colors use the first one.\n<br />Black gives you a clear, see-through portal or beam.\n<br />Concrete, rust, stone and wood finishes all work. The light keeps its color.\n<br />Teleporters on space stations, the Anomaly and corvettes are not changed.\n<br />Settlement teleporters are not changed. To recolor yours, use [url=https://www.nexusmods.com/nomanssky/mods/4943]Pyrefly Settlement Teleporter Colors[/url]. It needs version 1.3 or newer of this mod.\n<br />\n<br />[b]Install[/b]\n<br />Vortex can install it for you.\n<br />\n<br />[b]Install without Vortex[/b]\n<br />1. Close the game.\n<br />2. Unzip the download.\n<br />3. Put the PyreflyTeleporterColors folder in No Man's Sky&#92;GAMEDATA&#92;MODS. If there is no MODS folder, make one.\n<br />4. Start the game.\n<br />\n<br />To update, delete the old folder first, then put in the new one.\n<br />To remove it, delete that folder.\n<br />\n<br />Looks only. It may conflict with other mods that change the base teleporters.\n<br />\n<br />Made for No Man's Sky 7.16. No program to run, just game files.\n<br />\n<br />Also by me: [url=https://www.nexusmods.com/nomanssky/mods/4924]Pyrefly Weapon Colors[/url]",
+    "description": "[b]Paint your teleporter and the light inside matches. Now on your freighter too.[/b]\n<br />\n<br />In the normal game you can paint the frame, but the light inside stays the same color. With this mod the whole teleporter takes your paint.\n<br />\n<br />[b]Large teleporter[/b]\n<br />- The swirling portal\n<br />- The glow around it\n<br />- The lights that run around the ring\n<br />\n<br />[b]Small teleporter[/b]\n<br />- The beam you step into\n<br />- The light strips\n<br />- The screen\n<br />\n<br />[b]Freighter teleport room (new in 1.4)[/b]\n<br />- The swirling portal\n<br />- The lights that run around the ring\n<br />- 32 paints to pick from, including the base teleporter ones\n<br />The portal takes the same paint as the room's walls.\n<br />\n<br />[b]How to use it[/b]\n<br />Paint the teleporter with the game's own build menu, like any other base part. The color changes right away. There is nothing to set up, and every teleporter can be a different color.\n<br />\n<br />[b]Good to know[/b]\n<br />Paints with two colors use the first one.\n<br />On base teleporters, black gives you a clear, see-through portal or beam.\n<br />Concrete, rust, stone and wood finishes all work. The light keeps its color.\n<br />Teleporters on space stations, the Anomaly and corvettes are not changed.\n<br />Settlement teleporters are not changed. To recolor yours, use [url=https://www.nexusmods.com/nomanssky/mods/4943]Pyrefly Settlement Teleporter Colors[/url]. It needs version 1.3 or newer of this mod.\n<br />\n<br />[b]Install[/b]\n<br />Vortex can install it for you. It asks which way the freighter portal should sit: the game's normal angle, or lined up with the room.\n<br />\n<br />[b]Install without Vortex[/b]\n<br />1. Close the game.\n<br />2. Unzip the download.\n<br />3. Open the \"Game angle\" folder or the \"Lined up\" folder, whichever you want for the freighter portal.\n<br />4. Put the PyreflyTeleporterColors folder from inside it in No Man's Sky&#92;GAMEDATA&#92;MODS. If there is no MODS folder, make one.\n<br />5. Start the game.\n<br />\n<br />To update, delete the old folder first, then put in the new one.\n<br />To remove it, delete that folder.\n<br />\n<br />Looks only. It may conflict with other mods that change the base teleporters or the freighter teleport room.\n<br />\n<br />Made for No Man's Sky 7.16. No program to run, just game files.\n<br />\n<br />Also by me: [url=https://www.nexusmods.com/nomanssky/mods/4924]Pyrefly Weapon Colors[/url]",
     "state": "normal",
     "warningMessage": "",
     "files": [
@@ -729078,9 +729078,9 @@
         "file_id": 51238,
         "name": "Pyrefly Teleporter Colors",
         "version": "1.3",
-        "category_id": 1,
-        "category_name": "MAIN",
-        "is_primary": true,
+        "category_id": 4,
+        "category_name": "OLD_VERSION",
+        "is_primary": false,
         "size": 250,
         "file_name": "Pyrefly Teleporter Colors 4936 1.3 2026-12-30T17-54Z IohEj95Gd.zip",
         "detected_file_extension": "zip",
@@ -729093,6 +729093,31 @@
         "size_in_bytes": 256335,
         "changelog_html": "The lights around the large ring now dim to a darker shade of your paint instead of going black.\nWorks alongside the new Pyrefly Settlement Teleporter Colors mod.",
         "content_preview_link": "https://mod-file-manifests.nexusmods.com/7c/3a/fe/7c3afebe-f503-48e8-9e6e-b40bbcab2835"
+      },
+      {
+        "id": [
+          51239,
+          1634
+        ],
+        "uid": 7017976612903,
+        "file_id": 51239,
+        "name": "Pyrefly Teleporter Colors",
+        "version": "1.4",
+        "category_id": 1,
+        "category_name": "MAIN",
+        "is_primary": true,
+        "size": 1018,
+        "file_name": "Pyrefly Teleporter Colors 4936 1.4 2026-12-30T23-01Z KsnM3Tt7w.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1798671692,
+        "uploaded_time": "2026-12-30T23:01:32.000+00:00",
+        "mod_version": "1.4",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/e216d1376901145d48f68035523da80e52efc322184d6caaef9d44407f402fa0",
+        "description": "",
+        "size_kb": 1018,
+        "size_in_bytes": 1043330,
+        "changelog_html": "New: the freighter teleport room is paintable. Paint the room and the portal matches.\nNew: 32 paints for that room, including the base teleporter paints.\nNew: install menu to pick the freighter portal's angle.",
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/4e/fb/5c/4efb5cd1-f2db-4e59-a18e-e886286174b9"
       }
     ],
     "changelogs": {
@@ -729106,6 +729131,11 @@
       "1.3": [
         "The lights around the large ring now dim to a darker shade of your paint instead of going black.",
         "Works alongside the new Pyrefly Settlement Teleporter Colors mod."
+      ],
+      "1.4": [
+        "New: the freighter teleport room is paintable. Paint the room and the portal matches.",
+        "New: 32 paints for that room, including the base teleporter paints.",
+        "New: install menu to pick the freighter portal's angle."
       ]
     }
   },
