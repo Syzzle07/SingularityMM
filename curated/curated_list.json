@@ -679755,10 +679755,10 @@
   },
   {
     "mod_id": 4447,
-    "name": "Buy All Corvette Parts - Cosmos 7.01 - Non-Expedition",
+    "name": "Buy All Corvette Parts - Complete Shop",
     "summary": "Lets you buy all non-Expedition Corvette parts directly for Units at any Space Station Corvette Workshop in No Man's Sky v7.15+, including all 36 new Forsaken modules.",
     "version": "2.0.0",
-    "picture_url": "https://staticdelivery.nexusmods.com/mods/1634/images/4447/4447-1789301886-70550635.png",
+    "picture_url": "https://staticdelivery.nexusmods.com/mods/1634/images/4447/4447-1789121554-776254784.png",
     "author": "razpdr",
     "updated_timestamp": 1798648879,
     "created_timestamp": 1789121883,
@@ -725063,13 +725063,13 @@
   {
     "mod_id": 4872,
     "name": "Infinite Stacks",
-    "summary": "Infinite Stacks: every slot holds up to 2,000,000 of one item in every inventory, refiners included. Items that never stacked before (Portable Refiners, base parts, curiosities, quest items) stack too.",
-    "version": "1.0.0",
-    "picture_url": "https://staticdelivery.nexusmods.com/mods/1634/images/4872/4872-1796458948-1817196210.png",
+    "summary": "Infinite Stacks: one slot holds up to 2,000,000 of an item. Keep an amount with you, bring back the last stack you threw away, type exact amounts. Your big stacks stay protected. Needs GhaziAO Core.",
+    "version": "2.0.0",
+    "picture_url": "https://staticdelivery.nexusmods.com/mods/1634/images/4872/4872-1798721424-1380756035.png",
     "author": "GhaziAO",
-    "updated_timestamp": 1796459007,
+    "updated_timestamp": 1798721503,
     "created_timestamp": 1796459007,
-    "description": "[center][size=6][b]Infinite Stacks[/b][/size]\n<br />[color=#b9a2a8]Every slot holds up to 2,000,000 of one item.[/color]\n<br />✅ No Man's Sky 7.16 (Steam)  ·  Needs nothing else[/center]\n<br />[line]\n<br />[size=4][b][color=#BE3455]WHAT IT DOES[/color][/b][/size]\n<br />[list]\n<br />[*][b]Huge stacks everywhere.[/b] Raw materials and products, in the exosuit, starship, freighter, exocraft, storage containers, base storage and refiners.\n<br />[*][b]Things that never stacked now stack:[/b] Portable Refiners, Save Beacons, base parts, curiosities and quest items. Creature eggs stay single.\n<br />[*][b]Works with every Inventory Stack Limits setting.[/b] Everything else stays vanilla.\n<br />[/list][b]Settings:[/b] the commented values in the three .EXML files in [font=Courier New]GAMEDATA/MODS/InfiniteStacks[/font] (vanilla values listed next to each).\n<br />[line]\n<br />[size=4][b][color=#BE3455]INSTALL[/color][/b][/size]\n<br />[b]Vortex:[/b] install.\n<br />[b]Manual:[/b] extract InfiniteStacks into [font=Courier New]GAMEDATA/MODS[/font].\n<br />Use one stack-size mod only: others change the same values.\n<br />[line]\n<br />[size=4][b][color=#BE3455]UNINSTALL[/color][/b][/size]\n<br />Stacks above the vanilla limit are cut back to it when a save loads without this mod, and the rest is lost. The same happens if a game update stops the mod from loading. Split big stacks to vanilla sizes before you remove it.\n<br />[b]Vortex:[/b] remove InfiniteStacks.\n<br />[b]Manual:[/b] delete [font=Courier New]GAMEDATA/MODS/InfiniteStacks[/font].",
+    "description": "[center][img]https://staticdelivery.nexusmods.com/mods/1634/images/4872/4872-1798721158-1003744262.png[/img]\n<br />[size=3]One slot holds up to 2,000,000.\n<br />It needs [url=https://www.nexusmods.com/nomanssky/mods/4874]GhaziAO Core[/url] too. Without it,\n<br />your big stacks can be cut for good.\n<br />\n<br />In your bag, ship, freighter,\n<br />exocraft, storage and refiners.[/size]\n<br />\n<br />[img]https://staticdelivery.nexusmods.com/mods/1634/images/4872/4872-1798721160-1659258544.png[/img]\n<br />\n<br />\n<br />[img]https://staticdelivery.nexusmods.com/mods/1634/images/4872/4872-1798721162-1232570769.png[/img]\n<br />[size=3][b]Why it needs Core[/b]\n<br />Without Core, this can happen:\n<br />a game update switches your mods off,\n<br />and you load your save.\n<br />The normal game cuts every big stack.\n<br />Of 100,000 carbon in one slot, 9,999 are left.\n<br />Save once more, and the rest\n<br />is gone for good. Nothing warns you.\n<br />\n<br />With Core they stay whole, and a\n<br />message tells you before you load.[/size]\n<br />\n<br />\n<br />[img]https://staticdelivery.nexusmods.com/mods/1634/images/4872/4872-1798721161-336091956.png[/img]\n<br />[size=3]You always want 500 carbon with you.\n<br />When you carry exactly 500, point\n<br />at it with the mouse and press [b]K[/b].\n<br />\n<br />You come home with 3,000. Open\n<br />a storage container and press [b]H[/b].\n<br />2,500 go into storage, 500 stay with you.\n<br />Come home with only 100,\n<br />and H takes 400 out.\n<br />\n<br />In a shop, one click sells the whole stack.\n<br />With 500 set to keep, it offers 2,500.\n<br />A smaller amount you choose yourself\n<br />is sold as you chose it.[/size]\n<br />\n<br />Press K again with the same amount,\n<br />and the number is forgotten.\n<br />If your storage already holds gold,\n<br />H puts all your gold there too.\n<br />Open a container first, then press H.\n<br />\n<br />[img]https://staticdelivery.nexusmods.com/mods/1634/images/4872/4872-1798721161-857750504.png[/img]\n<br />The line under your bag shows which keys work:\n<br />[img]https://staticdelivery.nexusmods.com/mods/1634/images/4872/4872-1798721162-399193403.png[/img]\n<br />\n<br />\n<br />[img]https://staticdelivery.nexusmods.com/mods/1634/images/4872/4872-1798721162-810568713.png[/img]\n<br />[size=3]You discard 2,000 ferrite dust by mistake.\n<br />With your inventory still open,\n<br />press [b]Z[/b], and it is back.\n<br />\n<br />Only the last stack, and only once.\n<br />After you load a save or close the game,\n<br />it is gone.\n<br />Not for creature eggs or technology.[/size]\n<br />\n<br />\n<br />[img]https://staticdelivery.nexusmods.com/mods/1634/images/4872/4872-1798721162-1310169783.png[/img]\n<br />[size=3][b]An exact amount[/b]: pick up a stack, type 750\n<br />and click an empty slot. 750 go there.\n<br />\n<br />[b]A full wallet[/b] stops the sale.\n<br />What doesn't fit stays with you, unsold.[/size]\n<br />\n<br />\n<br />[img]https://staticdelivery.nexusmods.com/mods/1634/images/4872/4872-1798721162-1361297814.png[/img]\n<br />[size=3]You need [url=https://www.nexusmods.com/nomanssky/mods/4874]GhaziAO Core[/url] 1.4.4 or newer.\n<br />\n<br />[b]With Vortex[/b]\n<br />Install both like any other mod.\n<br />A Purge takes out both: deploy again\n<br />before you start the game.\n<br />\n<br />[b]By hand[/b]\n<br />1. Close the game. Right-click it on Steam,\n<br />then click Manage, Browse local files.\n<br />\n<br />2. Put [font=Courier New]winmm.dll[/font] from GhaziAO Core\n<br />into [font=Courier New]Binaries[/font], next to [font=Courier New]NMS.exe[/font].\n<br />An older Core is there? Replace it.\n<br />Don't skip Core: big stacks work without it,\n<br />but nothing protects them or warns you.\n<br />\n<br />3. Unzip Infinite Stacks into [font=Courier New]GAMEDATA/MODS[/font].\n<br />No MODS folder? Make one.\n<br />[font=Courier New]InfiniteStacks.ini[/font] must now be in\n<br />[font=Courier New]GAMEDATA/MODS/InfiniteStacks[/font]\n<br />\n<br />[b]Coming from 1.0.0?[/b] Replace it.\n<br />Don't load your save until Core is in too.[/size]\n<br />\n<br />\n<br />[img]https://staticdelivery.nexusmods.com/mods/1634/images/4872/4872-1798721161-1050484159.png[/img]\n<br />[size=3][b]After every game update[/b]\n<br />Open Mods in the main menu.\n<br />Is Infinite Stacks off? Switch it on and\n<br />restart the game before you load.\n<br />A message says Core can't protect\n<br />your stacks? Click Yes to close the game,\n<br />and wait for an update of Core.\n<br />\n<br />[b]Your stacks are suddenly small?[/b]\n<br />Don't save, and don't get out of your ship,\n<br />because the game saves then too.\n<br />Close the game, check the mod\n<br />and [font=Courier New]winmm.dll[/font], load again.\n<br />\n<br />[b]The same save on another PC?[/b]\n<br />It needs the mod and Core there too.[/size]\n<br />\n<br />\n<br />[img]https://staticdelivery.nexusmods.com/mods/1634/images/4872/4872-1798721160-372430746.png[/img]\n<br />[size=3]Split your big stacks first,\n<br />or the normal game cuts them.\n<br />\n<br />1. Load a save. Empty its refiners and\n<br />machines, and check your archived ships.\n<br />L doesn't look into those.\n<br />\n<br />2. Open your inventory and press [b]L[/b]\n<br />again and again. It names what is too big.\n<br />Split it, until L says all stacks\n<br />have a normal size. Then save.\n<br />Do steps 1 and 2 in every save.\n<br />\n<br />3. Close the game and delete\n<br />[font=Courier New]GAMEDATA/MODS/InfiniteStacks[/font],\n<br />or remove Infinite Stacks in Vortex.\n<br />\n<br />4. In [font=Courier New]Binaries[/font], delete [font=Courier New]GhaziAO.receipt[/font],\n<br />also with Vortex. Only then\n<br />are the normal limits fully back.\n<br />\n<br />Core can go too, if no other mod needs it.[/size]\n<br />\n<br />\n<br />Made for No Man's Sky 7.16 on Steam.\n<br />Use only one mod that changes stack sizes.\n<br />Giving something to a friend without the mod?\n<br />Give no more than a normal stack of that item,\n<br />or their game may cut it.\n<br />Keys and settings: see the Articles tab.[/center]\n<br />",
     "state": "normal",
     "warningMessage": "",
     "files": [
@@ -725082,9 +725082,9 @@
         "file_id": 51000,
         "name": "InfiniteStacks",
         "version": "1.0.0",
-        "category_id": 1,
-        "category_name": "MAIN",
-        "is_primary": true,
+        "category_id": 4,
+        "category_name": "OLD_VERSION",
+        "is_primary": false,
         "size": 6,
         "file_name": "InfiniteStacks 4872 1.0.0 2026-12-05T08-23Z bqtarIPCg.zip",
         "detected_file_extension": "zip",
@@ -725097,9 +725097,48 @@
         "size_in_bytes": 6617,
         "changelog_html": null,
         "content_preview_link": "https://mod-file-manifests.nexusmods.com/d1/9c/b8/d19cb8fe-189b-4989-a4ee-ed91f2ee5af0"
+      },
+      {
+        "id": [
+          51244,
+          1634
+        ],
+        "uid": 7017976612908,
+        "file_id": 51244,
+        "name": "InfiniteStacks",
+        "version": "2.0.0",
+        "category_id": 1,
+        "category_name": "MAIN",
+        "is_primary": true,
+        "size": 11,
+        "file_name": "InfiniteStacks 4872 2.0.0 2026-12-31T12-51Z yIucYBLwO.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1798721503,
+        "uploaded_time": "2026-12-31T12:51:43.000+00:00",
+        "mod_version": "2.0.0",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/d9fc8a202206c41bbf99bb4bdd2fe474bb6010374e829ef3c0004fb1e731e781",
+        "description": "Goes in GAMEDATA/MODS. Needs GhaziAO Core 1.4.4 or newer. Works with Vortex.",
+        "size_kb": 11,
+        "size_in_bytes": 11397,
+        "changelog_html": "Now needs GhaziAO Core 1.4.4 or newer.\nNew: with GhaziAO Core, big stacks stay whole when the mod is off or missing, and a message warns you before you load. If a game update stops that protection, a message asks whether to close the game.\nNew: K keeps an amount of an item with you. H, beside an open storage container, puts the rest away or restocks. One-click selling leaves that amount in your bag.\nNew: Z brings back the last stack you threw away, once.\nNew: type an exact amount while you hold a stack.\nNew: a sale stops when your wallet is full, and the rest of the items stay with you.\nNew: L lists what is too big before you remove the mod. B gives back what a load cut while Core was running.\nNew: a line under the bag shows the keys. Keys and parts can be changed in InfiniteStacks.ini.\nFixed: with cargo worth more than about 2.1 billion units, pirates found nothing and stayed away. Now they find it and attack.\nFixed: the Antimatter Reactor stops at 20 again. One built with 1.0.0 must be emptied once.\nAll other stack sizes are the same as in 1.0.0.",
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/a4/af/06/a4af06b8-a337-4b4f-989e-5e15b05be252"
       }
     ],
-    "changelogs": {}
+    "changelogs": {
+      "2.0.0": [
+        "Now needs GhaziAO Core 1.4.4 or newer.",
+        "New: with GhaziAO Core, big stacks stay whole when the mod is off or missing, and a message warns you before you load. If a game update stops that protection, a message asks whether to close the game.",
+        "New: K keeps an amount of an item with you. H, beside an open storage container, puts the rest away or restocks. One-click selling leaves that amount in your bag.",
+        "New: Z brings back the last stack you threw away, once.",
+        "New: type an exact amount while you hold a stack.",
+        "New: a sale stops when your wallet is full, and the rest of the items stay with you.",
+        "New: L lists what is too big before you remove the mod. B gives back what a load cut while Core was running.",
+        "New: a line under the bag shows the keys. Keys and parts can be changed in InfiniteStacks.ini.",
+        "Fixed: with cargo worth more than about 2.1 billion units, pirates found nothing and stayed away. Now they find it and attack.",
+        "Fixed: the Antimatter Reactor stops at 20 again. One built with 1.0.0 must be emptied once.",
+        "All other stack sizes are the same as in 1.0.0."
+      ]
+    }
   },
   {
     "mod_id": 4873,
@@ -725149,13 +725188,13 @@
   {
     "mod_id": 4874,
     "name": "GhaziAO Core",
-    "summary": "GhaziAO Core: the shared native part of GhaziAO's No Man's Sky mods. Does nothing on its own; each mod that needs it switches its own part on.",
-    "version": "1.4.3",
-    "picture_url": "https://staticdelivery.nexusmods.com/mods/1634/images/4874/4874-1796468474-1159951235.png",
+    "summary": "GhaziAO Core: a helper file that seven of my mods need. If you use none of them, you don't need it.",
+    "version": "1.4.4",
+    "picture_url": "https://staticdelivery.nexusmods.com/mods/1634/images/4874/4874-1798721331-1768995371.png",
     "author": "GhaziAO",
-    "updated_timestamp": 1798638482,
+    "updated_timestamp": 1798721279,
     "created_timestamp": 1796468551,
-    "description": "[center][size=6][b]GhaziAO Core[/b][/size]\n<br />[color=#b9a2a8]The shared native part of GhaziAO's mods. It does nothing on its own.[/color]\n<br />✅ No Man's Sky 7.16 (Steam)  ·  Needs nothing else. Don't combine it with other mods that install a winmm.dll.[/center]\n<br />[line]\n<br />[size=4][b][color=#BE3455]WHAT IT DOES[/color][/b][/size]\n<br />[list]\n<br />[*][b]On its own it changes nothing.[/b] A mod's part only runs when that mod is installed.[/*]\n<br />[*]For Clear HUD it shows the cracked, dark and rose-lit technology slots. Since Clear HUD 1.2 also the inventory search, the upgrade bars, where else you have a material you are short of, your total when you pick something up, and the narrower item panels.[/*]\n<br />[*][b]Fails safe.[/b] If a game update changes the code a part needs, that part switches itself off and the game runs vanilla. What it did is written to [font=Courier New]Binaries/GhaziAO.log[/font].[/*]\n<br />[/list][line]\n<br />[size=4][b][color=#BE3455]INSTALL[/color][/b][/size]\n<br />[b]Vortex:[/b] install.\n<br />[b]Manual:[/b] extract [font=Courier New]winmm.dll[/font] into [font=Courier New]Binaries[/font].\n<br />[line]\n<br />[size=4][b][color=#BE3455]UNINSTALL[/color][/b][/size]\n<br />[b]Vortex:[/b] remove GhaziAO Core.\n<br />[b]Manual:[/b] delete [font=Courier New]Binaries/winmm.dll[/font] and [font=Courier New]Binaries/GhaziAO.log[/font].\n<br />",
+    "description": "[center][img]https://staticdelivery.nexusmods.com/mods/1634/images/4874/4874-1798720684-931783535.png[/img]\n<br />[img]https://staticdelivery.nexusmods.com/mods/1634/images/4874/4874-1798720683-1736337073.png[/img]\n<br />[size=3]A helper file for my No Man's Sky mods.\n<br />Some of them do things\n<br />that normal mod files can't.\n<br />This file does that part for them.\n<br />\n<br />On its own it changes nothing.[/size]\n<br />[img]https://staticdelivery.nexusmods.com/mods/1634/images/4874/4874-1798720681-1821581972.png[/img]\n<br />[size=3][url=https://www.nexusmods.com/nomanssky/mods/4872]Infinite Stacks 2[/url]\n<br />[url=https://www.nexusmods.com/nomanssky/mods/4886]Clear HUD 1.2[/url]\n<br />[url=https://www.nexusmods.com/nomanssky/mods/4875]Better Refiners[/url]\n<br />[url=https://www.nexusmods.com/nomanssky/mods/4876]Dialogue Skip[/url]\n<br />[url=https://www.nexusmods.com/nomanssky/mods/4870]Fast Boot[/url]\n<br />[url=https://www.nexusmods.com/nomanssky/mods/4881]Quick Feet[/url]\n<br />[url=https://www.nexusmods.com/nomanssky/mods/4885]Scanner and Visor[/url]\n<br />\n<br />One Core is enough for all of them.\n<br />Always take the newest one.[/size]\n<br />[img]https://staticdelivery.nexusmods.com/mods/1634/images/4874/4874-1798720682-221727895.png[/img]\n<br />[size=3]It works only inside No Man's Sky.\n<br />It never opens your save files.\n<br />It leaves the game's own files as they are.\n<br />It doesn't connect to the internet.\n<br />It installs nothing in Windows.\n<br />\n<br />[b]Why is it called winmm.dll?[/b]\n<br />When the game starts, it loads a file\n<br />of that name. It finds mine first.\n<br />Windows keeps its own, untouched.\n<br />Only one mod can use that name.[/size]\n<br />[img]https://staticdelivery.nexusmods.com/mods/1634/images/4874/4874-1798720684-920375864.png[/img]\n<br />[size=3][b]With the mod manager Vortex[/b]\n<br />Install it like any other mod.\n<br />\n<br />[b]By hand[/b]\n<br />1. Close the game.\n<br />2. On Steam, right-click No Man's Sky.\n<br />3. Click Manage, then Browse local files.\n<br />4. Open the folder [font=Courier New]Binaries[/font].\n<br />5. Put [font=Courier New]winmm.dll[/font] there, next to [font=Courier New]NMS.exe[/font].\n<br />Updating? Replace my old one.\n<br />\n<br />Start the game once, then open\n<br />[font=Courier New]GhaziAO.log[/font] in [font=Courier New]Binaries[/font]. If it says\n<br />GhaziAO Core 1.4.4, it is running.[/size]\n<br />[img]https://staticdelivery.nexusmods.com/mods/1634/images/4874/4874-1798720684-306295251.png[/img]\n<br />[size=3]Do you use Infinite Stacks?\n<br />Remove that first, as its page says.\n<br />Without Core big stacks have no protection.\n<br />\n<br />Then close the game.\n<br />In [font=Courier New]Binaries[/font], delete [font=Courier New]winmm.dll[/font]\n<br />and all files that start with GhaziAO.\n<br />\n<br />Removing only Infinite Stacks?\n<br />Follow the steps on its page.\n<br />Core goes on protecting big stacks\n<br />until you delete [font=Courier New]GhaziAO.receipt[/font].[/size]\n<br />\n<br />[img]https://staticdelivery.nexusmods.com/mods/1634/images/4874/4874-1798720683-1845066309.png[/img]\n<br />Made for No Man's Sky 7.16 on Steam.[/center]\n<br />",
     "state": "normal",
     "warningMessage": "",
     "files": [
@@ -725318,9 +725357,9 @@
         "file_id": 51180,
         "name": "GhaziAOCore",
         "version": "1.4.3",
-        "category_id": 1,
-        "category_name": "MAIN",
-        "is_primary": true,
+        "category_id": 4,
+        "category_name": "OLD_VERSION",
+        "is_primary": false,
         "size": 220,
         "file_name": "GhaziAOCore 4874 1.4.3 2026-12-30T13-48Z AeW3TdC4U.zip",
         "detected_file_extension": "zip",
@@ -725333,6 +725372,31 @@
         "size_in_bytes": 226151,
         "changelog_html": "Adds the new parts of Clear HUD 1.2: inventory search, upgrade bars, where else you have a material you are short of, your total in the pick-up message, and item panels that fit their text.\nWithout Clear HUD 1.2 these parts stay off.\nDialogue Skip: a page with greyed-out choices no longer closes by itself.\nQuick Feet: you no longer start sprinting by yourself after loading a save.\nA mod you switch off in the game's own mod list now has its Core part switched off too.",
         "content_preview_link": "https://mod-file-manifests.nexusmods.com/9a/e0/82/9ae08209-bd7f-4e17-969c-bfbaa69060e3"
+      },
+      {
+        "id": [
+          51243,
+          1634
+        ],
+        "uid": 7017976612907,
+        "file_id": 51243,
+        "name": "GhaziAOCore",
+        "version": "1.4.4",
+        "category_id": 1,
+        "category_name": "MAIN",
+        "is_primary": true,
+        "size": 372,
+        "file_name": "GhaziAOCore 4874 1.4.4 2026-12-31T12-47Z lN9fGpRKI.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1798721279,
+        "uploaded_time": "2026-12-31T12:47:59.000+00:00",
+        "mod_version": "1.4.4",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/eb436ef0f9cd7ffc4eb588da5b8c7367e5193523e6eb84c8de5a23b15d819c50",
+        "description": "Works with Vortex. By hand: put winmm.dll in the game's Binaries folder, next to NMS.exe. Updating? Replace my old one.",
+        "size_kb": 372,
+        "size_in_bytes": 381502,
+        "changelog_html": "Adds the part for Infinite Stacks 2: it keeps big stacks whole, adds its keys and stops a sale when your wallet is full.\nNothing changes for my other mods.",
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/33/08/ab/3308abc8-c744-44c4-b875-805f6c9fddf5"
       }
     ],
     "changelogs": {
@@ -725358,6 +725422,10 @@
         "Dialogue Skip: a page with greyed-out choices no longer closes by itself.",
         "Quick Feet: you no longer start sprinting by yourself after loading a save.",
         "A mod you switch off in the game's own mod list now has its Core part switched off too."
+      ],
+      "1.4.4": [
+        "Adds the part for Infinite Stacks 2: it keeps big stacks whole, adds its keys and stops a sale when your wallet is full.",
+        "Nothing changes for my other mods."
       ]
     }
   },
