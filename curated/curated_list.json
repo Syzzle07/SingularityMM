@@ -721043,11 +721043,11 @@
   {
     "mod_id": 4808,
     "name": "Corvettes and Coffee Title Screen",
-    "summary": "Simple replacement for title screen to say \"Corvettes &amp; Coffee's Sky\"",
+    "summary": "Simple replacement for title screen Made by MaverickNMS himself",
     "version": "3",
-    "picture_url": "https://staticdelivery.nexusmods.com/mods/1634/images/4808/4808-1795830368-372077383.png",
+    "picture_url": "https://staticdelivery.nexusmods.com/mods/1634/images/4808/4808-1798820816-1263003715.png",
     "author": "yourdreamgirl94",
-    "updated_timestamp": 1795830207,
+    "updated_timestamp": 1798820503,
     "created_timestamp": 1794797098,
     "description": "Install into MOD folder and good to go",
     "state": "normal",
@@ -721087,8 +721087,8 @@
         "file_id": 50736,
         "name": "CandC Title Screen",
         "version": "2",
-        "category_id": 4,
-        "category_name": "OLD_VERSION",
+        "category_id": 7,
+        "category_name": "ARCHIVED",
         "is_primary": false,
         "size": 13,
         "file_name": "CandC Title Screen 4808 2 2026-11-16T02-43Z kAMZq0aZx.zip",
@@ -721112,8 +721112,8 @@
         "file_id": 50931,
         "name": "CandC Title Screen Christmas Edition",
         "version": "2",
-        "category_id": 1,
-        "category_name": "MAIN",
+        "category_id": 7,
+        "category_name": "ARCHIVED",
         "is_primary": true,
         "size": 20,
         "file_name": "CandC Title Screen Christmas Edition 4808 2 2026-11-28T01-43Z 6Xd7OtxOU.zip",
@@ -721127,6 +721127,31 @@
         "size_in_bytes": 21132,
         "changelog_html": null,
         "content_preview_link": "https://mod-file-manifests.nexusmods.com/f9/76/af/f976af76-b565-43d9-be42-b33ab708f297"
+      },
+      {
+        "id": [
+          51252,
+          1634
+        ],
+        "uid": 7017976612916,
+        "file_id": 51252,
+        "name": "Title Screen 2027",
+        "version": "3",
+        "category_id": 5,
+        "category_name": "MISCELLANEOUS",
+        "is_primary": false,
+        "size": 71,
+        "file_name": "Title Screen 2027 4808 3 2027-01-01T16-21Z VMJOtCivn.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1798820503,
+        "uploaded_time": "2027-01-01T16:21:43.000+00:00",
+        "mod_version": "3",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/dc26a2d5b23eb0edf944a3003812c060d8706c1672456b975031beabcc7a5c4d",
+        "description": "",
+        "size_kb": 71,
+        "size_in_bytes": 73469,
+        "changelog_html": null,
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/b2/e5/88/b2e5889f-957a-46e6-ad90-797166420032"
       }
     ],
     "changelogs": {
@@ -727134,10 +727159,10 @@
     "mod_id": 4903,
     "name": "No Man's Sky DSX Triggers and haptics Dualsense",
     "summary": "Adaptive triggers, haptics, rumble and lightbar for No Man's Sky (non-Steam versions).",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "picture_url": "https://staticdelivery.nexusmods.com/mods/1634/images/4903/4903-1797729053-1335254083.jpg",
     "author": "haddy18",
-    "updated_timestamp": 1797777647,
+    "updated_timestamp": 1798817187,
     "created_timestamp": 1797729158,
     "description": "Adaptive triggers, haptics, rumble and lightbar for No Man's Sky on PC (non-Steam versions) through DSX.\n<br />\n<br />The game computes the controller effect state on every PC version, but only the Steam build sends the trigger effects (through Steam Input). This mod reads the same state in the non-Steam builds and forwards it to DSX, so the triggers, haptics and rumble come from the real game effects, as on Steam.\n<br />\n<br />Trigger effects: all six game modes are sent to DSX as TriggerUpdate: feedback, weapon, vibration, slope feedback, multiple position feedback and multiple position vibration.\n<br />Rumble: the game's rumble is sent as Haptics; a pad without haptics (DualShock 4) gets rumble instead.\n<br />Lightbar: blue when idle, orange with rumble or trigger activity, red flash on a strong hit.\n<br />\n<br />Install: copy XINPUT9_1_0.dll, nms-dsx-helper.exe and NMSDualSense.ini into No Man's Sky&#92;Binaries. Start the game. No key to press.\n<br />\n<br />Requirements: DSX 3.2 or newer with Settings &gt; Networking &gt; Mod System on (or Incoming UDP), the PS4 profile for No Man's Sky in DSX, and a DualSense for haptics and adaptive triggers.\n<br />\n<br />Settings are in NMSDualSense.ini: update rate, lightbar colours, rumble strength, trigger effects and the telemetry log. To remove the mod, delete the three files from Binaries.",
     "state": "normal",
@@ -727229,7 +727254,7 @@
         "version": "0.1.0",
         "category_id": 1,
         "category_name": "MAIN",
-        "is_primary": true,
+        "is_primary": false,
         "size": 21,
         "file_name": "No Man's Sky DSX mod 0.1.0 (source) 4903 0.1.0 2026-12-20T14-40Z qTSCvouoF.zip",
         "detected_file_extension": "zip",
@@ -727242,6 +727267,31 @@
         "size_in_bytes": 21853,
         "changelog_html": "Adaptive triggers, haptics, rumble and lightbar for No Man's Sky (non-Steam versions) through DSX.",
         "content_preview_link": "https://mod-file-manifests.nexusmods.com/94/88/46/948846fe-6d88-4f14-82db-332e433fed95"
+      },
+      {
+        "id": [
+          51251,
+          1634
+        ],
+        "uid": 7017976612915,
+        "file_id": 51251,
+        "name": "No Man's Sky DSX mod 0.1.1 (source)",
+        "version": "0.1.1",
+        "category_id": 1,
+        "category_name": "MAIN",
+        "is_primary": true,
+        "size": 21,
+        "file_name": "No Man's Sky DSX mod 0.1.1 (source) 4903 0.1.1 2027-01-01T15-26Z EwAQ86nVw.zip",
+        "detected_file_extension": "zip",
+        "uploaded_timestamp": 1798817187,
+        "uploaded_time": "2027-01-01T15:26:27.000+00:00",
+        "mod_version": "0.1.1",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/787af0e679d9f10573d1c69a13884b5864e6422e766bb43e1ae0f7f87b0625e0",
+        "description": "Source code only (no executables). Ready-to-use build: https://github.com/Haddy18/nms-dsx-mod/releases/tag/v0.1.1",
+        "size_kb": 21,
+        "size_in_bytes": 22140,
+        "changelog_html": "Fixes the orphaned DSX helper process:\n- The helper watches the game process and exits as soon as the game closes.\n- A named mutex allows only one helper to run. A second helper waits briefly and exits, so two helpers can no longer send conflicting trigger and haptics packets (the clicking/rattling sound).\n- The helper closes its handles cleanly on exit.",
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/76/ef/99/76ef99c1-d28a-48cb-8949-58c02dd85c9f"
       }
     ],
     "changelogs": {
@@ -727250,6 +727300,12 @@
       ],
       "0.1.0": [
         "Adaptive triggers, haptics, rumble and lightbar for No Man's Sky (non-Steam versions) through DSX."
+      ],
+      "0.1.1": [
+        "Fixes the orphaned DSX helper process:",
+        "- The helper watches the game process and exits as soon as the game closes.",
+        "- A named mutex allows only one helper to run. A second helper waits briefly and exits, so two helpers can no longer send conflicting trigger and haptics packets (the clicking/rattling sound).",
+        "- The helper closes its handles cleanly on exit."
       ]
     }
   },
