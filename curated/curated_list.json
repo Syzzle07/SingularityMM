@@ -678732,12 +678732,12 @@
     "mod_id": 4432,
     "name": "Cloud Tweaks",
     "summary": "Thick clouds are actually solid now. Before this, even heavy overcast let a little light through. You'd never spot it in daylight, but at night the whole starfield showed straight through the clouds. That's fixed.",
-    "version": "2.5.4",
+    "version": "2.5.5",
     "picture_url": "https://staticdelivery.nexusmods.com/mods/1634/images/4432/4432-1789905625-967343221.jpg",
     "author": "kuborr",
-    "updated_timestamp": 1791630222,
+    "updated_timestamp": 1798833661,
     "created_timestamp": 1788732486,
-    "description": "[color=#cc4125][size=4][b]Mod compatible with NMS 7.06[/b][/size][/color]\n<br />\n<br />[size=4][b]Description[/b][/size]\n<br />\n<br />[color=#f1c232]Volumetric clouds[/color]\n<br />Distant clouds now stay solid all the way to the horizon and properly block the sun instead of fading to transparent as they get further away. Cloud bases are a touch darker and the tops a touch less bright, giving the layer a bit more depth. On Ultra, High and Mid settings the raymarch takes more, finer steps, so nearby clouds have crisper edges and less visible banding. Low gets a smaller bump too.\n<br />\n<br />[color=#f1c232]Cirrus clouds[/color]\n<br />The high cirrus layer has been reworked. A second layer of detail breaks the sheets into fibrous strands with soft, feathered edges, and the strands are shaded by the sun so each one has a lit side and a shadow side. Cirrus are also considerably more visible overall.\n<br />\n<br />[color=#f1c232]Cloud layer seen from space[/color]\n<br />The planet cloud layer visible from orbit now drifts and evolves over time instead of being a static texture.\n<br />[b]Cloud layer seen from space is now volumetric [color=#f1c232](ONLY ON ULTRA PLANET QUALITY)[/color][/b]\n<br />\n<br />[size=4][b]Installation instructions[/b][/size]\n<br />Put downloaded folder into the No Man's Sky Mod Folder\n<br />\n<br />[color=#e06666][b][i]Disclaimer :[/i] [/b]I used AI tools in the process of creating this mod[b].[/b][/color] ",
+    "description": "[color=#cc4125][size=4][b]Mod compatible with NMS 7.16 (FSR 4 works)[/b][/size][/color]\n<br />\n<br />[size=4][b]Description[/b][/size]\n<br />\n<br />[color=#f1c232]Volumetric clouds[/color]\n<br />Distant clouds now stay solid all the way to the horizon and properly block the sun instead of fading to transparent as they get further away. Cloud bases are a touch darker and the tops a touch less bright, giving the layer a bit more depth. On Ultra, High and Mid settings the raymarch takes more, finer steps, so nearby clouds have crisper edges and less visible banding. Low gets a smaller bump too.\n<br />\n<br />[color=#f1c232]Cirrus clouds[/color]\n<br />The high cirrus layer has been reworked. A second layer of detail breaks the sheets into fibrous strands with soft, feathered edges, and the strands are shaded by the sun so each one has a lit side and a shadow side. Cirrus are also considerably more visible overall.\n<br />\n<br />[color=#f1c232]Cloud layer seen from space[/color]\n<br />The planet cloud layer visible from orbit now drifts and evolves over time instead of being a static texture.\n<br />[b]Cloud layer seen from space is now volumetric [color=#f1c232](ONLY ON ULTRA PLANET QUALITY)[/color][/b]\n<br />\n<br />[size=4][b]Installation instructions[/b][/size]\n<br />Put downloaded folder into the No Man's Sky Mod Folder\n<br />\n<br />[color=#e06666][b][i]Disclaimer :[/i] [/b]I used AI tools in the process of creating this mod[b].[/b][/color] ",
     "state": "normal",
     "warningMessage": "",
     "files": [
@@ -678764,7 +678764,7 @@
         "size_kb": 78,
         "size_in_bytes": 80518,
         "changelog_html": null,
-        "content_preview_link": "https://file-manifests.nexusmods.com/file/nexus-files-s3-meta/1634/4432/fd/03/da/fd03dae4-5e97-4388-82db-78b97f8a2a5e.json"
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/fd/03/da/fd03dae4-5e97-4388-82db-78b97f8a2a5e"
       },
       {
         "id": [
@@ -678789,7 +678789,7 @@
         "size_kb": 79,
         "size_in_bytes": 81080,
         "changelog_html": null,
-        "content_preview_link": "https://file-manifests.nexusmods.com/file/nexus-files-s3-meta/1634/4432/f2/e9/5d/f2e95d58-7c7b-414a-94dc-be4854ba4fcc.json"
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/f2/e9/5d/f2e95d58-7c7b-414a-94dc-be4854ba4fcc"
       },
       {
         "id": [
@@ -678814,7 +678814,7 @@
         "size_kb": 129,
         "size_in_bytes": 132433,
         "changelog_html": null,
-        "content_preview_link": "https://file-manifests.nexusmods.com/file/nexus-files-s3-meta/1634/4432/ae/a2/bf/aea2bf5c-a29b-4ec5-8e30-59041bc50f0a.json"
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/ae/a2/bf/aea2bf5c-a29b-4ec5-8e30-59041bc50f0a"
       },
       {
         "id": [
@@ -678839,7 +678839,7 @@
         "size_kb": 104,
         "size_in_bytes": 107201,
         "changelog_html": null,
-        "content_preview_link": "https://file-manifests.nexusmods.com/file/nexus-files-s3-meta/1634/4432/8a/62/79/8a6279d4-146a-4b51-89b0-b5f2991362cd.json"
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/8a/62/79/8a6279d4-146a-4b51-89b0-b5f2991362cd"
       },
       {
         "id": [
@@ -678864,7 +678864,7 @@
         "size_kb": 112,
         "size_in_bytes": 114986,
         "changelog_html": "Fixed new Parallax Cloud Layer seam/layers issue",
-        "content_preview_link": "https://file-manifests.nexusmods.com/file/nexus-files-s3-meta/1634/4432/1e/1a/ec/1e1aecbc-1d4a-4c6f-8055-c1fbc295f593.json"
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/1e/1a/ec/1e1aecbc-1d4a-4c6f-8055-c1fbc295f593"
       },
       {
         "id": [
@@ -678889,7 +678889,7 @@
         "size_kb": 13,
         "size_in_bytes": 13808,
         "changelog_html": null,
-        "content_preview_link": "https://file-manifests.nexusmods.com/file/nexus-files-s3-meta/1634/4432/20/5e/f3/205ef3b7-c08e-4160-aa5b-8d8086ea7d34.json"
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/20/5e/f3/205ef3b7-c08e-4160-aa5b-8d8086ea7d34"
       },
       {
         "id": [
@@ -678914,7 +678914,7 @@
         "size_kb": 118,
         "size_in_bytes": 120881,
         "changelog_html": "Clouds visible from space now rotate",
-        "content_preview_link": "https://file-manifests.nexusmods.com/file/nexus-files-s3-meta/1634/4432/aa/75/f8/aa75f8b8-0a70-43af-8821-220499608150.json"
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/aa/75/f8/aa75f8b8-0a70-43af-8821-220499608150"
       },
       {
         "id": [
@@ -678939,7 +678939,7 @@
         "size_kb": 34949,
         "size_in_bytes": 35787903,
         "changelog_html": "Volumetric Clouds:\nDistant clouds now stay solid all the way to the horizon and properly block the sun instead of fading to transparent as they get further away. Cloud bases are a touch darker and the tops a touch less bright, giving the layer a bit more depth. On High and Mid settings the raymarch takes more, finer steps, so nearby clouds have crisper edges and less visible banding; Low gets a smaller bump too.\nCirrus clouds:\nThe high cirrus layer has been reworked. A second layer of detail breaks the sheets into fibrous strands with soft, feathered edges, and the strands are shaded by the sun so each one has a lit side and a shadow side. Cirrus are also considerably more visible overall and no longer disappear at night.\nCloud layer seen from space:\nThe planet cloud layer visible from orbit now drifts and evolves over time instead of being a static texture.",
-        "content_preview_link": "https://file-manifests.nexusmods.com/file/nexus-files-s3-meta/1634/4432/24/f3/d2/24f3d2f9-d56a-428a-bfa4-d309d53dd332.json"
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/24/f3/d2/24f3d2f9-d56a-428a-bfa4-d309d53dd332"
       },
       {
         "id": [
@@ -678964,7 +678964,7 @@
         "size_kb": 34949,
         "size_in_bytes": 35787871,
         "changelog_html": null,
-        "content_preview_link": "https://file-manifests.nexusmods.com/file/nexus-files-s3-meta/1634/4432/8f/1b/ac/8f1bac1e-5f15-4cd7-a665-6b863d9a9153.json"
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/8f/1b/ac/8f1bac1e-5f15-4cd7-a665-6b863d9a9153"
       },
       {
         "id": [
@@ -678989,7 +678989,7 @@
         "size_kb": 33864,
         "size_in_bytes": 34677433,
         "changelog_html": "Fixed the radial \"starburst\" streaks around both planetary poles on the cloud layer seen from orbit. The fractal-edge detail was being tiled in latitude/longitude space and collapsed into spokes at the poles; it now uses a pole-safe projection over the polar caps, blended seamlessly into the existing mapping. Low and mid latitudes are unchanged.\nRemoved a faint horizontal streak line at ~54° latitude that came from the same tiling.\nVolumetric Clouds\nFixed a brightness/opacity step inside dense clouds where the ray march cut off early; cloud interiors are now continuous and slightly less noisy under motion.\nDistant clouds now use distance-based texture filtering instead of always sampling the finest noise level — less shimmer and grain on far clouds at the horizon, and a bit cheaper.\nSelf-shadow detail now filters with distance as well (less lighting grain).\nFixed the depth written for temporal reprojection: thin/semi-transparent clouds were reprojected at the far distance, causing extra smearing when flying; now uses a proper per-pixel cloud depth.",
-        "content_preview_link": "https://file-manifests.nexusmods.com/file/nexus-files-s3-meta/1634/4432/56/d8/82/56d882be-cddd-40bf-b687-4a86a3b38e75.json"
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/56/d8/82/56d882be-cddd-40bf-b687-4a86a3b38e75"
       },
       {
         "id": [
@@ -679014,7 +679014,7 @@
         "size_kb": 33874,
         "size_in_bytes": 34687183,
         "changelog_html": "Cloud layer seen from space is now volumetric (ULTRA PLANET QUALITY ONLY)",
-        "content_preview_link": "https://file-manifests.nexusmods.com/file/nexus-files-s3-meta/1634/4432/81/cf/7d/81cf7d25-b4f7-40e0-b4ce-64cb267fa664.json"
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/81/cf/7d/81cf7d25-b4f7-40e0-b4ce-64cb267fa664"
       },
       {
         "id": [
@@ -679039,7 +679039,7 @@
         "size_kb": 33926,
         "size_in_bytes": 34741234,
         "changelog_html": "Space cloud layer\n• Clouds near the day/night line now catch an orange sunset glow as the sun sets over them\n• Lightning is now visible from space on stormy planets, in blue and violet flashes\n• Fixed the flat circle with rings at the planet poles\n• Fixed dark, see through cloud tops sticking out above the planet's edge on the night side\nPlanet clouds\n• Distant clouds now blend into each planet's own fog and haze colour instead of standing out\n• Clouds in front of the setting sun now cover it properly, letting only a faint glow through\n• Warmer, softer and more detailed clouds at sunset instead of flat dark shapes\n• Reduced ghosting and smearing when flying through clouds or when your ship or terrain passes in front of them\n• Clouds up close look fuller and more detailed on the High setting\n• Higher quality on the High setting: more samples inside clouds and longer, deeper self shadowing\n• The dark halo around clouds should be less visible",
-        "content_preview_link": "https://file-manifests.nexusmods.com/file/nexus-files-s3-meta/1634/4432/f6/21/05/f6210547-d094-4e0d-9810-be5859e962c6.json"
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/f6/21/05/f6210547-d094-4e0d-9810-be5859e962c6"
       },
       {
         "id": [
@@ -679064,7 +679064,7 @@
         "size_kb": 33930,
         "size_in_bytes": 34744478,
         "changelog_html": "Fixed some visual bugs and shader math",
-        "content_preview_link": "https://file-manifests.nexusmods.com/file/nexus-files-s3-meta/1634/4432/1d/f5/b2/1df5b2f3-bd9f-4751-95d2-d38ba084e709.json"
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/1d/f5/b2/1df5b2f3-bd9f-4751-95d2-d38ba084e709"
       },
       {
         "id": [
@@ -679075,9 +679075,9 @@
         "file_id": 49751,
         "name": "Cloud Tweaks",
         "version": "2.5.4",
-        "category_id": 1,
-        "category_name": "MAIN",
-        "is_primary": true,
+        "category_id": 7,
+        "category_name": "ARCHIVED",
+        "is_primary": false,
         "size": 33923,
         "file_name": "Cloud Tweaks 4432 2.5.4 2026-10-10T11-03Z KsnM3Tapt.rar",
         "detected_file_extension": "rar",
@@ -679089,7 +679089,32 @@
         "size_kb": 33923,
         "size_in_bytes": 34737463,
         "changelog_html": "Clouds should not shimmer as much, there are some visual bugs and clouds look a little blurred",
-        "content_preview_link": "https://file-manifests.nexusmods.com/file/nexus-files-s3-meta/1634/4432/95/3f/48/953f48e6-4d2e-48c7-87fd-25bdb350a49c.json"
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/95/3f/48/953f48e6-4d2e-48c7-87fd-25bdb350a49c"
+      },
+      {
+        "id": [
+          51254,
+          1634
+        ],
+        "uid": 7017976612918,
+        "file_id": 51254,
+        "name": "Cloud Tweaks",
+        "version": "2.5.5",
+        "category_id": 1,
+        "category_name": "MAIN",
+        "is_primary": true,
+        "size": 33923,
+        "file_name": "Cloud Tweaks 4432 2.5.5 2027-01-01T20-01Z OyPDz29hS.rar",
+        "detected_file_extension": "rar",
+        "uploaded_timestamp": 1798833660,
+        "uploaded_time": "2027-01-01T20:01:00.000+00:00",
+        "mod_version": "2.5.5",
+        "external_virus_scan_url": "https://www.virustotal.com/gui/file/b8f179921dadaef73259e668a603c1889059cdc566f6d68098b7af0767b1ee60",
+        "description": "7.16",
+        "size_kb": 33923,
+        "size_in_bytes": 34737999,
+        "changelog_html": "updated for NMS 7.16 (FSR 4 now works)",
+        "content_preview_link": "https://mod-file-manifests.nexusmods.com/06/10/d8/0610d85d-3812-4287-8dd5-f6ab996c801f"
       }
     ],
     "changelogs": {
@@ -679139,6 +679164,9 @@
       ],
       "2.5.4": [
         "Clouds should not shimmer as much, there are some visual bugs and clouds look a little blurred"
+      ],
+      "2.5.5": [
+        "updated for NMS 7.16 (FSR 4 now works)"
       ]
     }
   },
